@@ -1,0 +1,78 @@
+# OS and Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+*~
+.swp
+.swo
+*.log
+*.lock
+
+# KML/Geospatial temporary files
+*.kmz~
+*.kml~
+*.gpx~
+
+# System files
+.AppleDouble
+.LSOverride
+._*
+.TemporaryItems
+desktop.ini
+$RECYCLE.BIN/
+
+# IDE
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS-specific
+.env
+.env.local
+*.pem
+*.key

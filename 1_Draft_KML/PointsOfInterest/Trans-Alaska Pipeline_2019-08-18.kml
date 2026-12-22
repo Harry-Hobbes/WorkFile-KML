@@ -1,0 +1,3620 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Trans-Alaska Pipeline_2019-08-18.kml</name>
+	<StyleMap id="msn_homegardenbusiness20">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_homegardenbusiness1</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_homegardenbusiness20</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sh_homegardenbusiness0">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sh_homegardenbusiness10">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sn_poi">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/poi.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="wiki1n12">
+		<IconStyle>
+			<scale>0.4</scale>
+			<Icon>
+				<href>http://kh.google.com:80/flatfile?lf-0-icons/wiki_white.png</href>
+				<gx:w>32</gx:w>
+				<gx:h>32</gx:h>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<scale>0</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text>$[description]</text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff000000</color>
+			<width>0</width>
+			<gx:labelVisibility>1</gx:labelVisibility>
+		</LineStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+		</PolyStyle>
+	</Style>
+	<StyleMap id="msn_water0">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_water0</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_water0</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sh_poi0">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/poi.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sn_homegardenbusiness2">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sn_poi0">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/poi.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sh_homegardenbusiness20">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sn_homegardenbusiness3">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="wiki1h11">
+		<IconStyle>
+			<scale>0.6</scale>
+			<Icon>
+				<href>http://kh.google.com:80/flatfile?lf-0-icons/wiki_white.png</href>
+				<gx:w>32</gx:w>
+				<gx:h>32</gx:h>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text>$[description]</text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff000000</color>
+			<width>0</width>
+			<gx:labelVisibility>1</gx:labelVisibility>
+		</LineStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+		</PolyStyle>
+	</Style>
+	<Style id="sh_ylw-pushpin1">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ffff00aa</color>
+			<width>2</width>
+		</LineStyle>
+	</Style>
+	<Style id="sh_water">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/water.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sn_water0">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/water.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sh_truck">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/truck.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="msn_homegardenbusiness">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_homegardenbusiness00</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_homegardenbusiness0</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sn_ylw-pushpin1">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ffff00aa</color>
+			<width>2</width>
+		</LineStyle>
+	</Style>
+	<StyleMap id="106957703">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#wiki1n12</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#wiki1h11</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="msn_poi">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_poi</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_poi</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sh_water0">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/water.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sn_truck">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/truck.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sh_poi">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/poi.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="msn_water">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_water</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_water</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="msn_homegardenbusiness1">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_homegardenbusiness2</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_homegardenbusiness10</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="msn_poi0">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_poi0</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_poi0</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="msn_truck">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_truck</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_truck</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sh_homegardenbusiness2">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="msn_homegardenbusiness00">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_homegardenbusiness3</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_homegardenbusiness2</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sn_homegardenbusiness00">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="msn_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_ylw-pushpin1</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_ylw-pushpin1</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sn_water">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/water.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sn_homegardenbusiness1">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Folder>
+		<name>Trans-Alaska Pipeline</name>
+		<Placemark>
+			<name>Valdez</name>
+			<description><![CDATA[<table width="600"><tr><td width="140"><a href="http://en.wikipedia.org"><img src="http://en.wikipedia.org/images/wiki-en.png" /></a></td><td width="460"><table><tr><td colspan="3"><font face="Helvetica" size="+10">Valdez<br /></font><hr /></td></tr><tr><td><a href="http://www.wikipedia.org/wiki/Main_Page">Main Page</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Community_Portal">Community Portal</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Featured_content">Featured content</a></td><td><a href="http://www.wikipedia.org/wiki/Portal:Current_events">Current events</a><br /><a href="http://www.wikipedia.org/wiki/Special:Recentchanges">Recent changes</a><br /><a href="http://www.wikipedia.org/wiki/Special:Random">Random article</a></td><td><a href="http://www.wikipedia.org/wiki/Help:Contents">Help</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Contact_us">Contact Wikipedia</a><br /></td></tr></table></td></tr></table><table dir="ltr"><tr><td width="450"><font face = "Verdana"><!-- StartTextHere --><b>Valdés</b> is a surname of <a href="http://en.wikipedia.org/wiki/Asturian">Asturian</a> (Northern Spain) origin.<br/><br/>Both in North and South America the spelling <b>Valdez</b> is very common.<br/><br/>The exact meaning of "Valdés" is not clear. It may come from "Valle del Ese" in the Valdés County, <a href="http://en.wikipedia.org/wiki/Asturies">Asturies</a> (Spain), where the name originates, or as an evolution from the <a href="http://en.wikipedia.org/wiki/Germanic">Germanic</a> voice "balderich".<br/><br/>The name refers to:<br/><br/><ul><li><b>Real Persons</b></li><br/><ul><li>Antonio Valdés y Basán (Spanish naval officer), for whom <a href="http://en.wikipedia.org/wiki/Valdez%2C_Alaska">Valdez, Alaska</a> is named</li><br/><li><a href="http://en.wikipedia.org/wiki/Bebo_Vald%C3%A9s">Bebo Valdés</a>, (born 1918), Cuban jazz composer and arranger</li><br/><li><a href="http://en.wikipedia.org/wiki/Cayetano_Vald%C3%A9s_y_Flores">Cayetano Valdés y Flores</a> (1767&ndash;1834), Spanish naval officer and explorer</li><br/><li><a href="http://en.wikipedia.org/wiki/Chayito_Valdez">Chayito Valdez</a> (born 1945), Mexican musician and entertainer</li><br/><li><a href="http://en.wikipedia.org/wiki/Chucho_Vald%C3%A9s">Chucho Valdés</a>, (born 1945), Cuban jazz musician and pianist</li><br/><li><a href="http://en.wikipedia.org/wiki/Germ%C3%A1n_Vald%C3%A9s">Germán Valdés</a> (1915&ndash;1973), Mexican actor, singer and comedian</li><br/><li><a href="http://en.wikipedia.org/wiki/Gonzalo_Fern%C3%A1ndez_de_Oviedo_y_Vald%C3%A9s">Gonzalo Fernández de Oviedo y Valdés</a> (1478&ndash;1557), Spanish historian</li><br/><li><a href="http://en.wikipedia.org/wiki/Jer%C3%B3nimo_Vald%C3%A9s">Jerónimo Valdés</a> (1785–1855), Spanish general and governor of Cuba</li><br/><li><a href="http://en.wikipedia.org/wiki/Juan_de_Vald%C3%A9s">Juan de Valdés</a> (1500&ndash;1541), Spanish religious writer</li><br/><li><a href="http://en.wikipedia.org/wiki/Juan_Mel%C3%A9ndez_Vald%C3%A9s">Juan Meléndez Valdés</a> (1754&ndash;1817), Spanish poet</li><br/><li>Juan Valdez, a Costa Rican man whose affidavit certifying that he drinks Costa Rican coffee played a role in the <a href="http://en.wikipedia.org/wiki/Juan_Valdez_drinks_Costa_Rican_coffee">Juan Valdez drinks Costa Rican coffee</a> litigation</li><br/><li><a href="http://en.wikipedia.org/wiki/Jos%C3%A9_Ram%C3%B3n_Guizado_Vald%C3%A9s">José Ramón Guizado Valdés</a> (dates unknown), President of Panama 1955</li><br/><li><a href="http://en.wikipedia.org/wiki/Jos%C3%A9_Travassos_Valdez">José Travassos Valdez</a> (1787&ndash;1862), Portuguese soldier and statesman</li><br/><li><a href="http://en.wikipedia.org/wiki/Miguel_Alem%C3%A1n_Vald%C3%A9s">Miguel Alemán Valdés</a> (1902&ndash;1983), President of Mexico 1946&ndash;1952</li><br/><li><a href="http://en.wikipedia.org/wiki/Nelson_Haedo_Valdez">Nelson Haedo Valdez</a> (born 1983), Paraguayan footballer</li><br/><li><a href="http://en.wikipedia.org/wiki/Peter_Valdes">Peter Valdes</a> (died before 1219), founder of a Christian sect</li><br/><li><a href="http://en.wikipedia.org/wiki/Ramon_Maximiliano_Vald%C3%A9s">Ramon Maximiliano Valdés</a>, President of Panama 1916&ndash;1918</li><br/><li><a href="http://en.wikipedia.org/wiki/Ram%C3%B3n_Vald%C3%A9s">Ramón Valdés</a> (1923&ndash;1988), Mexican actor</li><br/><li><a href="http://en.wikipedia.org/wiki/Rodrigo_Valdez">Rodrigo Valdez</a> (born 1946), Colombian former middleweight boxer</li><br/><li><a href="http://en.wikipedia.org/wiki/Roy_Vald%C3%A9s">Roy Valdés</a> (born 1920), Cuban Major League Baseball player</li><br/><li><a href="http://en.wikipedia.org/wiki/V%C3%ADctor_Vald%C3%A9s">Víctor Valdés</a> (born 1982), Spanish football goalkeeper</li><br/><li><a href="http://en.wikipedia.org/wiki/Wendy_Valdez">Wendy Valdez</a> (born 1982), Filipina beauty queen, former reality star, and actress</li><br/></ul></ul><br/><br/><ul><li><b>Fictional persons</b></li><br/><ul><li><a href="http://en.wikipedia.org/wiki/Juan_Valdez">Juan Valdez</a>, fictional character appearing in advertisements for Colombian coffee</li><br/></ul></ul><br/><br/><ul><li><b>Place names</b></li><br/><ul><li><a href="http://en.wikipedia.org/wiki/Vald%C3%A9s_%28Asturias%29">Valdés (Asturias)</a>, a Spanish municipality in the province of Asturias, birthplace of the name.</li><br/><li><a href="http://en.wikipedia.org/wiki/Valdez%2C_Alaska">Valdez, Alaska</a>, seaport city in Alaska</li><br/><li><a href="http://en.wikipedia.org/wiki/Valdez_oil_terminal">Valdez oil terminal</a>, oil port in Valdez, Alaska, at the southern end of the Alaska Pipeline</li><br/><li><a href="http://en.wikipedia.org/wiki/Valdez%2C_California">Valdez, California</a>, in Yolo County</li><br/><li><a href="http://en.wikipedia.org/wiki/Valdez%2C_Esmeraldas">Valdez, Esmeraldas</a>, Ecuador</li><br/><li><a href="http://en.wikipedia.org/wiki/Valdes_Island">Valdes Island</a>, one of the Gulf Islands located in the Strait of Georgia, British Columbia, Canada</li><br/><li><a href="http://en.wikipedia.org/wiki/Valdes_Peninsula">Valdes Peninsula</a>, peninsula along the Atlantic coast of Argentina</li><br/></ul></ul><br/><br/><ul><li><b>Oil tanker</b></li><br/><ul><li><a href="http://en.wikipedia.org/wiki/Exxon_Valdez">Exxon Valdez</a>, oil tanker involved in an <a href="http://en.wikipedia.org/wiki/Exxon_Valdez_oil_spill">oil spill</a> in Alaska in 1989</li><br/><li><a href="http://en.wikipedia.org/wiki/Survivors_of_the_Valdez_Oil_Spill">Survivors of the Valdez Oil Spill</a>, organization that claims to represent the victims of the 1989 Exxon Valdez oil spill</li><br/></ul></ul><br/><br/><ul><li><b>Other</b></li><br/><ul><li><a href="http://en.wikipedia.org/wiki/Back_walkover">Valdez (gymnastics)</a>, a back walkover that begins in a sitting position</li><br/><li><a href="http://en.wikipedia.org/wiki/Valdez_Blockade">Valdez Blockade</a>, a protest by Alaskan fishermen in 1993</li><br/></ul><br/></ul><!-- EndTextHere --><br/><br/><a href="http://en.wikipedia.org/wiki/Valdez">Full Article</a><br/><br/><font color=#666666>All text is available under the terms of the <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation License.</a></font></font><p><br/><br/></td><td><!-- StartImageBlock --><table></table><!-- EndImageBlock --></td></tr></table><img style="display:none" width="1" height="1" src="http://www.google.com/maps/gen_204?ct=google_earth:popup&oi=wikipedia.n.20110207.en.en/Valdez&cad=lat:61.123,lon:-146.305,lod:12">]]></description>
+			<styleUrl>#106957703</styleUrl>
+			<Point>
+				<coordinates>-146.305,61.123,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Above Ground At This Point</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.3216553905672</longitude>
+				<latitude>66.2528564129523</latitude>
+				<altitude>0</altitude>
+				<heading>-1.986226528891693</heading>
+				<tilt>0</tilt>
+				<range>613.6075148360183</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.319432657794,66.25255278694836,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Crosses Over River</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.5388012582804</longitude>
+				<latitude>62.53445245377114</latitude>
+				<altitude>0</altitude>
+				<heading>2.386323274254902</heading>
+				<tilt>0</tilt>
+				<range>1090.406061091115</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_water</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.537296005219,62.53220371527351,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Crosses Over River</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.2326667186386</longitude>
+				<latitude>61.59730340138347</latitude>
+				<altitude>0</altitude>
+				<heading>2.651655439898357</heading>
+				<tilt>0</tilt>
+				<range>766.2432439317259</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_water</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.2282431797343,61.59601448705794,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Crosses Over River</name>
+			<open>1</open>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.1956589024449</longitude>
+				<latitude>61.4921124309104</latitude>
+				<altitude>0</altitude>
+				<heading>2.684166741083884</heading>
+				<tilt>0</tilt>
+				<range>489.9533501370798</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_water</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.1920582458344,61.49092932186007,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Crosses Over River</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.385869380693</longitude>
+				<latitude>61.21246324122356</latitude>
+				<altitude>0</altitude>
+				<heading>2.516290362356177</heading>
+				<tilt>0</tilt>
+				<range>1115.74511398228</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_water</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.3815159002617,61.21125303188158,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Crosses Over River</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.7446511270886</longitude>
+				<latitude>67.64707914131655</latitude>
+				<altitude>0</altitude>
+				<heading>-1.452141093628459</heading>
+				<tilt>0</tilt>
+				<range>917.1014048013856</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_water</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.741887631074,67.64572343301867,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Crosses Over River</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.0269141247933</longitude>
+				<latitude>67.46240023108041</latitude>
+				<altitude>0</altitude>
+				<heading>-1.712966626889338</heading>
+				<tilt>0</tilt>
+				<range>595.260154665593</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_water</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.024416409682,67.46349337399947,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Crosses Over River</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.0390642148934</longitude>
+				<latitude>67.46223128163021</latitude>
+				<altitude>0</altitude>
+				<heading>-1.724188785363933</heading>
+				<tilt>0</tilt>
+				<range>773.8982860572087</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_water</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.0353729016319,67.46191873888763,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Crosses Over River</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.2928240739305</longitude>
+				<latitude>67.01941657325777</latitude>
+				<altitude>0</altitude>
+				<heading>-1.958376647362609</heading>
+				<tilt>0</tilt>
+				<range>562.6896656970821</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_water</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.2915180752991,67.01909242688777,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Crosses Over Yukon River</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.7224404690058</longitude>
+				<latitude>65.87793064207651</latitude>
+				<altitude>0</altitude>
+				<heading>-1.438699248857466</heading>
+				<tilt>0</tilt>
+				<range>1098.042478863851</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_water0</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.7207051523955,65.87664060879791,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Crosses Over River</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.6969808206719</longitude>
+				<latitude>63.25626861113418</latitude>
+				<altitude>0</altitude>
+				<heading>3.262856511760599</heading>
+				<tilt>0</tilt>
+				<range>661.8690392682048</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_water</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.6954704838174,63.2550532072221,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Crosses Over Delta River</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.8546623341605</longitude>
+				<latitude>64.16157991657724</latitude>
+				<altitude>0</altitude>
+				<heading>3.074848396644584</heading>
+				<tilt>0</tilt>
+				<range>1663.734700172401</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_water0</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.8492727144498,64.15740558873958,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Crosses Over River</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4787076084339</longitude>
+				<latitude>62.07844997832182</latitude>
+				<altitude>0</altitude>
+				<heading>3.411144066602935</heading>
+				<tilt>0</tilt>
+				<range>771.8674945290063</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_water</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.474750244035,62.07731900554967,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Crosses Under Highway</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.4883172983859</longitude>
+				<latitude>66.89762354334988</latitude>
+				<altitude>0</altitude>
+				<heading>-2.13826794549728</heading>
+				<tilt>0</tilt>
+				<range>529.1183263822105</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_truck</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.4882756281311,66.89709437643532,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters and Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4715454112362</longitude>
+				<latitude>62.93549132197619</latitude>
+				<altitude>0</altitude>
+				<heading>2.445968507288676</heading>
+				<tilt>0</tilt>
+				<range>966.1099787868188</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4690895777936,62.93375007739376,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters and Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4688683858437</longitude>
+				<latitude>62.89682933328578</latitude>
+				<altitude>0</altitude>
+				<heading>2.448352076647408</heading>
+				<tilt>0</tilt>
+				<range>731.5971971108631</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4672883538782,62.89474545458914,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters and Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.468257321666</longitude>
+				<latitude>62.85973101120621</latitude>
+				<altitude>0</altitude>
+				<heading>2.448898136882777</heading>
+				<tilt>0</tilt>
+				<range>1330.909606318052</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4660209408766,62.85526417959224,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters and Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4613835137873</longitude>
+				<latitude>62.82188096374468</latitude>
+				<altitude>0</altitude>
+				<heading>2.455013113517999</heading>
+				<tilt>0</tilt>
+				<range>657.4700448136307</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4591241663106,62.82013067571035,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters and Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4348514857937</longitude>
+				<latitude>62.76958538736952</latitude>
+				<altitude>0</altitude>
+				<heading>2.478609961880148</heading>
+				<tilt>0</tilt>
+				<range>1236.178938283045</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4313174449863,62.76692907166542,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters and Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.5463619134476</longitude>
+				<latitude>62.50474960307221</latitude>
+				<altitude>0</altitude>
+				<heading>2.379615792622822</heading>
+				<tilt>0</tilt>
+				<range>1029.30243082102</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.5441666333852,62.50269133295823,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters and Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.5043322881337</longitude>
+				<latitude>62.25041206730238</latitude>
+				<altitude>0</altitude>
+				<heading>2.41688732494327</heading>
+				<tilt>0</tilt>
+				<range>1144.158149281963</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.5034323971295,62.24674055985204,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters and Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.2686309382096</longitude>
+				<latitude>61.86264777706927</latitude>
+				<altitude>0</altitude>
+				<heading>2.619886518998243</heading>
+				<tilt>0</tilt>
+				<range>1150.311147179192</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.2646720896762,61.85954494090793,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters and Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.3584661695453</longitude>
+				<latitude>68.42181288491739</latitude>
+				<altitude>0</altitude>
+				<heading>-1.093744799193412</heading>
+				<tilt>0</tilt>
+				<range>746.1400255448961</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.3580658236807,68.42212445037399,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters and Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.350967180375</longitude>
+				<latitude>67.1330533961726</latitude>
+				<altitude>0</altitude>
+				<heading>-2.011918842769654</heading>
+				<tilt>0</tilt>
+				<range>370.0582740625455</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.3486637192907,67.13235268960688,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters and Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.3390112721338</longitude>
+				<latitude>67.0593314847499</latitude>
+				<altitude>0</altitude>
+				<heading>-2.000904614309457</heading>
+				<tilt>0</tilt>
+				<range>473.4560625789887</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.3384042312669,67.05888697807657,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters and Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.3312885496271</longitude>
+				<latitude>67.0522015369865</latitude>
+				<altitude>0</altitude>
+				<heading>-1.993793063670535</heading>
+				<tilt>0</tilt>
+				<range>865.9096499469523</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.3361769696661,67.05430468473614,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters and Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.6684699774584</longitude>
+				<latitude>66.8129752556175</latitude>
+				<altitude>0</altitude>
+				<heading>-2.303915014875132</heading>
+				<tilt>0</tilt>
+				<range>1366.723936811919</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.6653561896707,66.81302019804669,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters and Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.7355800507911</longitude>
+				<latitude>65.85453683295309</latitude>
+				<altitude>0</altitude>
+				<heading>-1.45069025632905</heading>
+				<tilt>0</tilt>
+				<range>897.8393639562999</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.7356932046696,65.8536423375141,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters and Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.8194828774361</longitude>
+				<latitude>65.54071908311761</latitude>
+				<altitude>0</altitude>
+				<heading>-0.6156465038021464</heading>
+				<tilt>0</tilt>
+				<range>837.1620392595145</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.8194226533223,65.54041822617127,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters and Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.2850430513834</longitude>
+				<latitude>65.31403668718012</latitude>
+				<altitude>0</altitude>
+				<heading>-0.1296084408219894</heading>
+				<tilt>0</tilt>
+				<range>1616.686917136169</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.2798743257593,65.31133902276513,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-147.4602413831853</longitude>
+				<latitude>64.86089585700405</latitude>
+				<altitude>0</altitude>
+				<heading>0.6543904242983324</heading>
+				<tilt>0</tilt>
+				<range>419.1800991820113</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-147.4587354021908,64.85998885582143,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-147.6611746931399</longitude>
+				<latitude>64.94290611287745</latitude>
+				<altitude>0</altitude>
+				<heading>0.472395678223314</heading>
+				<tilt>0</tilt>
+				<range>542.2834307141271</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-147.6593842405094,64.94162704752351,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-147.0724224371828</longitude>
+				<latitude>64.69469402170442</latitude>
+				<altitude>0</altitude>
+				<heading>1.005142417911278</heading>
+				<tilt>0</tilt>
+				<range>628.9814530588379</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-147.0719271371563,64.69363803119751,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-146.8329606334563</longitude>
+				<latitude>64.54895445509658</latitude>
+				<altitude>0</altitude>
+				<heading>1.221433685225829</heading>
+				<tilt>0</tilt>
+				<range>675.1067320624277</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-146.8311333847541,64.54743282351014,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.8574385084874</longitude>
+				<latitude>64.16729324936446</latitude>
+				<altitude>0</altitude>
+				<heading>2.101030380881439</heading>
+				<tilt>0</tilt>
+				<range>1214.855993565024</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.8536708541119,64.16406341377956,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.8413666605904</longitude>
+				<latitude>63.74569253890802</latitude>
+				<altitude>0</altitude>
+				<heading>2.11573227417873</heading>
+				<tilt>0</tilt>
+				<range>784.6597186222391</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.8405468924688,63.74757830310811,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.8814585342218</longitude>
+				<latitude>63.62683961483491</latitude>
+				<altitude>0</altitude>
+				<heading>2.0798120611668</heading>
+				<tilt>0</tilt>
+				<range>981.3432854987923</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.878042627622,63.62521749718051,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.7010282833738</longitude>
+				<latitude>63.25770050523723</latitude>
+				<altitude>0</altitude>
+				<heading>2.241163051072581</heading>
+				<tilt>0</tilt>
+				<range>1021.333553675152</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.6979160768119,63.25527863940945,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.6363743673615</longitude>
+				<latitude>63.21174879685074</latitude>
+				<altitude>0</altitude>
+				<heading>2.298876887166027</heading>
+				<tilt>0</tilt>
+				<range>1093.525314041177</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.6431735688558,63.21248692183247,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.6354401302277</longitude>
+				<latitude>63.21059610038897</latitude>
+				<altitude>0</altitude>
+				<heading>2.299710538833228</heading>
+				<tilt>0</tilt>
+				<range>846.2609547897637</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.6390155374801,63.2099094812705,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.461878521972</longitude>
+				<latitude>63.03537746838752</latitude>
+				<altitude>0</altitude>
+				<heading>2.454580755426337</heading>
+				<tilt>0</tilt>
+				<range>620.1833187662969</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4596221381552,63.03378609980686,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4796860876515</longitude>
+				<latitude>62.98080410424577</latitude>
+				<altitude>0</altitude>
+				<heading>2.43871987154297</heading>
+				<tilt>0</tilt>
+				<range>824.6269981373723</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4770904619776,62.97852409961113,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4356747159403</longitude>
+				<latitude>62.75311615904636</latitude>
+				<altitude>0</altitude>
+				<heading>2.477878550333186</heading>
+				<tilt>0</tilt>
+				<range>1229.04079431569</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4299219886395,62.75416714945932,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4351087069018</longitude>
+				<latitude>62.71671465671403</latitude>
+				<altitude>0</altitude>
+				<heading>2.478382998449175</heading>
+				<tilt>0</tilt>
+				<range>1819.958532514822</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4308105535482,62.71729895691146,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4468935438791</longitude>
+				<latitude>62.68655041602462</latitude>
+				<altitude>0</altitude>
+				<heading>2.467913633860214</heading>
+				<tilt>0</tilt>
+				<range>983.3536507871784</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4422210012596,62.68652083104006,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4762014528386</longitude>
+				<latitude>62.6588312860401</latitude>
+				<altitude>0</altitude>
+				<heading>2.441877459543667</heading>
+				<tilt>0</tilt>
+				<range>987.0370166630017</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.474335783484,62.65883722405245,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.5138790529714</longitude>
+				<latitude>62.56131704063994</latitude>
+				<altitude>0</altitude>
+				<heading>2.408438166722333</heading>
+				<tilt>0</tilt>
+				<range>1159.613239011182</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.5106659537407,62.56263147416421,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4963155682971</longitude>
+				<latitude>62.11010733459024</latitude>
+				<altitude>0</altitude>
+				<heading>2.423975630940389</heading>
+				<tilt>0</tilt>
+				<range>402.6717690064551</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4960944106816,62.10980162480001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4824957007576</longitude>
+				<latitude>62.08800782362798</latitude>
+				<altitude>0</altitude>
+				<heading>2.436189065166189</heading>
+				<tilt>0</tilt>
+				<range>721.1242942839979</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4811993627968,62.08778035337723,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.3527274678604</longitude>
+				<latitude>61.97132394250959</latitude>
+				<altitude>0</altitude>
+				<heading>2.545687653465736</heading>
+				<tilt>0</tilt>
+				<range>1235.441735348998</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.3509565711316,61.9694956684916,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.1933226080819</longitude>
+				<latitude>61.78672771498907</latitude>
+				<altitude>0</altitude>
+				<heading>2.686272115306773</heading>
+				<tilt>0</tilt>
+				<range>832.9668072062079</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.1925305744138,61.7878335731241,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.2179983087607</longitude>
+				<latitude>61.66789809167872</latitude>
+				<altitude>0</altitude>
+				<heading>2.664562351029841</heading>
+				<tilt>0</tilt>
+				<range>644.641681756375</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.2139760181624,61.66961476321593,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.2192809554748</longitude>
+				<latitude>61.65481273198713</latitude>
+				<altitude>0</altitude>
+				<heading>2.663433420035091</heading>
+				<tilt>0</tilt>
+				<range>647.5495628430165</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.2132468839924,61.65665370311321,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.2572409479132</longitude>
+				<latitude>61.51989379150329</latitude>
+				<altitude>0</altitude>
+				<heading>2.630038265747219</heading>
+				<tilt>0</tilt>
+				<range>730.6381780218381</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.2548568827371,61.52113136919777,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.12616596151</longitude>
+				<latitude>61.46328936429546</latitude>
+				<altitude>0</altitude>
+				<heading>2.74418707213476</heading>
+				<tilt>0</tilt>
+				<range>943.9607462576369</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.1242162836104,61.46291300575335,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.430081492599</longitude>
+				<latitude>68.24918333591482</latitude>
+				<altitude>0</altitude>
+				<heading>-1.160255083671522</heading>
+				<tilt>0</tilt>
+				<range>445.9613569433577</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.4293007136047,68.24859065443367,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.5508103606045</longitude>
+				<latitude>68.08961589534499</latitude>
+				<altitude>0</altitude>
+				<heading>-1.272278685585911</heading>
+				<tilt>0</tilt>
+				<range>670.7559796018879</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.5463579433825,68.08993367418685,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.8366590157539</longitude>
+				<latitude>67.83044291066422</latitude>
+				<altitude>0</altitude>
+				<heading>-1.537313550939944</heading>
+				<tilt>0</tilt>
+				<range>842.7382061690356</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.8344463603287,67.83216535401674,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.7972379309097</longitude>
+				<latitude>67.61750442108273</latitude>
+				<altitude>0</altitude>
+				<heading>-1.50077237555759</heading>
+				<tilt>0</tilt>
+				<range>941.246194763579</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.793274253021,67.62059406609217,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.8195990939278</longitude>
+				<latitude>67.57610433334747</latitude>
+				<altitude>0</altitude>
+				<heading>-1.521443990646408</heading>
+				<tilt>0</tilt>
+				<range>940.6975141529368</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.814074562626,67.57681000326114,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.8518982683849</longitude>
+				<latitude>67.51878423515487</latitude>
+				<altitude>0</altitude>
+				<heading>-1.551298630446393</heading>
+				<tilt>0</tilt>
+				<range>570.4999367692753</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.8491187399561,67.51911637386554,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.0795050316466</longitude>
+				<latitude>67.43754157650015</latitude>
+				<altitude>0</altitude>
+				<heading>-1.761538521638427</heading>
+				<tilt>0</tilt>
+				<range>786.2940889834885</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.0834769607238,67.43726022172687,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.1025319669626</longitude>
+				<latitude>67.40223137536754</latitude>
+				<altitude>0</altitude>
+				<heading>-1.782799278561821</heading>
+				<tilt>0</tilt>
+				<range>786.9371134802472</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.0992428157744,67.40383973586624,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.1253356116937</longitude>
+				<latitude>67.38104477771407</latitude>
+				<altitude>0</altitude>
+				<heading>-1.803850135061067</heading>
+				<tilt>0</tilt>
+				<range>788.2383996884214</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.1187943113916,67.38230579384506,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.1507847578391</longitude>
+				<latitude>67.34214858148901</latitude>
+				<altitude>0</altitude>
+				<heading>-1.827337556074292</heading>
+				<tilt>0</tilt>
+				<range>810.9638710171635</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.1463398062438,67.34375125048068,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.183213508047</longitude>
+				<latitude>67.25607280909527</latitude>
+				<altitude>0</altitude>
+				<heading>-1.857255817459488</heading>
+				<tilt>0</tilt>
+				<range>836.9434516129836</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.1792384504349,67.25890147143748,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.2920878980827</longitude>
+				<latitude>67.19761678541262</latitude>
+				<altitude>0</altitude>
+				<heading>-1.95764608659427</heading>
+				<tilt>0</tilt>
+				<range>843.1344988721702</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.2840543654563,67.2001790136126,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.3562120388082</longitude>
+				<latitude>67.1595419535559</latitude>
+				<altitude>0</altitude>
+				<heading>-2.016751405269765</heading>
+				<tilt>0</tilt>
+				<range>857.0153566731721</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.3501258281885,67.16219216487683,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.5229174006087</longitude>
+				<latitude>66.88479633944139</latitude>
+				<altitude>0</altitude>
+				<heading>-2.17009094604726</heading>
+				<tilt>0</tilt>
+				<range>732.346725441223</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.5195534816057,66.88530947666243,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.5970611909396</longitude>
+				<latitude>66.83797941971075</latitude>
+				<altitude>0</altitude>
+				<heading>-2.238266528045835</heading>
+				<tilt>0</tilt>
+				<range>1086.281485953942</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.5906675098256,66.8395176678759,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.681915998513</longitude>
+				<latitude>66.76394574055053</latitude>
+				<altitude>0</altitude>
+				<heading>-2.316274685689512</heading>
+				<tilt>0</tilt>
+				<range>1653.6318300942</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.6756667168414,66.76445436935511,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.7300700756429</longitude>
+				<latitude>66.53296661557326</latitude>
+				<altitude>0</altitude>
+				<heading>-2.360444298462173</heading>
+				<tilt>0</tilt>
+				<range>636.4375766487455</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.7254704896279,66.53485834077989,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.7236161694237</longitude>
+				<latitude>66.51973352375556</latitude>
+				<altitude>0</altitude>
+				<heading>-2.35452461788553</heading>
+				<tilt>0</tilt>
+				<range>688.6237538696533</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.7201266050902,66.52152252335019,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.7179825201649</longitude>
+				<latitude>66.5031613771266</latitude>
+				<altitude>0</altitude>
+				<heading>-2.349357964582882</heading>
+				<tilt>0</tilt>
+				<range>668.5159771609917</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.7149627257302,66.50553718092198,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.6372706899348</longitude>
+				<latitude>66.44051555035988</latitude>
+				<altitude>0</altitude>
+				<heading>-2.275354664780953</heading>
+				<tilt>0</tilt>
+				<range>1085.350694544716</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.633997309719,66.4413107418317,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.5248484489939</longitude>
+				<latitude>66.39152191856334</latitude>
+				<altitude>0</altitude>
+				<heading>-2.17232109752404</heading>
+				<tilt>0</tilt>
+				<range>976.3406032399731</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.5212949628219,66.39382174899917,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.3055379406353</longitude>
+				<latitude>66.23914953856382</latitude>
+				<altitude>0</altitude>
+				<heading>-1.971471177386194</heading>
+				<tilt>0</tilt>
+				<range>1200.811682676198</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.3016844299634,66.2402231488019,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.775122554302</longitude>
+				<latitude>65.51789992919201</latitude>
+				<altitude>0</altitude>
+				<heading>-0.575270535793233</heading>
+				<tilt>0</tilt>
+				<range>1122.386990149569</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.774927609956,65.52253940434981,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.692257315372</longitude>
+				<latitude>65.49265963728729</latitude>
+				<altitude>0</altitude>
+				<heading>-0.499862236149238</heading>
+				<tilt>0</tilt>
+				<range>1140.091071212244</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.6906257209607,65.49139511317688,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.5826717009428</longitude>
+				<latitude>65.43665320333949</latitude>
+				<altitude>0</altitude>
+				<heading>-0.4001722240582146</heading>
+				<tilt>0</tilt>
+				<range>736.5782669212847</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.5813240227734,65.43582426337135,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.4602161618201</longitude>
+				<latitude>65.40560843354643</latitude>
+				<altitude>0</altitude>
+				<heading>-0.2888149815540991</heading>
+				<tilt>0</tilt>
+				<range>1093.851872367886</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.4599715771899,65.40562651570249,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.4155337039595</longitude>
+				<latitude>65.36581225664776</latitude>
+				<altitude>0</altitude>
+				<heading>-0.2481932470243098</heading>
+				<tilt>0</tilt>
+				<range>916.2688766502514</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.4134851861677,65.36590510689528,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.24675669952</longitude>
+				<latitude>65.29487981617498</latitude>
+				<altitude>0</altitude>
+				<heading>-0.09482432697063886</heading>
+				<tilt>0</tilt>
+				<range>1641.678375967123</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.2456118120037,65.29485431454667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.1967150320017</longitude>
+				<latitude>65.27054313106856</latitude>
+				<altitude>0</altitude>
+				<heading>-0.04936656457242954</heading>
+				<tilt>0</tilt>
+				<range>860.5444972876943</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.194771412151,65.26943342351198,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.1518754154321</longitude>
+				<latitude>65.22895986709933</latitude>
+				<altitude>0</altitude>
+				<heading>-0.00864029191014614</heading>
+				<tilt>0</tilt>
+				<range>616.5916181054762</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.1512170635841,65.23071818926808,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-147.8135157530076</longitude>
+				<latitude>65.0611847340374</latitude>
+				<altitude>0</altitude>
+				<heading>0.29834235923995</heading>
+				<tilt>0</tilt>
+				<range>1125.874292230924</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-147.8119063000062,65.06188502745327,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-147.7908886464365</longitude>
+				<latitude>65.04807540356816</latitude>
+				<altitude>0</altitude>
+				<heading>0.3188585243967696</heading>
+				<tilt>0</tilt>
+				<range>1004.059654118407</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-147.7886345039793,65.04806689151896,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-147.7181282853534</longitude>
+				<latitude>65.02193283215097</latitude>
+				<altitude>0</altitude>
+				<heading>0.3848179628212806</heading>
+				<tilt>0</tilt>
+				<range>1054.111157984598</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-147.7167924522403,65.02216818386405,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.8458877808906</longitude>
+				<latitude>64.15606646521692</latitude>
+				<altitude>0</altitude>
+				<heading>2.111426156073188</heading>
+				<tilt>0</tilt>
+				<range>822.3343998924211</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi0</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.8436094082551,64.15405059608665,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.7344308818379</longitude>
+				<latitude>63.37053428182763</latitude>
+				<altitude>0</altitude>
+				<heading>3.229414237088787</heading>
+				<tilt>0</tilt>
+				<range>1066.574678803157</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi0</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.732192373211,63.3700902859972,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.7373435369461</longitude>
+				<latitude>63.32424681890812</latitude>
+				<altitude>0</altitude>
+				<heading>3.226810709946493</heading>
+				<tilt>0</tilt>
+				<range>431.8010643315511</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi0</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.7356933537792,63.32330148698416,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.5841564611368</longitude>
+				<latitude>70.08943366610799</latitude>
+				<altitude>0</altitude>
+				<heading>0.6359479034496337</heading>
+				<tilt>0</tilt>
+				<range>833.7842492894678</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi0</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.5823959761898,70.09088025506594,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.5561833895169</longitude>
+				<latitude>69.43423008891989</latitude>
+				<altitude>0</altitude>
+				<heading>0.6618170139939253</heading>
+				<tilt>0</tilt>
+				<range>830.8740155475653</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi0</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.5645524871671,69.43326535790182,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.8340579683607</longitude>
+				<latitude>68.84774734167421</latitude>
+				<altitude>0</altitude>
+				<heading>0.4018501949055586</heading>
+				<tilt>0</tilt>
+				<range>438.0167975556458</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi0</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.833238231176,68.84709252288089,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Enters Underground 1</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.2339303773065</longitude>
+				<latitude>61.61054232122729</latitude>
+				<altitude>0</altitude>
+				<heading>2.710487253478262</heading>
+				<tilt>0</tilt>
+				<range>810.829872891632</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.2314972989105,61.6114566098825,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits and Enters Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4652566417828</longitude>
+				<latitude>62.63723353499141</latitude>
+				<altitude>0</altitude>
+				<heading>2.451598544148652</heading>
+				<tilt>0</tilt>
+				<range>1023.049037585529</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4645093337316,62.6366213942067,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.9016985939189</longitude>
+				<latitude>68.76269075992377</latitude>
+				<altitude>0</altitude>
+				<heading>-0.1643783827757256</heading>
+				<tilt>0</tilt>
+				<range>615.7737470007227</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.9002057428761,68.76319293550799,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-147.5092168459499</longitude>
+				<latitude>64.8877042617324</latitude>
+				<altitude>0</altitude>
+				<heading>0.6100494812410746</heading>
+				<tilt>0</tilt>
+				<range>404.9891366488095</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-147.5078942582225,64.88684660235978,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-147.0063467575603</longitude>
+				<latitude>64.65756377028272</latitude>
+				<altitude>0</altitude>
+				<heading>1.064870290374557</heading>
+				<tilt>0</tilt>
+				<range>686.7046474095143</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-147.0025705955437,64.65490938670503,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-147.1173007276112</longitude>
+				<latitude>64.70860772708616</latitude>
+				<altitude>0</altitude>
+				<heading>0.9645687527717206</heading>
+				<tilt>0</tilt>
+				<range>486.8360772666552</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-147.11523162134,64.70752673011988,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-146.8188075849939</longitude>
+				<latitude>64.54236357048728</latitude>
+				<altitude>0</altitude>
+				<heading>1.234220367360676</heading>
+				<tilt>0</tilt>
+				<range>559.6780060478335</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-146.8166747946565,64.54122120224567,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.8554154644369</longitude>
+				<latitude>64.16274550339345</latitude>
+				<altitude>0</altitude>
+				<heading>2.102851258383177</heading>
+				<tilt>0</tilt>
+				<range>927.2244420926272</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.8527340262133,64.16103105967719,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.7856665317958</longitude>
+				<latitude>63.8683333629433</latitude>
+				<altitude>0</altitude>
+				<heading>2.165708874228963</heading>
+				<tilt>0</tilt>
+				<range>568.143038791059</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.7848446149323,63.86853342450589,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.8413666605904</longitude>
+				<latitude>63.74569253890802</latitude>
+				<altitude>0</altitude>
+				<heading>2.11573227417873</heading>
+				<tilt>0</tilt>
+				<range>784.6597186222391</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.8409457461302,63.7459696955762,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.74789135726</longitude>
+				<latitude>63.41283530817995</latitude>
+				<altitude>0</altitude>
+				<heading>2.199317633173731</heading>
+				<tilt>0</tilt>
+				<range>1011.35495019305</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.7463464268582,63.41112978653903,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.6567096503178</longitude>
+				<latitude>63.22121636712046</latitude>
+				<altitude>0</altitude>
+				<heading>2.280733711269045</heading>
+				<tilt>0</tilt>
+				<range>1256.342384472392</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.6520093401249,63.21955413584397,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.6363743673615</longitude>
+				<latitude>63.21174879685074</latitude>
+				<altitude>0</altitude>
+				<heading>2.298876887166027</heading>
+				<tilt>0</tilt>
+				<range>1093.525314041177</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.6412458228893,63.21122308720458,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.461878521972</longitude>
+				<latitude>63.03537746838752</latitude>
+				<altitude>0</altitude>
+				<heading>2.454580755426337</heading>
+				<tilt>0</tilt>
+				<range>620.1833187662969</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4593424324451,63.03322366985878,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4751052217588</longitude>
+				<latitude>62.94714287081887</latitude>
+				<altitude>0</altitude>
+				<heading>2.442798574788743</heading>
+				<tilt>0</tilt>
+				<range>566.9121998388188</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4726673937889,62.94566827367159,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4335235283419</longitude>
+				<latitude>62.73733602309193</latitude>
+				<altitude>0</altitude>
+				<heading>2.479790899374802</heading>
+				<tilt>0</tilt>
+				<range>1222.193666681754</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4318845536435,62.73474164796099,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4402355342136</longitude>
+				<latitude>62.69382278615182</latitude>
+				<altitude>0</altitude>
+				<heading>2.4738290110914</heading>
+				<tilt>0</tilt>
+				<range>1876.373868090008</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4359629416224,62.69231808232359,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4713086644522</longitude>
+				<latitude>62.66858098077267</latitude>
+				<altitude>0</altitude>
+				<heading>2.446223480783696</heading>
+				<tilt>0</tilt>
+				<range>976.7292711787981</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4695953850243,62.66613415812815,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4794070808402</longitude>
+				<latitude>62.60249450045738</latitude>
+				<altitude>0</altitude>
+				<heading>2.439036245319257</heading>
+				<tilt>0</tilt>
+				<range>1098.708396629793</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4784085831905,62.60052340197471,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.5320457902348</longitude>
+				<latitude>62.54100695724482</latitude>
+				<altitude>0</altitude>
+				<heading>2.392317118676319</heading>
+				<tilt>0</tilt>
+				<range>1081.438090042366</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.5309203994464,62.53941093171391,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4968879518186</longitude>
+				<latitude>62.10719283216368</latitude>
+				<altitude>0</altitude>
+				<heading>2.423469779315639</heading>
+				<tilt>0</tilt>
+				<range>540.2641703858212</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4960855433992,62.10548100811895,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.4798106633272</longitude>
+				<latitude>62.08011560391295</latitude>
+				<altitude>0</altitude>
+				<heading>2.438561920795169</heading>
+				<tilt>0</tilt>
+				<range>749.0190358690921</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.4758278353408,62.08012548703012,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.3259639328047</longitude>
+				<latitude>61.95410838699073</latitude>
+				<altitude>0</altitude>
+				<heading>2.569310165640886</heading>
+				<tilt>0</tilt>
+				<range>1284.815216745829</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.323766423804,61.94907922750459,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.1742426000906</longitude>
+				<latitude>61.76783930740526</latitude>
+				<altitude>0</altitude>
+				<heading>2.703083933547052</heading>
+				<tilt>0</tilt>
+				<range>787.4316310756825</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.171756705992,61.76690280686029,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.2186834288481</longitude>
+				<latitude>61.66090997373924</latitude>
+				<altitude>0</altitude>
+				<heading>2.663959320215694</heading>
+				<tilt>0</tilt>
+				<range>641.1591293252693</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.2135390175685,61.66053074641282,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.2208884475127</longitude>
+				<latitude>61.63839767797114</latitude>
+				<altitude>0</altitude>
+				<heading>2.662018770505466</heading>
+				<tilt>0</tilt>
+				<range>675.18178334327</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.221404816133,61.63741353103406,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.2437518543488</longitude>
+				<latitude>61.58245413066474</latitude>
+				<altitude>0</altitude>
+				<heading>2.641905507446799</heading>
+				<tilt>0</tilt>
+				<range>748.2106542904462</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.2470462990684,61.58109990469896,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.1423274898075</longitude>
+				<latitude>61.47278685536838</latitude>
+				<altitude>0</altitude>
+				<heading>2.729988259698253</heading>
+				<tilt>0</tilt>
+				<range>335.0714652649364</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.1409698926541,61.4726139939028,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.5298937176743</longitude>
+				<latitude>68.10602285076374</latitude>
+				<altitude>0</altitude>
+				<heading>-1.252872713399037</heading>
+				<tilt>0</tilt>
+				<range>785.6237943126092</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.5260000096185,68.10653129795139,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.8328922221619</longitude>
+				<latitude>67.84174777032936</latitude>
+				<altitude>0</altitude>
+				<heading>-1.533825393488661</heading>
+				<tilt>0</tilt>
+				<range>603.3431595892646</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.8323923098135,67.84279070292936,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.792860860824</longitude>
+				<latitude>67.77221658995724</latitude>
+				<altitude>0</altitude>
+				<heading>-1.49676475268883</heading>
+				<tilt>0</tilt>
+				<range>882.4510869825739</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.789233265976,67.77114610123745,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.7966086845292</longitude>
+				<latitude>67.60783059199039</latitude>
+				<altitude>0</altitude>
+				<heading>-1.500190748931837</heading>
+				<tilt>0</tilt>
+				<range>942.4128058403063</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.7916230412074,67.61017658106667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.8190942995493</longitude>
+				<latitude>67.56885238653241</latitude>
+				<altitude>0</altitude>
+				<heading>-1.520977377458621</heading>
+				<tilt>0</tilt>
+				<range>910.3065993355923</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.8240245635809,67.57083889349312,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.8596602415312</longitude>
+				<latitude>67.50833268012849</latitude>
+				<altitude>0</altitude>
+				<heading>-1.558470374405273</heading>
+				<tilt>0</tilt>
+				<range>568.7031406060162</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.8563866243756,67.50958938649839,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.0791043441579</longitude>
+				<latitude>67.43254156279464</latitude>
+				<altitude>0</altitude>
+				<heading>-1.761168508749649</heading>
+				<tilt>0</tilt>
+				<range>776.4898375396043</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.08399933607,67.43152117993331,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.1022752239684</longitude>
+				<latitude>67.39906134884501</latitude>
+				<altitude>0</altitude>
+				<heading>-1.782562249693237</heading>
+				<tilt>0</tilt>
+				<range>784.5537414181673</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.1043062399683,67.39826957775922,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.1248384997777</longitude>
+				<latitude>67.37497245511007</latitude>
+				<altitude>0</altitude>
+				<heading>-1.80339126961885</heading>
+				<tilt>0</tilt>
+				<range>783.5855193207159</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.1247323926988,67.37447384268751,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.1744535194023</longitude>
+				<latitude>67.27637290475708</latitude>
+				<altitude>0</altitude>
+				<heading>-1.84917680902415</heading>
+				<tilt>0</tilt>
+				<range>823.7701156320601</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.1737614497781,67.2761146047869,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.183213508047</longitude>
+				<latitude>67.25607280909527</latitude>
+				<altitude>0</altitude>
+				<heading>-1.857255817459488</heading>
+				<tilt>0</tilt>
+				<range>836.9434516129836</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.1891001774642,67.25329823138742,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.3181640619883</longitude>
+				<latitude>67.18270932545862</latitude>
+				<altitude>0</altitude>
+				<heading>-1.981683303939443</heading>
+				<tilt>0</tilt>
+				<range>842.6262747550862</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.3128984495133,67.18493948201927,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.3586220759623</longitude>
+				<latitude>67.15662025145504</latitude>
+				<altitude>0</altitude>
+				<heading>-2.018972430336181</heading>
+				<tilt>0</tilt>
+				<range>406.0491713385003</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.3573185210101,67.15676456734364,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.5244644642065</longitude>
+				<latitude>66.88207308014709</latitude>
+				<altitude>0</altitude>
+				<heading>-2.171513845630419</heading>
+				<tilt>0</tilt>
+				<range>736.2022734352524</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.5269775134186,66.88112910847427,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.5970611909396</longitude>
+				<latitude>66.83797941971075</latitude>
+				<altitude>0</altitude>
+				<heading>-2.238266528045835</heading>
+				<tilt>0</tilt>
+				<range>1086.281485953942</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.6014067246071,66.83632281644192,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.7315761206691</longitude>
+				<latitude>66.54750755559739</latitude>
+				<altitude>0</altitude>
+				<heading>-2.361825853633377</heading>
+				<tilt>0</tilt>
+				<range>775.2139525096296</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.7305275189515,66.54684003391583,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.7293033446259</longitude>
+				<latitude>66.52555730204841</latitude>
+				<altitude>0</altitude>
+				<heading>-2.359741004005551</heading>
+				<tilt>0</tilt>
+				<range>752.3540145430929</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.7213245351123,66.52522994137468,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.723500005911</longitude>
+				<latitude>66.50967670848415</latitude>
+				<altitude>0</altitude>
+				<heading>-2.354418045323232</heading>
+				<tilt>0</tilt>
+				<range>760.0464581045883</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.7172930339972,66.51112449825941,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.703813134279</longitude>
+				<latitude>66.4897986336443</latitude>
+				<altitude>0</altitude>
+				<heading>-2.336364359458287</heading>
+				<tilt>0</tilt>
+				<range>482.9672238951133</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.7022823334398,66.4895344225518,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.5760538337634</longitude>
+				<latitude>66.41673065223492</latitude>
+				<altitude>0</altitude>
+				<heading>-2.219246290755811</heading>
+				<tilt>0</tilt>
+				<range>1028.374555784043</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.5756928305373,66.41520434916023,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.2863501155328</longitude>
+				<latitude>66.22935592822461</latitude>
+				<altitude>0</altitude>
+				<heading>-1.953910186266467</heading>
+				<tilt>0</tilt>
+				<range>1228.664775930764</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.2763973996676,66.22820482875582,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.759706218669</longitude>
+				<latitude>65.5174772712183</latitude>
+				<altitude>0</altitude>
+				<heading>-0.5612403021314806</heading>
+				<tilt>0</tilt>
+				<range>1021.668564285597</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.7516973527088,65.51470063998319,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.6198159300378</longitude>
+				<latitude>65.45528021577074</latitude>
+				<altitude>0</altitude>
+				<heading>-0.4339571622052251</heading>
+				<tilt>0</tilt>
+				<range>872.2735790856758</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.6164096347281,65.45543894011402,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.5124360676204</longitude>
+				<latitude>65.41341071205395</latitude>
+				<altitude>0</altitude>
+				<heading>-0.3362973812410002</heading>
+				<tilt>0</tilt>
+				<range>1254.810184489817</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.5071604692995,65.41194769253343,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.4423635973334</longitude>
+				<latitude>65.38349153181835</latitude>
+				<altitude>0</altitude>
+				<heading>-0.2725836969403129</heading>
+				<tilt>0</tilt>
+				<range>1782.798923184176</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.4355154245511,65.38375796542364,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.3938050534066</longitude>
+				<latitude>65.35431562165277</latitude>
+				<altitude>0</altitude>
+				<heading>-0.2284429067540008</heading>
+				<tilt>0</tilt>
+				<range>920.8104205065416</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.3916908587179,65.3547711799703,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.2392743613878</longitude>
+				<latitude>65.29143589470345</latitude>
+				<altitude>0</altitude>
+				<heading>-0.08802697593510422</heading>
+				<tilt>0</tilt>
+				<range>1625.186574084031</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.2293097302442,65.28917503983062,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.1526281851589</longitude>
+				<latitude>65.25224901668122</latitude>
+				<altitude>0</altitude>
+				<heading>-0.009325882085231914</heading>
+				<tilt>0</tilt>
+				<range>990.3987958883843</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.1528490450857,65.2518438182266,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-147.9884927197066</longitude>
+				<latitude>65.13488969918204</latitude>
+				<altitude>0</altitude>
+				<heading>0.1396382226676226</heading>
+				<tilt>0</tilt>
+				<range>666.2469152883832</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-147.9865822631732,65.13434911771667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-147.8135157530076</longitude>
+				<latitude>65.0611847340374</latitude>
+				<altitude>0</altitude>
+				<heading>0.29834235923995</heading>
+				<tilt>0</tilt>
+				<range>1125.874292230924</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-147.8072348949573,65.05838576772037,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-147.7540061531342</longitude>
+				<latitude>65.02674049798856</latitude>
+				<altitude>0</altitude>
+				<heading>0.3522955863217587</heading>
+				<tilt>0</tilt>
+				<range>877.6638278951034</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-147.7513456322399,65.02628837946442,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-147.667618219493</longitude>
+				<latitude>64.94857073146061</latitude>
+				<altitude>0</altitude>
+				<heading>0.4305992076251555</heading>
+				<tilt>0</tilt>
+				<range>811.9374327398481</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-147.6661690989931,64.94858423455212,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.7389493953055</longitude>
+				<latitude>63.31472044700622</latitude>
+				<altitude>0</altitude>
+				<heading>3.225376062464706</heading>
+				<tilt>0</tilt>
+				<range>546.2142432805279</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi0</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.7363743918934,63.31360255516452,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.5684505808093</longitude>
+				<latitude>69.52053708899503</latitude>
+				<altitude>0</altitude>
+				<heading>0.6503264757504337</heading>
+				<tilt>0</tilt>
+				<range>711.625492478473</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi0</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.5669605281567,69.5186306183695,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Exits Underground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.8298704184202</longitude>
+				<latitude>69.10703925880245</latitude>
+				<altitude>0</altitude>
+				<heading>0.4057768551994527</heading>
+				<tilt>0</tilt>
+				<range>820.1659179409645</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi0</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.8279856144812,69.10783062687329,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline ExitsUnderground</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.742467612924</longitude>
+				<latitude>63.33111146404357</latitude>
+				<altitude>0</altitude>
+				<heading>3.222199037144584</heading>
+				<tilt>0</tilt>
+				<range>1587.873369211154</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_poi0</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.740008641265,63.32732865185792,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Pump Facility</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.362405143672</longitude>
+				<latitude>68.42448073115838</latitude>
+				<altitude>0</altitude>
+				<heading>-0.09052145660001131</heading>
+				<tilt>0</tilt>
+				<range>910.968351139311</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_homegardenbusiness</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.3589626262248,68.42255425964272,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Pump Station</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.5552809554731</longitude>
+				<latitude>69.4616384879081</latitude>
+				<altitude>0</altitude>
+				<heading>0.662662011350437</heading>
+				<tilt>0</tilt>
+				<range>832.2198432304658</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_homegardenbusiness1</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.5620615752951,69.45931626405339,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Pump Station</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.8364558650161</longitude>
+				<latitude>68.84673736582661</latitude>
+				<altitude>0</altitude>
+				<heading>0.3996137355660938</heading>
+				<tilt>0</tilt>
+				<range>1155.057473206554</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_homegardenbusiness1</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.8302631158551,68.84270172853422,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Pump Station</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-150.6720412858543</longitude>
+				<latitude>66.81682760449822</latitude>
+				<altitude>0</altitude>
+				<heading>-1.300328023751965</heading>
+				<tilt>0</tilt>
+				<range>1835.76460029162</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_homegardenbusiness</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-150.6632836262421,66.81308585764329,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Pump Station</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-149.737008443573</longitude>
+				<latitude>65.85593436850368</latitude>
+				<altitude>0</altitude>
+				<heading>-0.4451093837600569</heading>
+				<tilt>0</tilt>
+				<range>1021.535329494407</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_homegardenbusiness</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-149.7362622036908,65.85340815636957,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Pump Station</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-148.2840997695497</longitude>
+				<latitude>65.31346388564779</latitude>
+				<altitude>0</altitude>
+				<heading>0.8783519223383035</heading>
+				<tilt>0</tilt>
+				<range>982.4281017578674</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_homegardenbusiness</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-148.2774821300111,65.31178265146815,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Pump Station</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-146.8224037641472</longitude>
+				<latitude>64.54644482804139</latitude>
+				<altitude>0</altitude>
+				<heading>2.202270020990398</heading>
+				<tilt>0</tilt>
+				<range>2371.161166677638</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_homegardenbusiness</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-146.8192089579351,64.54409080648634,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Pump Station</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.7707815815759</longitude>
+				<latitude>63.94424668133289</latitude>
+				<altitude>0</altitude>
+				<heading>3.150380181420351</heading>
+				<tilt>0</tilt>
+				<range>3064.529746673304</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_homegardenbusiness20</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.7674950984186,63.9309406601304,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Pump Station</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-145.1567819745346</longitude>
+				<latitude>61.48019736053865</latitude>
+				<altitude>0</altitude>
+				<heading>3.695020680708467</heading>
+				<tilt>0</tilt>
+				<range>2183.012839610085</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_homegardenbusiness1</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-145.1427851508365,61.47626089273333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Route</name>
+			<styleUrl>#msn_ylw-pushpin</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<coordinates>
+					-148.621249859213,70.2560341843142,0 -148.6300523341474,70.253596089867,0 -148.6332278119488,70.25043014584347,0 -148.6392888996644,70.24617683942223,0 -148.6447082704814,70.24369790457754,0 -148.6525252448035,70.23900673826054,0 -148.6573634714813,70.23674714792955,0 -148.6681388064583,70.22765770452472,0 -148.6656747668333,70.21415917374614,0 -148.6522834913505,70.1894910340145,0 -148.6393871924416,70.16388998298807,0 -148.6262768232748,70.14252455766753,0 -148.6076512306124,70.11281923196877,0 -148.5906096262828,70.0988702213531,0 -148.5835642948631,70.09265710694147,0 -148.5810242474208,70.08990404787723,0 -148.5825210268199,70.08584761088852,0 -148.6666693881013,70.01257872848299,0 -148.6682201989349,70.00904114327452,0 -148.673556942831,70.00460852456105,0 -148.6752513973119,69.99632258063141,0 -148.6851665930269,69.9887162974368,0 -148.6930148436258,69.97939418389059,0 -148.7220728455212,69.96433870456181,0 -148.7243797540248,69.96166639814369,0 -148.7252851585765,69.95766076966896,0 -148.7388781280843,69.92713996968134,0 -148.7572893316097,69.910045293674,0 -148.7669761120363,69.87906657545261,0 -148.7685291933368,69.87155774340091,0 -148.7682323015961,69.86230146879967,0 -148.7566653964048,69.8509056074064,0 -148.7542868325769,69.84229345313682,0 -148.7582626068723,69.82789874780158,0 -148.7563324544248,69.81484695608027,0 -148.7205400476547,69.79250673036688,0 -148.6962336245651,69.75798869598211,0 -148.6864414582803,69.74124507110388,0 -148.6887134774328,69.70547668650158,0 -148.6940789767936,69.68244504471485,0 -148.6589265087919,69.64252389201607,0 -148.6559754684845,69.62694885861289,0 -148.651552318255,69.62286457973724,0 -148.6412187229198,69.60577620727618,0 -148.6353828251797,69.60024513578298,0 -148.6267701708056,69.59446632523162,0 -148.6214655207363,69.58427768986418,0 -148.6228589140227,69.57952588319544,0 -148.6183871228368,69.57011323007026,0 -148.6141685492674,69.56676744694103,0 -148.5986449677734,69.55683377424509,0 -148.5734147530492,69.53740529949317,0 -148.5668534614819,69.51831078552644,0 -148.5661803944853,69.51746376455319,0 -148.5659247331462,69.51575306278326,0 -148.5664596401121,69.51476809660294,0 -148.5658433787837,69.51247203612736,0 -148.5646101172076,69.51151716758612,0 -148.5638064847818,69.50796232898911,0 -148.5625606253106,69.50691467493368,0 -148.5612953350783,69.50299199747522,0 -148.5617501570608,69.50193673176642,0 -148.560242180048,69.49775338723384,0 -148.559298276041,69.49689364726378,0 -148.5581105072839,69.49301696353294,0 -148.5584121484662,69.49184735289212,0 -148.5572712770043,69.48783445015198,0 -148.5559722126286,69.48685831752839,0 -148.5545278507288,69.48307784446072,0 -148.5550420869981,69.48197432962486,0 -148.5539963329382,69.47860186747917,0 -148.5529648014734,69.4775982895585,0 -148.5521648833689,69.47494794986629,0 -148.5536838300425,69.47375382122009,0 -148.5551439453781,69.47080208068462,0 -148.5549999862411,69.46982999711106,0 -148.5568797654867,69.46606607580574,0 -148.5582521051103,69.4652811240383,0 -148.5613864696844,69.4595266361855,0 -148.5635629502656,69.4555341625038,0 -148.5636883399402,69.45365706391613,0 -148.5628621205243,69.45265170742546,0 -148.5632266395151,69.44920357240791,0 -148.5638482198925,69.44838516092207,0 -148.5641253193107,69.44434679168981,0 -148.5648207117525,69.44312260356999,0 -148.5648374729663,69.43191970999492,0 -148.625397580728,69.40885721154334,0 -148.6321926203773,69.39743684043623,0 -148.6395824468145,69.39411912919553,0 -148.6597218710659,69.38596572691131,0 -148.6694574076604,69.38020260643798,0 -148.6766845251087,69.37650862493474,0 -148.6863587717073,69.37093494736612,0 -148.7061322514254,69.35938617227498,0 -148.7049882154363,69.3547369276547,0 -148.697352232793,69.34390494159872,0 -148.7114626790523,69.33441244594943,0 -148.7202085172535,69.3138460019194,0 -148.736311678528,69.297357916848,0 -148.74621743378,69.29221326632502,0 -148.7590592398731,69.27243583270877,0 -148.7637917082699,69.25373468218736,0 -148.7628347278152,69.248963516769,0 -148.7683621476975,69.23698215723002,0 -148.7757831285178,69.22930081542418,0 -148.7796343389494,69.22111225046599,0 -148.7555387276378,69.21048278069489,0 -148.7563993048165,69.20734289126631,0 -148.7711075912776,69.19660699823967,0 -148.7707984750032,69.19423929291408,0 -148.7777028139169,69.18239905358176,0 -148.7826559636153,69.17669532919645,0 -148.7862866332558,69.1715537260358,0 -148.7873824021461,69.16795941402685,0 -148.7880456546049,69.16467621238343,0 -148.7862312586933,69.16155196032312,0 -148.78941252941,69.1585779838836,0 -148.7908880760816,69.15575682127172,0 -148.804234964818,69.13847737827805,0 -148.8101193139017,69.12904284683097,0 -148.8109680662472,69.1258046543132,0 -148.8040443733073,69.11901031411577,0 -148.82615462127,69.10973398229895,0 -148.8278175744634,69.10904182237097,0 -148.8273402437021,69.10679709047227,0 -148.8273227777887,69.10617587260093,0 -148.8273638384464,69.1058288344026,0 -148.8270985182948,69.10505265156832,0 -148.8261001675544,69.10385030385507,0 -148.8258694022755,69.10292619121439,0 -148.8262571614996,69.10174062978942,0 -148.8259495776172,69.10014479263136,0 -148.8247640678682,69.09904728284528,0 -148.8239290978476,69.0959030456671,0 -148.8244135847511,69.09469873738807,0 -148.821191828566,69.09219629936078,0 -148.8210381704919,69.09216889583665,0 -148.8192511673751,69.09133120617148,0 -148.8172130172661,69.08977057849809,0 -148.8165109651596,69.08867665803901,0 -148.8141998440939,69.08682759043036,0 -148.8149821261517,69.08531650456716,0 -148.8164909654201,69.08420007284236,0 -148.8171268046801,69.08285790740744,0 -148.81710278226,69.08179912182979,0 -148.8181092372516,69.0798235692009,0 -148.816866866539,69.07854066310989,0 -148.8158043911215,69.07632054087038,0 -148.8161799735542,69.07525090409123,0 -148.815041556735,69.07273017909955,0 -148.8139594779863,69.07178576710133,0 -148.8125762267829,69.06896933249111,0 -148.812813873463,69.06787810548478,0 -148.8112119458532,69.06449575407868,0 -148.8099257515852,69.06327200023324,0 -148.8105178680005,69.06117222756993,0 -148.8118821517944,69.06008658369676,0 -148.8129358418377,69.0574959273351,0 -148.8141745328757,69.05648208360617,0 -148.8159314528882,69.05279558096123,0 -148.8157126368481,69.05164184120595,0 -148.8174443430609,69.04777951215436,0 -148.8174818729831,69.04772664302719,0 -148.8171552983018,69.04668386869481,0 -148.8183299286326,69.04410315703275,0 -148.8196163003531,69.04292287658282,0 -148.8200155908141,69.04188923775675,0 -148.8221469261387,69.0407984124754,0 -148.8237918239385,69.03938029404877,0 -148.8243412004684,69.03837146796953,0 -148.8263413894229,69.03673288356139,0 -148.8333712545943,69.0358341649566,0 -148.8366059752492,69.03365698087735,0 -148.8373230271328,69.03253298928397,0 -148.8391653317981,69.03098012562276,0 -148.8413716703228,69.02994736444138,0 -148.8431284613866,69.02711858385771,0 -148.8444837722089,69.02615578509423,0 -148.8460462477201,69.02363322008262,0 -148.8460363391876,69.02229923703179,0 -148.8475423562362,69.02020707898072,0 -148.848714639278,69.01915336455014,0 -148.8504685568043,69.01657010950041,0 -148.8472036057304,69.0138124379946,0 -148.8413274912068,69.01309234580143,0 -148.8412130792416,69.01309207199107,0 -148.8386761849773,69.01298027984261,0 -148.8356487705461,69.01263471629871,0 -148.8327525678661,69.0126261640368,0 -148.827353306029,69.01195754240334,0 -148.8224608121161,69.00942269782844,0 -148.8221955855105,69.00825891694802,0 -148.8204858542686,69.00622969691666,0 -148.8188224056782,69.00517764595024,0 -148.8167969608075,69.00261284868594,0 -148.8175880035022,69.00133883207144,0 -148.8177085243118,68.99803843433995,0 -148.8185905421204,68.99687395994641,0 -148.8187729589349,68.99442410836204,0 -148.8181488898962,68.99329949048182,0 -148.8184798887326,68.99133698047562,0 -148.820699340277,68.99000857658868,0 -148.8217498943336,68.98891164270893,0 -148.8245347547678,68.98732695964498,0 -148.8266661763988,68.98662283237577,0 -148.831490961483,68.98386656286577,0 -148.8327214206174,68.98281445656606,0 -148.8375463535798,68.97999167804819,0 -148.839945492926,68.97908520913498,0 -148.8443179822111,68.97661140432039,0 -148.8447220813483,68.97532968085204,0 -148.8473697043123,68.972254279369,0 -148.8488332341977,68.97132897241204,0 -148.8518437813722,68.96788124453853,0 -148.85200718645,68.96670689242306,0 -148.8555311041266,68.96453751680069,0 -148.8576350466541,68.96371942601233,0 -148.8616687212204,68.96119789228328,0 -148.8627050847332,68.96010081791758,0 -148.8675739811926,68.95719087233414,0 -148.8696226291135,68.95634207713341,0 -148.8734489050917,68.95393587239524,0 -148.874521653871,68.95144001934034,0 -148.8757483633709,68.95035514477465,0 -148.877116723491,68.94738315373627,0 -148.8768845489808,68.94634175346796,0 -148.8785368159104,68.9427476938169,0 -148.8777681447524,68.9415593777763,0 -148.8777828092015,68.93780874921883,0 -148.8786200192239,68.93678058834786,0 -148.878645941282,68.93303678778359,0 -148.8792607895053,68.93177631123517,0 -148.879295326483,68.92795730986936,0 -148.8787651405822,68.92701229274847,0 -148.8784094164279,68.9226824455067,0 -148.87782579133,68.92171852668531,0 -148.8779720539456,68.91776675706795,0 -148.8785446885673,68.91672131488585,0 -148.878568639493,68.91359783173621,0 -148.8792641456293,68.91242046518572,0 -148.8789080290197,68.9099965220956,0 -148.8778780776978,68.90879702763205,0 -148.8775383058883,68.90518099445168,0 -148.8766244463012,68.90422205189677,0 -148.8758395262464,68.90024315013571,0 -148.8764924320346,68.89917654581103,0 -148.8759551017587,68.8951038993944,0 -148.8747936917384,68.89389383993651,0 -148.8742632704046,68.8900863803356,0 -148.8747198280452,68.88904162298448,0 -148.8740587810905,68.88544010317025,0 -148.8734107389102,68.88458315711266,0 -148.8729584493655,68.88169326411391,0 -148.8699821675697,68.87943525664073,0 -148.869401736393,68.87842679340713,0 -148.8655751391729,68.87538765185366,0 -148.8650691246156,68.87431069549071,0 -148.8606087435087,68.8710614882277,0 -148.8587289769919,68.87017297989053,0 -148.8572667725074,68.86805196792906,0 -148.857340406393,68.8669680920402,0 -148.8550608210276,68.86409897497612,0 -148.8538402801394,68.86310853221377,0 -148.8516362717189,68.86014110665398,0 -148.8501631402867,68.85922068884908,0 -148.8490024607552,68.85746010475471,0 -148.8464807818525,68.85633211928617,0 -148.845203465425,68.85532206208183,0 -148.8432362212074,68.85445805587473,0 -148.8423629014339,68.85415743815324,0 -148.8406717011348,68.8533251628765,0 -148.8401607723785,68.85291767077534,0 -148.8356087015323,68.8507801941514,0 -148.8341157688737,68.84843454442118,0 -148.8336066757437,68.84796357243413,0 -148.8335338795962,68.84733536482511,0 -148.830881257586,68.84305216505517,0 -148.8253072827717,68.83423826470065,0 -148.8224208511879,68.83141341707636,0 -148.8180457879566,68.82402704790678,0 -148.8155996072812,68.81124227456367,0 -148.8161539599916,68.81015601677024,0 -148.817139305153,68.8092327732012,0 -148.8183218611425,68.80856888301751,0 -148.8198335163832,68.80799064908578,0 -148.826829490807,68.80586473960149,0 -148.8341945954045,68.80137505065136,0 -148.8394576859121,68.79460687691964,0 -148.8576714516716,68.77714399233511,0 -148.8587357378667,68.77664937802248,0 -148.8688655312925,68.77449357316915,0 -148.8994450065427,68.76312724277915,0 -148.9009022467204,68.76274422268209,0 -148.9069506253786,68.76045476585058,0 -148.9094960634167,68.75915183443058,0 -148.9137190793354,68.75796132009445,0 -148.9173516233275,68.75663915695618,0 -148.9191213319848,68.75560022944367,0 -148.9256663817646,68.75320654324578,0 -148.9284251808429,68.75257956402193,0 -148.9359067633735,68.74986545265767,0 -148.9384032646424,68.74926417296129,0 -148.9455150757963,68.74661050750507,0 -148.9469400226998,68.74545633787422,0 -148.9525113746693,68.74232488444525,0 -148.954881010159,68.74157895118889,0 -148.9609814408608,68.73834167848538,0 -148.9619206597405,68.73745609147791,0 -148.9680402736192,68.73399288259937,0 -148.9704202112876,68.73321801471343,0 -148.9750074442296,68.73060671020036,0 -148.9759038012892,68.72980468619434,0 -148.981162858999,68.72697507752727,0 -148.9884877393756,68.72556816322427,0 -148.9904947838767,68.72488113747922,0 -148.9935374431175,68.7243445695926,0 -148.9953587029242,68.72413363172863,0 -149.0012052861127,68.72307195077488,0 -149.0046094420331,68.72212932042044,0 -149.0109972413137,68.72123983160554,0 -149.0140823893037,68.72117812339556,0 -149.0258387926459,68.71979300185484,0 -149.0282356768989,68.71903084617641,0 -149.0307922436236,68.71741721656454,0 -149.0344160580635,68.71580075652794,0 -149.0355733662283,68.71492939137411,0 -149.038865441253,68.71331564730409,0 -149.0423261196653,68.71186768733396,0 -149.044207939557,68.71132995388101,0 -149.0514410391938,68.70826908187367,0 -149.0527318595137,68.70715031083337,0 -149.0595064432451,68.70397293194036,0 -149.0617491975004,68.70341072328017,0 -149.0688443871305,68.70028462739515,0 -149.0766248920366,68.69860903324221,0 -149.0781550585084,68.69837430754733,0 -149.0804343496269,68.69813271273063,0 -149.0895085866747,68.696283336788,0 -149.0917519282246,68.69546609921542,0 -149.1007349704838,68.69362175497074,0 -149.1034512677807,68.69280054523993,0 -149.112953758597,68.69078708289031,0 -149.1159155858135,68.69046053743092,0 -149.1257987586596,68.68814634478767,0 -149.130669255264,68.68730282076608,0 -149.1310080807043,68.68730160543704,0 -149.1339603897907,68.6870257963447,0 -149.1422588637135,68.68559500712283,0 -149.1446218564249,68.68492798631186,0 -149.1540463227374,68.68322165442336,0 -149.1572480566868,68.68300868396611,0 -149.1669891668704,68.68136574018359,0 -149.169398972155,68.68068984331161,0 -149.1787454328546,68.67908287668325,0 -149.1817404052885,68.67885582330874,0 -149.1912341239538,68.67722620445186,0 -149.1933840542458,68.67657577250709,0 -149.2034787483989,68.67480277508193,0 -149.2065075849647,68.67463171762421,0 -149.2137838219774,68.67334103474759,0 -149.2165495565626,68.67262874182141,0 -149.222442779034,68.67179917199604,0 -149.2251698116834,68.67163517128681,0 -149.2340824892708,68.67039086745321,0 -149.2345585372953,68.67030364924835,0 -149.236412071191,68.66979786452662,0 -149.2467791564325,68.66833615414291,0 -149.2499173920237,68.66813241878434,0 -149.2500616358867,68.66809678801248,0 -149.2578518987551,68.66701750105602,0 -149.2607261107765,68.66635982303185,0 -149.2666771117286,68.66571148247954,0 -149.2696615714419,68.66568462314545,0 -149.278293394133,68.66483158360578,0 -149.2783897479114,68.66483125543338,0 -149.2813142777814,68.66426198413647,0 -149.2915702335603,68.66321501438594,0 -149.2946868164185,68.6631517410636,0 -149.3050936227298,68.66207301969175,0 -149.3082521647683,68.66202730203979,0 -149.3184978145263,68.66097848174148,0 -149.321713269953,68.66038655414752,0 -149.3318618623829,68.65943971650449,0 -149.334642292791,68.65884931853179,0 -149.3452722088231,68.65781412336001,0 -149.3480917162961,68.65770799122326,0 -149.3551188259845,68.6569844124478,0 -149.3603362306063,68.6567147062121,0 -149.3667073669465,68.65605968635482,0 -149.3720608538894,68.65445604939137,0 -149.3797335747802,68.65213312379972,0 -149.3862476975255,68.64956462834475,0 -149.388626978479,68.64882467472691,0 -149.3908922534813,68.64849997138462,0 -149.3964974540004,68.64680694565354,0 -149.4003100879187,68.64605847644623,0 -149.4066537381029,68.64366200348275,0 -149.4157419314884,68.64134203359342,0 -149.4235810070441,68.6381652767943,0 -149.4288924930131,68.63615567618641,0 -149.4345927983428,68.63389207267241,0 -149.4372585029176,68.63335839041288,0 -149.4448879929236,68.63073195476049,0 -149.4473568309886,68.62942782038881,0 -149.4542853574231,68.62701388636775,0 -149.4587276615488,68.62585642773843,0 -149.4655329622559,68.62344071303839,0 -149.4687108911815,68.62202519092348,0 -149.4734430238432,68.62037893016962,0 -149.476512983424,68.61966411863516,0 -149.4840659065992,68.61672863542219,0 -149.485968137391,68.61581949811189,0 -149.4964047520112,68.61260956374842,0 -149.5009384699966,68.61045166583119,0 -149.5039014158197,68.6096321358514,0 -149.5139387140999,68.60454680673047,0 -149.5125145435568,68.60159401980329,0 -149.5127288873811,68.6005408490102,0 -149.511266238331,68.59787712384116,0 -149.5099806148784,68.59696154696098,0 -149.5082790150473,68.59353301348483,0 -149.508061469306,68.59245398348901,0 -149.5060824408632,68.58842111653196,0 -149.5047707071969,68.5872534952664,0 -149.5028365835011,68.58341046502734,0 -149.5016759103309,68.58249836096221,0 -149.4996224953592,68.57860819982751,0 -149.4995334529097,68.57752116089229,0 -149.4977244830594,68.57356326368186,0 -149.4976297773698,68.57222188761413,0 -149.4947750395521,68.56835367985849,0 -149.4932045706293,68.56755192218577,0 -149.4899625594157,68.56353896168632,0 -149.4899837732083,68.56218162840085,0 -149.4870947557473,68.55832820623225,0 -149.4857090376684,68.55757101986541,0 -149.4828589741488,68.55390324599767,0 -149.4826655092894,68.55293114391805,0 -149.479663152727,68.54893621535462,0 -149.4782114693039,68.54786493474293,0 -149.4752880855549,68.54417811550144,0 -149.4752220644633,68.54298216332595,0 -149.4722760173986,68.53916561593738,0 -149.4706432844569,68.53811756405872,0 -149.467721728134,68.53436810544348,0 -149.4661882481008,68.53318387010354,0 -149.465564392446,68.52959519683553,0 -149.4659585085407,68.52877897362176,0 -149.4652835581474,68.52510925053342,0 -149.4642144982443,68.52378620132753,0 -149.463239459629,68.51992053253537,0 -149.4638487067315,68.51885403913767,0 -149.4629250823449,68.51481089651001,0 -149.4634585038626,68.51381566775153,0 -149.4627108765228,68.50981315463527,0 -149.461672252321,68.50873790231368,0 -149.4606803075495,68.50487308562693,0 -149.4612910084767,68.50372729432695,0 -149.4604477415431,68.49986798727291,0 -149.4594467521399,68.49871974150592,0 -149.4595279635975,68.498612948288,0 -149.4588042360603,68.49588462085976,0 -149.4593504348832,68.49483608987239,0 -149.458852428408,68.49273170319907,0 -149.4555305767937,68.49138443075914,0 -149.4532838532689,68.49081796023255,0 -149.4502646968467,68.48942243862413,0 -149.4484306741808,68.48903049573266,0 -149.4431373935969,68.48667187527921,0 -149.4413613149403,68.48559507031654,0 -149.434527153238,68.48273037212317,0 -149.4330719655973,68.48163142052752,0 -149.4253263879353,68.47885974156694,0 -149.4230202101101,68.47837108783196,0 -149.4156275065882,68.47567673864556,0 -149.4140403203825,68.47470626912696,0 -149.4060590545141,68.4718636084208,0 -149.4038501953796,68.47130129526987,0 -149.3986498290836,68.46954785763148,0 -149.3959945771582,68.46898711578201,0 -149.3942525817909,68.46822166716855,0 -149.3928251700353,68.46736211117425,0 -149.3882718776732,68.46569752898188,0 -149.3856628216463,68.46498563622376,0 -149.3807425787276,68.46324613613663,0 -149.3794303087532,68.46228550455854,0 -149.3784106805825,68.46135669559659,0 -149.3778431147792,68.46026588740588,0 -149.3778382074681,68.46017741582008,0 -149.3750333713966,68.4580567571964,0 -149.3745935226418,68.45689531041636,0 -149.3706684554972,68.453664362268,0 -149.3684251174445,68.45250171047587,0 -149.3650177880997,68.4497296368846,0 -149.3652669629562,68.44807809075977,0 -149.3653381747058,68.44663416038026,0 -149.3650588587353,68.44631053370745,0 -149.3650957846439,68.44511845687677,0 -149.3651551130316,68.44498712368093,0 -149.3654170435052,68.44442580977976,0 -149.3644252967701,68.44287164281568,0 -149.364423883602,68.44283596079168,0 -149.364664040587,68.44158514851515,0 -149.3633787887939,68.43909767162471,0 -149.3619611586311,68.43798375541557,0 -149.3614334683321,68.43593303559659,0 -149.3615198033327,68.43576597900911,0 -149.3617255369705,68.43545519943417,0 -149.3615143014293,68.43415760147465,0 -149.3606983151084,68.43267558892168,0 -149.3606736459745,68.43211719906169,0 -149.3604157059245,68.43119561829482,0 -149.3596223390614,68.43052885824983,0 -149.3598560239977,68.42994673904549,0 -149.3599987250204,68.42950750558552,0 -149.3600997957005,68.42883225896338,0 -149.3596960884077,68.42845155536753,0 -149.3597112599229,68.42622372202436,0 -149.3581906411079,68.42239645318409,0 -149.3569216347414,68.41895294877992,0 -149.3548218841573,68.41728355137992,0 -149.3504990838828,68.41383655402417,0 -149.3498256465571,68.4127708616804,0 -149.345475356266,68.40898387554367,0 -149.3435595657944,68.40808032883054,0 -149.3394422485038,68.40436307966695,0 -149.3387389191371,68.40283633092479,0 -149.3373233432145,68.40195903332116,0 -149.3343357276008,68.39963501620743,0 -149.3336991900851,68.39849793470889,0 -149.3296565085416,68.39503235669648,0 -149.3296144876428,68.39229727355597,0 -149.3286616809899,68.38994116624423,0 -149.3293466488914,68.38895559674143,0 -149.3291891733408,68.38610643074719,0 -149.3285512428337,68.38478788620552,0 -149.3298439810059,68.38295563280889,0 -149.3311807600065,68.3820349438984,0 -149.3313502954747,68.38197020493901,0 -149.3322624691037,68.38060702758808,0 -149.3322725156831,68.37963151832985,0 -149.3335058978817,68.37777850476459,0 -149.3337308496982,68.37767099007824,0 -149.333901983407,68.37646115944838,0 -149.336888450523,68.37281526174336,0 -149.3343514107966,68.37035098384452,0 -149.3328824834504,68.36962018520204,0 -149.3317460313597,68.36867448815806,0 -149.3310045132649,68.36761939234073,0 -149.3307927234862,68.36681515394244,0 -149.3291763522653,68.36548643123133,0 -149.3254637497199,68.3624370623705,0 -149.3261411820927,68.36099106570282,0 -149.3275595562396,68.35939184084796,0 -149.3283916263331,68.3576056097204,0 -149.3283448789955,68.35637821837993,0 -149.3298309323375,68.35323428832187,0 -149.3318215390306,68.35244746768169,0 -149.3372495455191,68.34853672138594,0 -149.3376715855785,68.34777607515643,0 -149.3423207653258,68.34430439211971,0 -149.3444009845551,68.34346546351718,0 -149.348335562766,68.34071201017463,0 -149.348581870954,68.3399075141068,0 -149.3485464753409,68.33916838062181,0 -149.3511046850257,68.33534875545777,0 -149.3522156506759,68.3346458149579,0 -149.3550403804127,68.33043930926587,0 -149.3532933183544,68.32731759792753,0 -149.3525743664033,68.32655341899506,0 -149.3525952696546,68.32580156668405,0 -149.3522667843207,68.32487212331756,0 -149.3510226409175,68.32378072350895,0 -149.3492980865062,68.32086483898839,0 -149.3529667777579,68.31702459148191,0 -149.3546758355207,68.3160712916341,0 -149.3578065854323,68.31286572627514,0 -149.3576941372597,68.31177783325524,0 -149.3591847165999,68.30773697783238,0 -149.3602698343279,68.30672997224093,0 -149.3617546782359,68.30322686128373,0 -149.3616409545574,68.30216007744629,0 -149.3623660246385,68.29972468054902,0 -149.3637326894269,68.29862808557679,0 -149.3643325765619,68.29695235962282,0 -149.3645181681145,68.296115257974,0 -149.3649108063191,68.29542607519601,0 -149.3660452782482,68.29332236087281,0 -149.3677950809839,68.292412482841,0 -149.3722821638654,68.2894359194414,0 -149.3732000954516,68.28823085853442,0 -149.3774411551759,68.28545695646227,0 -149.3776995222974,68.28498442593681,0 -149.3782987421122,68.28412732487877,0 -149.3831242347768,68.28059594426721,0 -149.385124128817,68.27984133980333,0 -149.3905052692061,68.27610812557334,0 -149.3911026422356,68.2751344071421,0 -149.3963465217379,68.27150805903726,0 -149.3979497035058,68.27087904859975,0 -149.40330771642,68.2671564928359,0 -149.4039831291122,68.26619505256855,0 -149.4089913487582,68.26268022639889,0 -149.4108560788365,68.26187878706504,0 -149.4159650669845,68.25831582992248,0 -149.4177786349511,68.2575126018147,0 -149.4229979040348,68.25395582430753,0 -149.4236966034602,68.25297529930785,0 -149.4270634226083,68.25061310005232,0 -149.4274283145917,68.25008909228109,0 -149.4291733203773,68.24904766499084,0 -149.4293613828722,68.24860127373752,0 -149.431207617835,68.24369019734073,0 -149.42914358532,68.24000983474512,0 -149.4184262142844,68.23405916213527,0 -149.4139827796977,68.22872897326275,0 -149.4158078618812,68.22594760038642,0 -149.4136315550957,68.21966344807447,0 -149.4079614518059,68.21588682688416,0 -149.3957771236492,68.21049265856885,0 -149.3938844068591,68.20565501568848,0 -149.3944012340511,68.20186240180489,0 -149.4047914933034,68.19249999287074,0 -149.4173169209452,68.1845721209101,0 -149.4273596962928,68.17119940406049,0 -149.4310601530976,68.16536659835168,0 -149.4312920627773,68.15810484711841,0 -149.4348595315817,68.15491966875139,0 -149.4367702224954,68.15292882225353,0 -149.442745928881,68.13646715121006,0 -149.4452496982875,68.13436918510111,0 -149.4501135210057,68.1339401075408,0 -149.4535465213869,68.13361229913363,0 -149.4650593261113,68.1335448812447,0 -149.4732049525244,68.13336301248526,0 -149.4754465729991,68.13324034583692,0 -149.4778204446452,68.13276451089799,0 -149.4794170190542,68.13206150643579,0 -149.480132008,68.13160761069543,0 -149.4803535674638,68.13159340890434,0 -149.4799636388315,68.13027576460094,0 -149.4802349677166,68.12937195947252,0 -149.4823193926482,68.12883768844384,0 -149.4856219725565,68.12832052352954,0 -149.4882096169607,68.12801871037678,0 -149.4883090928392,68.12797744756288,0 -149.4910353897293,68.12743425312392,0 -149.4934271252085,68.12673699899123,0 -149.4962767407494,68.12599289472033,0 -149.4985875670677,68.12547340182314,0 -149.5011341655775,68.12503083354827,0 -149.5039171803842,68.12474945920016,0 -149.507142226302,68.12413751219822,0 -149.5089265808531,68.12378377813701,0 -149.5125669199688,68.12256227426795,0 -149.5149904084707,68.12177263374504,0 -149.5155838923746,68.12176021034533,0 -149.5194804223147,68.1204542054943,0 -149.5230683270775,68.11916066373433,0 -149.5280267105176,68.1171832055923,0 -149.5294347602534,68.11643443514252,0 -149.5295403479124,68.11636757646107,0 -149.5304895317165,68.11567852587235,0 -149.530706149117,68.11556651463974,0 -149.532936780503,68.11427111832451,0 -149.5331626451491,68.11422456394469,0 -149.5338445491244,68.11342733006288,0 -149.5333535268719,68.11244164144571,0 -149.5314160182798,68.11080727126043,0 -149.5288655472756,68.10899045062041,0 -149.5266550050483,68.10763938354303,0 -149.5260040153426,68.10653358224141,0 -149.5257312444878,68.1056069363015,0 -149.5249781345594,68.10500243258586,0 -149.5243613417707,68.1041118431128,0 -149.5263448172653,68.10218556560214,0 -149.529118510836,68.10131691634162,0 -149.5324955165025,68.09989174491645,0 -149.5339636635115,68.09851542113881,0 -149.5344416833561,68.09725361028985,0 -149.5364314277097,68.09594705716233,0 -149.5376518706246,68.0947573301719,0 -149.5416933646403,68.09224271478519,0 -149.5440475619001,68.09143510440281,0 -149.546274325684,68.08998366555552,0 -149.5471813104358,68.08948483659334,0 -149.5477551154363,68.08884819687627,0 -149.5496745203136,68.0880311575084,0 -149.5722135910457,68.07718153996373,0 -149.5862597097042,68.07021310613571,0 -149.5947295232285,68.0634536094247,0 -149.6025764397901,68.05305966212106,0 -149.6263007134582,68.03772953056712,0 -149.6317632716995,68.03540571164798,0 -149.6467570445098,68.03481970796129,0 -149.6567151977307,68.03371526744874,0 -149.6726688212423,68.03004267586368,0 -149.6972403537425,68.0276479170289,0 -149.707371393112,68.02692363561346,0 -149.7663443874869,67.99221193879671,0 -149.7766256781959,67.96429191678421,0 -149.7806579002239,67.95696243299537,0 -149.8017792420983,67.93998095299276,0 -149.8102341326112,67.9386617238667,0 -149.8106568341441,67.93865776375107,0 -149.811658085922,67.93845719659032,0 -149.8175460498113,67.9367500300238,0 -149.8227372602703,67.93479421133335,0 -149.8252834111509,67.93368917122334,0 -149.8284384566091,67.9304497234409,0 -149.8277583493067,67.92845168914232,0 -149.8214044428848,67.91630953577541,0 -149.8183726556637,67.9015420939071,0 -149.8186636196137,67.89949046156929,0 -149.8284783740511,67.8537755400408,0 -149.8308100477011,67.85078644626577,0 -149.8322650974695,67.84369675779503,0 -149.8344048091425,67.83212403742147,0 -149.8352333616254,67.82643270643882,0 -149.8336760620217,67.82496156710404,0 -149.8323709086424,67.82127154424143,0 -149.8275769186134,67.81064597369112,0 -149.8204642430359,67.80104319501665,0 -149.8188749719078,67.79479759298044,0 -149.8177870927305,67.79285141589043,0 -149.8152176687345,67.79164386778497,0 -149.8123753842386,67.79040122005505,0 -149.8113391720452,67.78929820567031,0 -149.8067818462154,67.78801153601569,0 -149.8030490550743,67.78647981497882,0 -149.8000032664494,67.78446586974783,0 -149.7977704776137,67.78236330533035,0 -149.7954655112223,67.78036405412306,0 -149.7951298863247,67.78036820094489,0 -149.7919129194482,67.77822033949698,0 -149.7924074748212,67.77599332313048,0 -149.7923981259975,67.77586295581737,0 -149.7926046214382,67.77412917160704,0 -149.7917869143816,67.77313202658185,0 -149.7895611918235,67.77134057696684,0 -149.7790820190757,67.76154571311427,0 -149.7772629964316,67.76041433955805,0 -149.773862277792,67.75753475345384,0 -149.7741166639603,67.75746711188342,0 -149.7737068743301,67.75652335128525,0 -149.7704404916908,67.75407343020684,0 -149.7695677666606,67.75277100686196,0 -149.7696435501119,67.75260716215369,0 -149.7685238286257,67.75131200906908,0 -149.768518530663,67.74998730904461,0 -149.7679631123678,67.74829639413832,0 -149.7660704366676,67.74723788546191,0 -149.7636765923133,67.74383077217651,0 -149.763701122739,67.74288281764186,0 -149.7606403553328,67.73863002257079,0 -149.7605557318224,67.73748616363977,0 -149.7577371887827,67.73401401687355,0 -149.7563784661414,67.73301345464432,0 -149.7533826761934,67.72896016478394,0 -149.7534837510632,67.72810667920233,0 -149.7505288424013,67.72393572508887,0 -149.7490235402764,67.72319145493093,0 -149.7461592416103,67.72064449774911,0 -149.7452130897075,67.719410351184,0 -149.7439436171823,67.7182726169744,0 -149.7425961230185,67.71504843971515,0 -149.737961379387,67.71337740732083,0 -149.7359638515552,67.71000527805853,0 -149.7392683356558,67.7077127731616,0 -149.7378852962518,67.70261344890794,0 -149.7377914308505,67.70248349173747,0 -149.7361420905561,67.69923224066901,0 -149.7351630012312,67.69606690215133,0 -149.7356921719146,67.6951389438896,0 -149.7354181190629,67.69257562558634,0 -149.7337899740972,67.69148478562192,0 -149.7316087366418,67.68849103747196,0 -149.7317947246468,67.68734202705956,0 -149.7292368952204,67.6838927819918,0 -149.7278392190885,67.68299371435128,0 -149.7243161878982,67.67866149106771,0 -149.7235007492385,67.67581928833234,0 -149.7237882747744,67.67293031841217,0 -149.7234593853561,67.6696498605543,0 -149.7225024705556,67.66654723176752,0 -149.7213299061297,67.66551285340435,0 -149.721298823991,67.66255842644327,0 -149.7214672271196,67.66252345994997,0 -149.7215644939684,67.66140638338841,0 -149.7212443814585,67.65914550602585,0 -149.7218474637458,67.65792268266445,0 -149.7213014098361,67.65602827272544,0 -149.7207321843142,67.65511845516238,0 -149.722108649633,67.6518053994743,0 -149.7300906123939,67.6489669591757,0 -149.7320330059678,67.64790268179461,0 -149.7411087354892,67.64599636717682,0 -149.7465526400805,67.64450153748346,0 -149.7485773729215,67.64373841721756,0 -149.7650957325094,67.63991851862535,0 -149.7684995906051,67.63768083262936,0 -149.7712053206901,67.63534993840001,0 -149.772634813664,67.63467807528787,0 -149.7769243252244,67.63203730829463,0 -149.7771134549706,67.63118688679126,0 -149.7990787410939,67.61619621995507,0 -149.7916695064993,67.61036223608996,0 -149.7874761996187,67.60691219033231,0 -149.7929256890772,67.60058581866652,0 -149.7959610508758,67.59676442282887,0 -149.8006055791419,67.59246318550804,0 -149.8042588307484,67.58758138332048,0 -149.8092537726587,67.58223447464955,0 -149.8104165396941,67.58152943374641,0 -149.8114370901826,67.57875515120064,0 -149.8137436802456,67.57710052709875,0 -149.8229867492696,67.57118206097147,0 -149.826280102373,67.56897370720409,0 -149.8270406544011,67.56725166626069,0 -149.8293912171003,67.56498647138322,0 -149.8310526921216,67.56411118868122,0 -149.8336218554055,67.56124908493835,0 -149.838660889442,67.55915242684334,0 -149.8399751569343,67.55811956666265,0 -149.8460331988191,67.55580485886799,0 -149.851499279828,67.55356693785842,0 -149.8526744553391,67.54818222242052,0 -149.8576497688484,67.54446381172382,0 -149.8580431945098,67.5426170695214,0 -149.8588997164486,67.54013742116158,0 -149.8581622795948,67.53916493864574,0 -149.8580730650778,67.53573123704972,0 -149.8493538267883,67.52438817482793,0 -149.8494949732218,67.5229360720714,0 -149.8482485452762,67.52126335527738,0 -149.8488053824507,67.51950589187396,0 -149.8559324372392,67.51006908537195,0 -149.8670593600339,67.49483826310673,0 -149.8680305218412,67.49383871417744,0 -149.8786056804854,67.49038540397045,0 -149.9373208503375,67.47272179014031,0 -149.9455837171568,67.47122228941845,0 -149.9532565560267,67.46958039928664,0 -149.9645274341516,67.46999554789963,0 -149.9731077008009,67.46986935198565,0 -149.9826857386071,67.47033020491021,0 -149.9910483322217,67.46930809411224,0 -150.0001266880878,67.46771209558014,0 -150.0069903678506,67.46663865758332,0 -150.0126135221871,67.46541319781474,0 -150.0178543703815,67.46482282485428,0 -150.0239203871461,67.46352392060925,0 -150.034655194844,67.46207340132287,0 -150.0418689509446,67.46106087670766,0 -150.0446180780852,67.46069719015947,0 -150.0499850019424,67.45833882355613,0 -150.0531498863988,67.4577052327206,0 -150.0632773969984,67.4528939756226,0 -150.0798913965824,67.44186179578259,0 -150.0831268161603,67.43992534747051,0 -150.0830914678222,67.43746176623691,0 -150.0835107992742,67.43162390371175,0 -150.0906637015291,67.41303687465245,0 -150.0934545932621,67.41056329811373,0 -150.0937713528486,67.40905933110861,0 -150.0947849538303,67.40848583482558,0 -150.0953423338227,67.40745820023014,0 -150.097452554152,67.40633296318661,0 -150.1093702226855,67.39379058188992,0 -150.1106267901797,67.39154787248926,0 -150.1124327888178,67.39040303155728,0 -150.1146133846435,67.38713904290964,0 -150.118981641965,67.38257457018688,0 -150.1248613621112,67.37469295859165,0 -150.1274080945669,67.37080558740769,0 -150.1294029476117,67.36679890171196,0 -150.1317898989871,67.36322051774084,0 -150.133666731518,67.35977642140158,0 -150.1335553836886,67.35869592898432,0 -150.1430747573411,67.34677733101492,0 -150.1465099632209,67.34383079329204,0 -150.1583973781519,67.32753914965019,0 -150.1663167089072,67.3203972863983,0 -150.1733474122106,67.31150879734604,0 -150.1715947567263,67.30205576428189,0 -150.1768062425402,67.29001506484811,0 -150.1769227045773,67.28499515011802,0 -150.17278244897,67.2772571694625,0 -150.1761113052003,67.27061892699676,0 -150.17499921608,67.26866923740343,0 -150.1805205955448,67.25654798910898,0 -150.1907346688818,67.25270166202232,0 -150.1999477936472,67.24968828872436,0 -150.2188167286923,67.24315207665993,0 -150.2235390066423,67.23992652245337,0 -150.2264680566683,67.23861284675546,0 -150.2371087790623,67.23252898609759,0 -150.2408747970647,67.22969270474005,0 -150.252305401055,67.22633538906338,0 -150.2582233549228,67.22289484856174,0 -150.260192348826,67.22104202046889,0 -150.2605503366414,67.22098262297325,0 -150.2619337264205,67.22057459529614,0 -150.2634132028072,67.21886506627901,0 -150.26703724376,67.2132686395409,0 -150.2707398360763,67.2070407713435,0 -150.2738094096331,67.20371135097659,0 -150.2833091507082,67.20045221857026,0 -150.2954228632903,67.19539601365118,0 -150.3060479435121,67.18780422228326,0 -150.3126334870798,67.18519396492421,0 -150.3177559751972,67.18272174805352,0 -150.3240053134846,67.1811536074467,0 -150.3260318349297,67.17978541445663,0 -150.3301298444013,67.17655501841868,0 -150.3331030373873,67.1750483332426,0 -150.3440895186838,67.16696232146832,0 -150.3447119105225,67.16583032777317,0 -150.3472359643691,67.16457245343921,0 -150.3500712439896,67.16258488293559,0 -150.3571984190967,67.1571422822658,0 -150.3562600407024,67.15049439293334,0 -150.3569033410696,67.1441437152796,0 -150.3542280209638,67.13963330933333,0 -150.3538810497532,67.13642810197099,0 -150.348814814359,67.1324372094177,0 -150.3464567964597,67.12932094172624,0 -150.3459373293836,67.12912611254882,0 -150.3451053349294,67.12853158737325,0 -150.3441197087392,67.12586103345112,0 -150.3445202723649,67.12485484480699,0 -150.3431635336809,67.1212299527084,0 -150.3429419999988,67.12114597128802,0 -150.3424882762025,67.1204361463746,0 -150.3401727254212,67.11142907263209,0 -150.3451936611349,67.10454562503304,0 -150.3450481547043,67.098885632482,0 -150.3464663046596,67.09424154104293,0 -150.3481960578675,67.08906023976206,0 -150.3478698422699,67.08542186952133,0 -150.3469921345578,67.08454389995957,0 -150.3466231823802,67.08100494054487,0 -150.3470070151435,67.08000018128016,0 -150.347182169918,67.07891373480148,0 -150.3464721756633,67.07740799435531,0 -150.3463962796453,67.07732309603617,0 -150.3455641892947,67.07650301319463,0 -150.3455604666395,67.07638915583759,0 -150.3455521711205,67.07613300662297,0 -150.3454914328383,67.07265630459786,0 -150.3431807358402,67.06945545961143,0 -150.3416543769501,67.06605466319307,0 -150.3417951012823,67.0659419581466,0 -150.341926877728,67.06524320177813,0 -150.3385939539462,67.0591932943972,0 -150.3361340737411,67.05453640972871,0 -150.3354685591029,67.05285298083933,0 -150.3283415170474,67.04782536818583,0 -150.3269641856081,67.0471389162242,0 -150.3040228517299,67.03032875551025,0 -150.296927603215,67.0273092261226,0 -150.2918517433406,67.02245799237527,0 -150.2918549795398,67.01962288805933,0 -150.2928925637227,67.01399975770916,0 -150.2887197536334,67.01010878097002,0 -150.2925116767775,67.00409733901235,0 -150.2967146675137,67.00043384359165,0 -150.304366057494,66.99295707496567,0 -150.3462365675773,66.97581028943965,0 -150.3620442435814,66.97056941537181,0 -150.3694794712912,66.96828228302432,0 -150.37278673021,66.96803199292948,0 -150.3729971518646,66.96797493347106,0 -150.3785123234312,66.96693487711494,0 -150.3825460346236,66.96502211470012,0 -150.387030124356,66.96280376403391,0 -150.3942402164658,66.96024562591057,0 -150.39748137718,66.95880164410268,0 -150.398862263887,66.95758375475506,0 -150.4045079079824,66.95481388778755,0 -150.4060294474221,66.9544609541186,0 -150.4133049113035,66.95073732362968,0 -150.4148688253528,66.95033381313276,0 -150.4203534957507,66.94515765698448,0 -150.4225233874901,66.94401873246935,0 -150.4228090481928,66.94398897897523,0 -150.4261213016805,66.94118197696486,0 -150.4275971565045,66.93580215804781,0 -150.4287028224076,66.93483482671063,0 -150.4294145746656,66.93469133180109,0 -150.4300014641752,66.93169622461232,0 -150.4301364299504,66.93149700007356,0 -150.4298646363214,66.93024801133049,0 -150.449426056903,66.91547311766993,0 -150.4622873952714,66.91091799442513,0 -150.464703223645,66.91042322749004,0 -150.4761271979346,66.90324867600452,0 -150.4798428903704,66.90103421934808,0 -150.4836018871331,66.89818911580215,0 -150.4884638187925,66.89701258431883,0 -150.4913730964218,66.8958176486772,0 -150.492992987591,66.89485758817968,0 -150.5221111617284,66.88445144911822,0 -150.5263451679293,66.88151620260193,0 -150.5393938532419,66.87321786671724,0 -150.5476629990845,66.87028829068834,0 -150.5505229815995,66.86756613985945,0 -150.5552291244943,66.86373546144601,0 -150.5607166695392,66.85837052220261,0 -150.5643971197741,66.85543807688372,0 -150.5688509668247,66.85162793205956,0 -150.5820352848484,66.84217273375586,0 -150.6004516394484,66.83650675571516,0 -150.6143326129898,66.83328534564647,0 -150.623494996194,66.83143787162314,0 -150.6370724527471,66.82949939601991,0 -150.6437296333205,66.82847007161243,0 -150.6481256328123,66.82646659016957,0 -150.6516064035477,66.82423912626972,0 -150.6534186861843,66.82384489049741,0 -150.6556381127925,66.82275471792937,0 -150.6588378529083,66.82076173662355,0 -150.6656568611815,66.81794036378788,0 -150.665156770018,66.80760796486256,0 -150.6690087078949,66.80435389752572,0 -150.6731511906972,66.80209325704412,0 -150.6805810190528,66.79703505524361,0 -150.6747619465253,66.78492579816223,0 -150.6782250527244,66.77659870289284,0 -150.6753800110816,66.76478156735276,0 -150.6729795452136,66.75620092476821,0 -150.6602244812249,66.7514399851939,0 -150.6604004073896,66.74802582614225,0 -150.6622315002248,66.74673221130568,0 -150.6655067306823,66.74017738380367,0 -150.6657140654619,66.7251629303383,0 -150.652864975332,66.70615984121608,0 -150.6489489882398,66.70283492897158,0 -150.6394189193159,66.69799639705842,0 -150.6422777564788,66.69011404456239,0 -150.6463563063909,66.68752627602919,0 -150.646633782489,66.68746308250142,0 -150.6503981095518,66.6846172720076,0 -150.6510122381975,66.68069715046966,0 -150.658985562313,66.66715900400708,0 -150.6578521393868,66.66012294325527,0 -150.6601093387189,66.65501921744927,0 -150.660287848539,66.64648617900697,0 -150.6827809480201,66.62057174555085,0 -150.6785169905105,66.61782183343328,0 -150.6777454286452,66.61559457392539,0 -150.6776816294694,66.61573954609931,0 -150.6779789858254,66.61076879886993,0 -150.6904640598453,66.59400957025805,0 -150.7001801036431,66.59024707301823,0 -150.7093930266121,66.58234755252106,0 -150.7223009603919,66.58091619328563,0 -150.7294383033214,66.57916833694341,0 -150.7330795918454,66.57732181088038,0 -150.7415504439199,66.56853788550457,0 -150.7364760732797,66.55832269206668,0 -150.7303120174966,66.5465543261123,0 -150.7303319606912,66.54668247086738,0 -150.7254023173891,66.53497368608646,0 -150.72145426867,66.52546242527299,0 -150.7214956530592,66.52536852942605,0 -150.7217297036002,66.52509589834038,0 -150.7212222556053,66.52397415068063,0 -150.7201739691298,66.52174246431271,0 -150.7171226239992,66.51153189722636,0 -150.7100289031141,66.49430054369928,0 -150.6996716219617,66.48792334965894,0 -150.6851770234179,66.48350912813551,0 -150.6798309011899,66.48079445634603,0 -150.6597273320212,66.46856711667799,0 -150.6597178467502,66.46845568598715,0 -150.6528829704403,66.46155359237666,0 -150.6458298692192,66.45226570054797,0 -150.6340710995504,66.44144425470833,0 -150.6236109880731,66.43273198725578,0 -150.6161598063956,66.43058913670939,0 -150.575875147362,66.41541861026995,0 -150.5257740182707,66.39702453161178,0 -150.5002698829526,66.38111459541631,0 -150.4871674575924,66.36927709494484,0 -150.4641380729769,66.35803732434835,0 -150.4513825675673,66.34715805616578,0 -150.4513130619102,66.34713095711567,0 -150.4480962642583,66.3451544994852,0 -150.4372257231779,66.33517559842817,0 -150.4175994434669,66.32620114307139,0 -150.4104715793638,66.32388113768525,0 -150.4043939597119,66.3190084878854,0 -150.4020897586832,66.31815405348776,0 -150.3957069672033,66.30969927795044,0 -150.3786472754103,66.29299246042474,0 -150.3713967584206,66.28865255154682,0 -150.3175996283456,66.25146584453195,0 -150.2977850805422,66.23755860847956,0 -150.2534228482104,66.21853807880552,0 -150.2509438992278,66.21697911705944,0 -150.2463405462648,66.21547547035011,0 -150.2363778604468,66.21044507958054,0 -150.2289682983061,66.20738905873208,0 -150.2112994128724,66.19383582377061,0 -150.1975484784919,66.17959821692398,0 -150.1974371926386,66.17709973886716,0 -150.1976365877042,66.1766925767006,0 -150.1950954929671,66.17486322901294,0 -150.1922226787006,66.17218454846537,0 -150.1917395076865,66.17104800594552,0 -150.1881332938435,66.16739252747294,0 -150.1566074141088,66.1372575006758,0 -150.154400833907,66.13408969470514,0 -150.1365311404636,66.12446628635891,0 -150.1373598919117,66.11022981948987,0 -150.1638412968322,66.0822141158078,0 -150.1600388794138,66.06776540366444,0 -150.1513968700121,66.06260367217898,0 -150.1456217449886,66.05526765552307,0 -150.1452197569661,66.05303643820352,0 -150.1517314563118,66.05089715865714,0 -150.1511803907628,66.04807492987702,0 -150.1474302937403,66.04567602326038,0 -150.1379463688773,66.04166666566175,0 -150.0861148366392,66.01686813274124,0 -150.0824912780083,66.01349052364868,0 -150.0799632888451,66.01010844045884,0 -150.0697887469065,66.00562771578447,0 -150.0691832743639,66.00533464772219,0 -150.0649769952181,66.00100809878606,0 -150.0392806029788,65.99869813330045,0 -149.9862782166258,65.96476090874489,0 -149.8390147318429,65.92606044971494,0 -149.8323579018119,65.92291570067557,0 -149.8273234730327,65.92361912270677,0 -149.7765393943811,65.90903352978071,0 -149.7655383028216,65.90222531331182,0 -149.7559810617358,65.89972102970712,0 -149.7365935751634,65.89511529813673,0 -149.7222882307642,65.89246538387702,0 -149.7139816675987,65.888846003407,0 -149.7137903846227,65.88457960202209,0 -149.71369004469,65.88140624159243,0 -149.7349764558435,65.8640607615621,0 -149.7350487999991,65.85479361198948,0 -149.7294304617377,65.85148648811624,0 -149.7190440661629,65.84980424896025,0 -149.70789133973,65.84667847218523,0 -149.5399035848404,65.80736497427589,0 -149.5296386776872,65.79964055896051,0 -149.5211737770981,65.79712495940912,0 -149.5032950307713,65.79518862093039,0 -149.4911457387431,65.79132827728725,0 -149.4830046533383,65.78452165762035,0 -149.4767670089622,65.78321155483488,0 -149.453295232389,65.78375131512284,0 -149.4288153993326,65.77913790795456,0 -149.4151631658509,65.77110803093575,0 -149.3742559699984,65.76231968982908,0 -149.3638631123144,65.75814353123414,0 -149.3145151305512,65.74513380662805,0 -149.29488107819,65.74248561832138,0 -149.2818423026091,65.73569692951969,0 -149.1791860236132,65.71124080798009,0 -149.1675598849826,65.70634188923316,0 -149.1420440955764,65.69987653104242,0 -149.1321249666724,65.69844542012069,0 -149.0847267796426,65.68660255349438,0 -149.0732362138747,65.67844899789472,0 -149.0676245988364,65.67129666471539,0 -149.0593488942358,65.66750798333109,0 -149.0444255315954,65.66139764792747,0 -149.0373938068285,65.65813541777817,0 -149.0285071788557,65.6522199564882,0 -149.0258116315528,65.64600150474925,0 -148.9969094579741,65.6411578408612,0 -148.9758116365554,65.63439859278127,0 -148.9679062926767,65.63123171539355,0 -148.9519209939218,65.62101073374757,0 -148.9442750959978,65.61375883211458,0 -148.9254704239037,65.60406172475403,0 -148.9178857495569,65.60010294081054,0 -148.9174920897466,65.59762481492724,0 -148.9074817709192,65.59361134988012,0 -148.9000267411647,65.59032651057285,0 -148.8937817123695,65.58807921618987,0 -148.8669089363336,65.57313013785787,0 -148.8389516743463,65.5569311283744,0 -148.8303632254029,65.55156986288576,0 -148.8291138719753,65.54405176032648,0 -148.8268301090184,65.54235374720075,0 -148.8188925770928,65.54057030706403,0 -148.8037246042412,65.53634784120551,0 -148.7974164228743,65.53230219263149,0 -148.7900425682567,65.52565228868414,0 -148.7812300545182,65.52474614493352,0 -148.7754758789442,65.52312078224091,0 -148.7428307834188,65.51176161538481,0 -148.7385158187227,65.5114701879385,0 -148.6603098070261,65.48019375243527,0 -148.6162267293818,65.45572594581579,0 -148.5805597700908,65.43572786472093,0 -148.5722176513273,65.4360377857444,0 -148.541412596239,65.42799176065638,0 -148.5320322441559,65.42312545997633,0 -148.5248456983526,65.4217339714512,0 -148.5168044187047,65.41664886129176,0 -148.4965809704596,65.40690112395815,0 -148.45911417919,65.40540051670338,0 -148.4502106442552,65.40041613956169,0 -148.4369243763422,65.38532141606349,0 -148.4172893785709,65.36796579301497,0 -148.3742750328989,65.34562285470199,0 -148.307151191899,65.31648371354538,0 -148.2943376270408,65.31615058649705,0 -148.264815356279,65.30698088146401,0 -148.2625455117201,65.30133786742252,0 -148.2092754620904,65.2832340274317,0 -148.2091062300454,65.28295999827898,0 -148.2045873456078,65.28053188031291,0 -148.187342119606,65.26164170016652,0 -148.1619308823687,65.26077079806356,0 -148.1470634767179,65.24631528852822,0 -148.1451444165809,65.24305274550915,0 -148.1505362988081,65.23579488120386,0 -148.1519050534882,65.22960614580798,0 -148.1442750854315,65.22378206418965,0 -148.143262222322,65.21621424073381,0 -148.1362808243329,65.20367417970267,0 -148.1282751175918,65.19428027216928,0 -148.1150139246597,65.18052489431658,0 -148.0959841634102,65.17171334457783,0 -148.0829995623283,65.1735460977316,0 -148.0667451050758,65.16632231633173,0 -148.0389297253914,65.16147797609527,0 -148.0297829802805,65.15192960959389,0 -147.9914193717046,65.13706482852123,0 -147.9779630310237,65.12969984886719,0 -147.9663027473318,65.12469100275901,0 -147.9635917419626,65.12371299187223,0 -147.9323710714683,65.10334002688505,0 -147.9031148554789,65.09727689306709,0 -147.8693979563873,65.0805683681688,0 -147.8379884730331,65.07117926169006,0 -147.8154392751807,65.06497205994839,0 -147.803932604066,65.05586299802735,0 -147.7964084116415,65.0524748810726,0 -147.7747931695355,65.04160459157468,0 -147.7469581252755,65.02455996676332,0 -147.7261354491929,65.02372394204231,0 -147.7004074032712,65.01894353847787,0 -147.7008906052035,65.01854854703127,0 -147.6881893978395,65.01024967041157,0 -147.6903118948729,64.99751451817275,0 -147.6876193393857,64.99568967175827,0 -147.6796689810767,64.99404936017164,0 -147.6776546058832,64.99230458931415,0 -147.6715602548036,64.99119244946775,0 -147.6671454104399,64.98827582989964,0 -147.6676262418582,64.97944557477085,0 -147.661123831658,64.96732415956249,0 -147.6705821770795,64.95817599038369,0 -147.6650404199649,64.94730335229244,0 -147.6593364913809,64.94204397010728,0 -147.653075819197,64.93894974976645,0 -147.6518807732518,64.93907372560231,0 -147.6502910532811,64.93859891111576,0 -147.6416350331673,64.9342440583347,0 -147.6123625115675,64.9229978293771,0 -147.5992315725463,64.92316822299767,0 -147.5799679071055,64.92539370356082,0 -147.5655295503274,64.9269637447123,0 -147.5533401090587,64.92221487157399,0 -147.5402319115802,64.92171068826748,0 -147.5280663262965,64.91330221185051,0 -147.5263056610759,64.90875128786537,0 -147.5273864119117,64.90584248870211,0 -147.5270747725399,64.9054273094668,0 -147.5232075860873,64.8970155137217,0 -147.5083380792332,64.8917892967645,0 -147.5074838758781,64.89098181947831,0 -147.5075487622713,64.88737060221666,0 -147.5079863606636,64.88352216375041,0 -147.458423323139,64.86018067857336,0 -147.4338097745527,64.8516077151876,0 -147.418843356556,64.84185865906683,0 -147.4113141678998,64.83936321512466,0 -147.4102252867876,64.83934847589778,0 -147.4094683497437,64.83929252242359,0 -147.3854904415965,64.83048996556276,0 -147.3624171272579,64.82381904055704,0 -147.313717440527,64.80354320167207,0 -147.307496433536,64.79400113920731,0 -147.3027771831707,64.79172046183425,0 -147.2945490174656,64.78312191221669,0 -147.2741648645135,64.77648167042887,0 -147.2732097755175,64.73885408275,0 -147.2383400618676,64.73150269236213,0 -147.2275392479731,64.72077096755776,0 -147.1580641419075,64.72149243222304,0 -147.1277986787165,64.71047012701938,0 -147.1176242280336,64.70836620632448,0 -147.0769243007568,64.69564592665176,0 -147.0674074041202,64.69173043742704,0 -147.0549516200474,64.68661478805201,0 -147.0430495262802,64.67377009897645,0 -147.0349373814898,64.66959224630985,0 -147.0098988483044,64.65927610932479,0 -147.0036285034019,64.655488946661,0 -146.9706964871934,64.63454912813151,0 -146.9702097022089,64.63432464357882,0 -146.9607787270551,64.63042591428069,0 -146.946363241257,64.6200965823197,0 -146.919754733099,64.60937110304265,0 -146.8440803991778,64.56055209846217,0 -146.8315652763733,64.54796123851949,0 -146.8204206089573,64.54317386381769,0 -146.7875414576759,64.52452807505696,0 -146.7633388392975,64.51566726473821,0 -146.7524701473851,64.51217092852197,0 -146.7305389683265,64.50730624379378,0 -146.6915697285929,64.5052302397883,0 -146.6850730416716,64.5026938961805,0 -146.6701316420203,64.48896684066078,0 -146.6537556933601,64.48229414398826,0 -146.6372939731299,64.47979462033665,0 -146.6359139837421,64.47985457827946,0 -146.6243678848518,64.47939104562279,0 -146.593101866234,64.47654472090576,0 -146.5660972330592,64.47739520192432,0 -146.5386246024572,64.46809575603501,0 -146.4768103067405,64.45204439489221,0 -146.4491278261976,64.43882051534068,0 -146.4404665090124,64.43595128542215,0 -146.3594002189875,64.42148952671477,0 -146.3389786520252,64.41569396147651,0 -146.3009032112359,64.39713293385985,0 -146.2732585609649,64.3949083426608,0 -146.2691347535756,64.39373190926573,0 -146.2634261857796,64.38682690323681,0 -146.2062201982914,64.36676240128055,0 -146.1976466689647,64.361663814762,0 -146.1936169407975,64.36098311209594,0 -146.162077794048,64.338594251579,0 -146.1578011967223,64.33287230592832,0 -146.0836081881051,64.27038404804814,0 -146.0788588085782,64.26952582619622,0 -145.8907342926512,64.19598035650857,0 -145.8805360853408,64.18639975953327,0 -145.8745751548526,64.18323649633065,0 -145.8532905509023,64.16407669814961,0 -145.8438159438368,64.15428961501667,0 -145.8093611206818,64.14287769156249,0 -145.8092649709979,64.14265836248679,0 -145.7846299440823,64.13203540301771,0 -145.7435332020372,64.09201825150667,0 -145.7452621577508,64.08845587072925,0 -145.7055128785361,64.0432934548797,0 -145.7115212537639,64.0322234499171,0 -145.7314959479399,64.0056188089517,0 -145.7337787626188,64.00496863036048,0 -145.7384272616585,63.99953047007731,0 -145.7335231838211,63.99209171176477,0 -145.7366970768768,63.98819465952918,0 -145.7377454670395,63.98290915812998,0 -145.7427398429802,63.97563388360029,0 -145.7439851754562,63.97405715686837,0 -145.7468571563967,63.97146510616208,0 -145.7511466612439,63.9633891076852,0 -145.7763499340582,63.91382291605392,0 -145.7709352999264,63.88274871590566,0 -145.7836798618182,63.86907018371721,0 -145.803829417998,63.84141488026236,0 -145.8050727884598,63.83399273186988,0 -145.8125073488046,63.82856192282662,0 -145.8212245863237,63.81737523150936,0 -145.8263785244186,63.79974923632308,0 -145.8314072711113,63.77643666484324,0 -145.8371461468682,63.74835026659898,0 -145.8495201030277,63.70683040117576,0 -145.848666800479,63.68799827895335,0 -145.8477320086806,63.68164718277893,0 -145.8516459812759,63.67535691006053,0 -145.8654209756323,63.66699319692486,0 -145.874273364017,63.63985387713051,0 -145.8784202291276,63.63685312540532,0 -145.879501378958,63.59939058562226,0 -145.8755283287098,63.59143461651941,0 -145.866405404973,63.57830872326528,0 -145.8572035545028,63.56120604116388,0 -145.8515258635379,63.52993953991634,0 -145.8476844884258,63.52603498795421,0 -145.8473722433519,63.52292766572646,0 -145.8476980867373,63.52244731923278,0 -145.8498408442578,63.52145893900331,0 -145.8492160869151,63.5179321048492,0 -145.8560158413927,63.51293659414281,0 -145.8596997368158,63.50085208270728,0 -145.8619627984606,63.49885715272498,0 -145.8608733220304,63.49210044242417,0 -145.856509498253,63.479387020805,0 -145.8469653476232,63.46899540930176,0 -145.783934016728,63.43532693219392,0 -145.745351402113,63.41116609603814,0 -145.7433759887547,63.40890902337966,0 -145.7421390964183,63.40708387186384,0 -145.7419123591919,63.4057003855944,0 -145.740925029453,63.40393439266175,0 -145.7317167843725,63.38904373115381,0 -145.7349917584912,63.37811485495308,0 -145.7297526070073,63.36128731212945,0 -145.7305688572991,63.34946094203839,0 -145.7383516405644,63.33452478676137,0 -145.7400384914251,63.32740100859127,0 -145.7395101680758,63.32568658296062,0 -145.7364249194404,63.32412332098063,0 -145.7359852625449,63.32338320454017,0 -145.7334943598546,63.32083991066146,0 -145.7332558767599,63.31896366056189,0 -145.7334842448593,63.31735901590119,0 -145.7348631222842,63.31566334116447,0 -145.7372052525291,63.31266216827919,0 -145.7372251116361,63.31219600078362,0 -145.7368305130792,63.31178343635892,0 -145.7362742458078,63.30959188663269,0 -145.7363239401611,63.30923544625635,0 -145.7357840897933,63.30810134894777,0 -145.7368973205714,63.30574366059535,0 -145.7380471740925,63.30502871956311,0 -145.7398708905119,63.30420164020654,0 -145.7405722650867,63.30369835423858,0 -145.7419656570583,63.30324677726633,0 -145.7446805622029,63.30199609013912,0 -145.7457136384862,63.30050483902394,0 -145.7458053825527,63.30004091601768,0 -145.7465267617149,63.29925230284998,0 -145.7473391433897,63.29770217460747,0 -145.744467337151,63.29558801777909,0 -145.7417997639133,63.29329256260353,0 -145.7424725086486,63.29159544247396,0 -145.7424830847613,63.29045564024946,0 -145.7434092247706,63.28846952936885,0 -145.7444805679673,63.28732687895349,0 -145.7455775346355,63.28494750463868,0 -145.7454935904466,63.28379000551555,0 -145.7465994480959,63.28172936868904,0 -145.7477375623847,63.28069268820789,0 -145.7484878440996,63.27912293880763,0 -145.7470908294522,63.27711538254162,0 -145.7410373738965,63.27584685569896,0 -145.7384369143685,63.27567175028125,0 -145.7350006763081,63.27441969005612,0 -145.73494528412,63.27440545968198,0 -145.7333893401522,63.27348051277751,0 -145.7300141981816,63.27221793611669,0 -145.7278287054089,63.27168794109003,0 -145.7215776827034,63.26931194877084,0 -145.718470805047,63.26660726868056,0 -145.717815232063,63.26561548810788,0 -145.7157736045923,63.26438139577697,0 -145.7144473341773,63.26310009141476,0 -145.7121801114673,63.26174438152801,0 -145.7109631828157,63.26137445185672,0 -145.7098159125234,63.261075085845,0 -145.7084450653602,63.26032753054587,0 -145.7064442115289,63.25972458254763,0 -145.7045835192018,63.25884182555843,0 -145.7045844764578,63.25882738071149,0 -145.7032431510289,63.25777965888729,0 -145.7015555592848,63.25702960578445,0 -145.7009170675033,63.25652454556409,0 -145.6979838990388,63.25533972896815,0 -145.6956191459261,63.25514147437337,0 -145.6898436579123,63.25376187744429,0 -145.6520273359958,63.22011625276276,0 -145.6374380920233,63.20930407168418,0 -145.597960548442,63.19924070747624,0 -145.5768253043048,63.18949182220781,0 -145.5450668414821,63.18433245396888,0 -145.538184400586,63.18420508641982,0 -145.5363024868923,63.18368641337922,0 -145.5138647076266,63.16710752586683,0 -145.5138836917531,63.16605329618495,0 -145.5212357612613,63.15877234598495,0 -145.5135995125238,63.14859416714596,0 -145.4999708877682,63.14090338149342,0 -145.4908405976445,63.13413324940769,0 -145.4876130926635,63.12458894326551,0 -145.4888442556498,63.12046262604207,0 -145.4885568533561,63.12026565772872,0 -145.481716095079,63.11164552590693,0 -145.481769716411,63.10789808962448,0 -145.4870970026711,63.09988358860274,0 -145.4890150135398,63.09120200941482,0 -145.4951321017484,63.08087614191314,0 -145.4950634398153,63.0706284327584,0 -145.4592367144176,63.03404178197043,0 -145.4510567403228,63.02462365995612,0 -145.4507349030462,63.01615158615279,0 -145.4507583122816,63.01596001607074,0 -145.4521196834209,63.01161176137775,0 -145.4588616251355,62.99425001287226,0 -145.4722862357731,62.98721162871412,0 -145.4831336580475,62.96801822100662,0 -145.4689377423599,62.93802129688453,0 -145.466523107502,62.91865457399979,0 -145.4666387133874,62.91841882957782,0 -145.4675152860866,62.91109944469071,0 -145.4718283473802,62.90727667059611,0 -145.4678710436952,62.89540340774747,0 -145.4602946980021,62.87771774861233,0 -145.4686503927901,62.86347870854863,0 -145.4664645742343,62.85563318475749,0 -145.4665323076858,62.83710602004632,0 -145.42823973933,62.76180184108233,0 -145.4273426770889,62.75882936166548,0 -145.4331523765619,62.74748851416002,0 -145.4309260295695,62.69856452583633,0 -145.4460654288864,62.68427842344982,0 -145.4527719674778,62.67512487132118,0 -145.4675624504689,62.66908662957869,0 -145.4762378899109,62.65559767067727,0 -145.4752238526921,62.64731803967342,0 -145.4540218538553,62.62501242428688,0 -145.5042731613279,62.57328426164791,0 -145.5136748014377,62.5571361184353,0 -145.5306277564571,62.54413230753889,0 -145.5307884584415,62.53616024875675,0 -145.5389343242549,62.53124612920535,0 -145.5489138148231,62.51673127089267,0 -145.5435697954765,62.50697865170699,0 -145.5415867509122,62.49225982846557,0 -145.5402142677955,62.48063952890657,0 -145.5358068067873,62.47021374078631,0 -145.5195349904203,62.434315712972,0 -145.5024868720981,62.42077237862279,0 -145.4942604006762,62.41450165095966,0 -145.500409566654,62.40218068106357,0 -145.5005780207587,62.39837535748554,0 -145.49996849282,62.39402089397161,0 -145.5046514469698,62.28448900549513,0 -145.501048570698,62.2685191651252,0 -145.5043580448125,62.23411188366917,0 -145.5018473328288,62.22091181254838,0 -145.5107924112031,62.20706039057441,0 -145.5083198670897,62.18782191346704,0 -145.5042349209158,62.17340582022465,0 -145.505358709027,62.1644324712323,0 -145.5051405835723,62.13722964669785,0 -145.4960828295038,62.12110895968245,0 -145.4961318091695,62.10767044572805,0 -145.4960703107647,62.10245236427669,0 -145.486000918949,62.09384705601187,0 -145.4807937777799,62.08865186464309,0 -145.4758014078805,62.0809991796098,0 -145.476691899553,62.07388129686156,0 -145.4827939787834,62.06645582215521,0 -145.485049068612,62.05035039966721,0 -145.4855685035677,62.0496915588137,0 -145.4835829067222,62.04720472107104,0 -145.481609974247,62.04572973191397,0 -145.3754871798897,61.97636401067671,0 -145.3500379542107,61.96946801049075,0 -145.3387721798939,61.9628555330661,0 -145.3237892240607,61.95146596530676,0 -145.3212738821715,61.93519623368587,0 -145.3173324818623,61.92889547181416,0 -145.3031158251995,61.90376148022663,0 -145.2338095374815,61.82457432970149,0 -145.2115354518173,61.80665636653578,0 -145.1842047802401,61.78082350095502,0 -145.1810788599472,61.77590962119808,0 -145.1723271367497,61.76723885132857,0 -145.1662848103651,61.76001177217374,0 -145.1664998900339,61.75876045768194,0 -145.1647323264508,61.75773793120459,0 -145.1622902961659,61.75598910000638,0 -145.1619580121335,61.74889183074855,0 -145.1622162761391,61.74508194981003,0 -145.1770977190537,61.71643625335618,0 -145.1930291688315,61.69489922205094,0 -145.1936460683216,61.69444910465793,0 -145.1957711712924,61.69173505799616,0 -145.2130805580686,61.68503312715571,0 -145.2152934983544,61.68311415369603,0 -145.2146851002911,61.67938107398829,0 -145.2144136323481,61.67129848060313,0 -145.212988792644,61.66177400773218,0 -145.2128343332407,61.65615414714972,0 -145.2230830519267,61.63301214274193,0 -145.2247555571422,61.63061061026441,0 -145.2255497580931,61.62722571385056,0 -145.2300581260774,61.62281868764071,0 -145.229935198738,61.61996790674273,0 -145.2310722213746,61.61674313955094,0 -145.2326594712951,61.60297490622332,0 -145.2298734076642,61.59867586629554,0 -145.2274858865335,61.59529068033891,0 -145.2305943501688,61.59010858681005,0 -145.2460722799218,61.58255963317193,0 -145.2497317031033,61.57342943262008,0 -145.2712854255192,61.55861435098189,0 -145.2690542145683,61.53430255349087,0 -145.2491904902349,61.5162910053402,0 -145.2025896084649,61.49262321639942,0 -145.1865343469431,61.48979109050906,0 -145.1777266227149,61.49129191484435,0 -145.1707226783857,61.49223896092287,0 -145.1620768080073,61.49076319283971,0 -145.1495952385572,61.4822996759476,0 -145.1417713102288,61.47337536876762,0 -145.1218142905775,61.46184055451806,0 -145.1247027223232,61.45256950459816,0 -145.1308483680907,61.44505140601461,0 -145.1476580446106,61.43332863666613,0 -145.1607180101052,61.42811598995348,0 -145.16541853341,61.42591443597279,0 -145.1752392816144,61.41796926807795,0 -145.1856112761426,61.41337661014065,0 -145.1883275386068,61.40833607322516,0 -145.2012852938596,61.40050288466578,0 -145.2135794046461,61.39688777061747,0 -145.2298306756251,61.38959210908786,0 -145.2348317023653,61.38993552005702,0 -145.2441579581235,61.38879645828337,0 -145.2510818606481,61.38616056511291,0 -145.2664706228079,61.38297058708254,0 -145.2672694490242,61.38123728496839,0 -145.263906982292,61.37874960470908,0 -145.2725288278195,61.37297165468451,0 -145.2767155499055,61.36677559247011,0 -145.2862202097276,61.36023872937915,0 -145.2925616893348,61.35885846708763,0 -145.2951864844265,61.35705170544379,0 -145.3001567557323,61.35283962096128,0 -145.3112809089593,61.34385420470242,0 -145.3148329319927,61.33641641812037,0 -145.3170951148666,61.32454058220003,0 -145.3151584827163,61.32174000572331,0 -145.3072666978897,61.31978903049362,0 -145.296425807137,61.31896953939258,0 -145.2858138017876,61.31489857320264,0 -145.2848191018536,61.31379957952322,0 -145.2805168399004,61.31127880538906,0 -145.275171139712,61.30620213653246,0 -145.2717128378065,61.30145666593637,0 -145.2685269321761,61.29639595659634,0 -145.2660178204513,61.28989068478617,0 -145.2768190345776,61.27270648786696,0 -145.2759792288338,61.27030487774785,0 -145.2784884835226,61.26843829818709,0 -145.2848319806241,61.26659888855308,0 -145.2940999897891,61.26151154943932,0 -145.2996396900566,61.25850919927041,0 -145.3212932079676,61.25232236221842,0 -145.3242559625401,61.24970008445431,0 -145.3361544468109,61.24745525870107,0 -145.340350360339,61.24600925088429,0 -145.3525868910595,61.24453636781831,0 -145.3541459410903,61.24363766067662,0 -145.3542714431897,61.24353423290716,0 -145.3565223940227,61.2374329283252,0 -145.3595814245478,61.23647110131562,0 -145.3647395181683,61.23307337379866,0 -145.368773734009,61.22998545681046,0 -145.3715766635132,61.2264366241325,0 -145.3740948981213,61.22235593048801,0 -145.379425003134,61.215117663921,0 -145.3809346636924,61.21150861561267,0 -145.381440902206,61.20896739289746,0 -145.3977419707362,61.20465230265226,0 -145.4066233305818,61.20196432418074,0 -145.4124638515265,61.20112732966285,0 -145.4150574680779,61.20094195970329,0 -145.4179838131817,61.20105109246847,0 -145.4225161917637,61.20169674123091,0 -145.4333390975315,61.20075649079483,0 -145.4431636841067,61.20414879838329,0 -145.4482381168634,61.2034146736349,0 -145.4500095318354,61.20330235790496,0 -145.4590237740286,61.20356871346872,0 -145.4640022510012,61.20280916050485,0 -145.4647748825208,61.20284185838229,0 -145.4757354559731,61.20265351860669,0 -145.4808670717827,61.20362763529143,0 -145.4811175321508,61.2036650965607,0 -145.488696392633,61.20382239830874,0 -145.5034154937143,61.20174757528997,0 -145.5106577865612,61.20171634701535,0 -145.5109096733651,61.20172136594182,0 -145.514491611471,61.20148325905787,0 -145.5189230681807,61.20108939031352,0 -145.5293957376812,61.20099793094684,0 -145.5359897334244,61.19934721930034,0 -145.5379962891116,61.19916506296334,0 -145.539505285172,61.19929258071289,0 -145.5399486480621,61.19930252543163,0 -145.54289600984,61.19994224658348,0 -145.5589835899165,61.19826319890968,0 -145.5783593641139,61.19705296483269,0 -145.6006184004754,61.19511219170496,0 -145.6277375506815,61.1933492497045,0 -145.6503222354374,61.19177758400569,0 -145.6623313864641,61.19063342409136,0 -145.6994177813704,61.17686051525929,0 -145.7194794153866,61.15745079231302,0 -145.7383274308496,61.14779971318946,0 -145.7476748284382,61.14120360062274,0 -145.7582964736966,61.11821561521943,0 -145.761018595647,61.11548759624202,0 -145.8321550049279,61.10123514862241,0 -145.8607218612534,61.09524071992353,0 -145.8686682824684,61.08981432494196,0 -145.8717506270916,61.08950776105384,0 -145.8789268310783,61.08783808630606,0 -145.8870198040792,61.080298030098,0 -145.8866639535925,61.07595715108013,0 -145.8890763622559,61.07455482206057,0 -145.8910327283019,61.0706877724705,0 -145.8915346243414,61.06703540352104,0 -145.8928802852701,61.06553177024538,0 -145.8988806118412,61.06376289824975,0 -145.8990401794523,61.06122153191135,0 -145.9063221096062,61.05034226001837,0 -145.9055266137155,61.04945831730523,0 -145.9055939785451,61.04877812781379,0 -145.907224244226,61.04574161681916,0 -145.9061148845108,61.04293930999029,0 -145.9064330086616,61.04238936017526,0 -145.9069806033645,61.04219235081379,0 -145.9075923584436,61.0421679977924,0 -145.9084603126501,61.04225748370898,0 -145.9091365604166,61.04273428037767,0 -145.9111038501367,61.04453369773372,0 -145.9127535493614,61.0451206920951,0 -145.9152604038557,61.04613623483008,0 -145.9171515420917,61.04859473252839,0 -145.9371120488353,61.04586438924439,0 -145.9587986531981,61.04555902679491,0 -145.9619122748634,61.04506142018651,0 -145.9651911394138,61.04493589094322,0 -145.968858079708,61.04544876437357,0 -145.9698333214192,61.04532096366538,0 -145.9700330541413,61.04532812514017,0 -145.9728501478749,61.04471234888414,0 -145.9921961384107,61.04599846752861,0 -145.9948459966189,61.04614199356787,0 -146.0004238039177,61.04585459710753,0 -146.01384658482,61.04564669678754,0 -146.0335086678247,61.04415451515526,0 -146.0348787234552,61.04416689847961,0 -146.0550274852229,61.04839808666684,0 -146.0852934223268,61.05160525873929,0 -146.0879995603922,61.05175253577994,0 -146.1027868973398,61.05187894048623,0 -146.1258956499538,61.06074373237972,0 -146.1381617885337,61.06103890331065,0 -146.1456663456673,61.06080061062946,0 -146.1569085894124,61.06140789727414,0 -146.1789591631295,61.06278331930952,0 -146.1914457339731,61.06516026565775,0 -146.213440667074,61.07727473283208,0 -146.2488263687401,61.08089057533503,0 -146.2616938322842,61.08247713194496,0 -146.2663178554752,61.08245442312522,0 -146.2683093425888,61.08275588548024,0 -146.2721676120059,61.08235829765365,0 -146.2721758315144,61.08247793157798,0 -146.2794693485462,61.08231647433567,0 -146.2927368540063,61.08310203424038,0 -146.2940662850593,61.082010898196,0 -146.295381945442,61.08057222086343,0 -146.2966638317724,61.08003945759207,0 -146.2974696877346,61.07961059521003,0 -146.3034948598194,61.07879078159384,0 -146.3077803303715,61.07841500415251,0 -146.3158795311124,61.07886395321103,0 -146.3309149646206,61.08063072435817,0 -146.3383763703348,61.08202540729133,0 -146.3499046673302,61.08300650585437,0 -146.3552105527828,61.08315150733726,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark>
+			<name>Alaska Pipeline Terminus - Valdez, Alaska</name>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-146.3843156816301</longitude>
+				<latitude>61.084252831195</latitude>
+				<altitude>0</altitude>
+				<heading>1.702991679269044</heading>
+				<tilt>0</tilt>
+				<range>2575.838370554525</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_homegardenbusiness00</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-146.3843156816301,61.084252831195,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="14600106979566100713">
+			<name>Toolik Field Station</name>
+			<description><![CDATA[<html>
+ <body>
+  <img style="display:none" src="$[tracking_href_2]" />
+  <div id="content" name="cid=14600106979566100713&q=Toolik+Field+Station&ui=earth&view=teaser">
+   <script type="text/javascript" language="JavaScript" src="http://mw2.google.com/mw-earth-vectordb/scripts/business_listings/placepage_loader.js">
+   </script>
+   <table>
+    <tr>
+     <td>
+      <div><table width="350">
+<tr>
+  <td colspan="2">
+    <font size="+1">
+      <b><a style="text-decoration: none" href="http://maps.google.com/maps/place?cid=14600106979566100713">Toolik Field Station</a></b>
+    </font>
+  </td>
+</tr>
+<tr>
+  <td>68° 38' N, 149° 36' W
+Alaska, United States</td>
+</tr>
+<tr>
+  <td>(907) 474-7641</td>
+</tr>
+<tr>
+  <td><a style="color: #008000" href="http://toolik.alaska.edu">http://toolik.alaska.edu</a></td>
+</tr>
+
+
+
+</table></div>
+     </td>
+    </tr>
+   </table>
+  </div>
+ </body>
+</html>]]></description>
+			<styleUrl>http://mw1.google.com/mw-earth-vectordb/blaces/00037/root.kmz/default.kml#university</styleUrl>
+			<ExtendedData>
+				<Data name="tracking_href_2">
+					<value>http://www.google.com/maps/gen_204?ct=google_earth:popup&amp;oi=blaces-university-university._._._.4196f295b676ddfa_en&amp;cad=lat:68.6274891,lon:-149.5948972,quad:01012030321,cc:US</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>-149.5948972,68.62748910000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Trans-Alaska Pipeline System</name>
+			<description><![CDATA[<table width="600"><tr><td width="140"><a href="http://en.wikipedia.org"><img src="http://en.wikipedia.org/images/wiki-en.png" /></a></td><td width="460"><table><tr><td colspan="3"><font face="Helvetica" size="+10">Trans-Alaska Pipeline System<br /></font><hr /></td></tr><tr><td><a href="http://www.wikipedia.org/wiki/Main_Page">Main Page</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Community_Portal">Community Portal</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Featured_content">Featured content</a></td><td><a href="http://www.wikipedia.org/wiki/Portal:Current_events">Current events</a><br /><a href="http://www.wikipedia.org/wiki/Special:Recentchanges">Recent changes</a><br /><a href="http://www.wikipedia.org/wiki/Special:Random">Random article</a></td><td><a href="http://www.wikipedia.org/wiki/Help:Contents">Help</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Contact_us">Contact Wikipedia</a><br /></td></tr></table></td></tr></table><table dir="ltr"><tr><td width="300"><font face = "Verdana"><!-- StartTextHere -->The <b>Trans-Alaska Pipeline System</b> (<b>TAPS</b>), includes the Trans-Alaska Pipeline, 11 pump stations, several hundred miles of feeder pipelines, and the Valdez Marine Terminal. It is commonly called the <b>Alaska Pipeline</b>, <b>Trans-Alaska Pipeline</b>, or <b>Alyeska Pipeline</b>, (or <b>the Pipeline</b> as referred to in <a href="http://en.wikipedia.org/wiki/Alaska">Alaska</a>), but those terms technically apply only to the 800 mi of the pipeline with the diameter of 48&nbsp;inches (122&nbsp;cm) that conveys oil from <a href="http://en.wikipedia.org/wiki/Prudhoe_Bay%2C_Alaska">Prudhoe Bay</a>, to <a href="http://en.wikipedia.org/wiki/Valdez%2C_Alaska">Valdez</a>, Alaska. The <a href="http://en.wikipedia.org/wiki/crude_oil">crude oil</a> <a href="http://en.wikipedia.org/wiki/Pipeline_transport">pipeline</a> is privately owned by the <a href="http://en.wikipedia.org/wiki/Alyeska_Pipeline_Service_Company">Alyeska Pipeline Service Company</a>.<br/><br/>The pipeline was built between 1974 and 1977 after the <a href="http://en.wikipedia.org/wiki/1973_oil_crisis">1973 oil crisis</a> caused a sharp rise in oil prices in the United States. This rise made exploration of the <a href="http://en.wikipedia.org/wiki/Prudhoe_Bay_oil_field">Prudhoe Bay oil field</a> economically feasible. Environmental, legal, and political debates followed the discovery of oil at Prudhoe Bay in 1968, and the pipeline was built only after the oil crisis provoked the passage of legislation designed to remove legal challenges to the project.<br/><br/>The task of building the pipeline had to address a wide range of difficulties, stemming mainly from the extreme cold and the difficult, isolated terrain. The construction of the pipeline was one of the first large-scale projects to deal with problems caused by <a href="http://en.wikipedia.org/wiki/permafrost">permafrost</a>, and special construction techniques had to be developed to cope with the frozen ground. The project attracted tens of thousands of workers to Alaska, causing a <a href="http://en.wikipedia.org/wiki/boomtown">boomtown</a> atmosphere in Valdez, <a href="http://en.wikipedia.org/wiki/Fairbanks%2C_Alaska">Fairbanks</a>, and <a href="http://en.wikipedia.org/wiki/Anchorage%2C_Alaska">Anchorage</a>.<br/><br/>The first barrel of oil traveled through the pipeline in 1977, and full-scale production began by the end of the year. Several notable incidents of oil leakage have occurred since, including those caused by sabotage, maintenance failures, and gunshot holes. The most significant oil spill associated with the pipeline was caused by the <a href="http://en.wikipedia.org/wiki/Exxon_Valdez_oil_spill">Exxon Valdez</a>, and did not directly involve the pipeline. As of 2010, the pipeline has shipped almost 16 Goilbbl of oil.<!-- EndTextHere --><br/><br/><a href="http://en.wikipedia.org/wiki/Trans-Alaska_Pipeline_System">Full Article</a><br/><br/><font color=#666666>All text is available under the terms of the <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation License.</a></font></font><p><br/><br/></td><td><!-- StartImageBlock --><table><tr><td><a href="http://commons.wikimedia.org/wiki/File%3ABP%20Exploration%20Building%20Anchorage.jpg?uselang=en"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/BP_Exploration_Building_Anchorage.jpg/200px-BP_Exploration_Building_Anchorage.jpg"></a><br/>Alaska headquarters since the 1980s for British Petroleum in Anchorage.</td></tr><tr><td><a href="http://commons.wikimedia.org/wiki/File%3AAlaska%20Pipeline%20and%20caribou.jpg?uselang=en"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Alaska_Pipeline_and_caribou.jpg/250px-Alaska_Pipeline_and_caribou.jpg"></a><br/>A <a href="http://en.wikipedia.org/wiki/caribou">caribou</a> walks next to a section of the pipeline north of the <a href="http://en.wikipedia.org/wiki/Brooks_Range">Brooks Range</a>. Opponents of the pipeline asserted the presence of the pipeline would interfere with the caribou.</td></tr><tr><td><a href="http://commons.wikimedia.org/wiki/File%3AHeatpipes.JPG?uselang=en"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Heatpipes.JPG/180px-Heatpipes.JPG"></a><br/>Most road crossings are simply buried deep, but this crossing on the <a href="http://en.wikipedia.org/wiki/Richardson_Highway">Richardson Highway</a> is close to the surface and employs "heat pipes" that conduct heat from the oil to the fins at the top of the pipes in order to avoid melting the permafrost</td></tr></table><!-- EndImageBlock --></td></tr></table><img style="display:none" width="1" height="1" src="http://www.google.com/maps/gen_204?ct=google_earth:popup&oi=wikipedia.n.20110207.en.en/Trans-Alaska%20Pipeline%20System&cad=lat:70.2572222222,lon:-148.618888889,lod:11">]]></description>
+			<styleUrl>#106957703</styleUrl>
+			<Point>
+				<coordinates>-148.6188888,70.2572222,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

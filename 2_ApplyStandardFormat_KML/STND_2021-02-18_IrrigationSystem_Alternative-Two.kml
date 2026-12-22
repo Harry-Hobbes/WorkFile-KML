@@ -1,0 +1,2853 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Irrigation System - Alternative Two</name>
+<!--	***************************************************************************************	-->
+<!--																							-->
+<!--	KML tag explanation for Google Earth parsing. NOTE that						 			-->
+<!--	Google Earth's hexidecimal color sequence is in reverse 								-->
+<!--	order of hexidecimal color codes on the Internet:										-->
+<!--																							-->
+<!--	Antique White -	<color>ff7dbeaf</color>	Internet: #faebd7								-->
+<!--																							-->
+<!--																							-->
+<!--	Blue - 			<color>ffff0000</color>	Internet: #0000ff								-->
+<!--	Cyan - 			<color>ffffff00</color>	Internet: #00ffff								-->
+<!--	Green - 		<color>ff005500</color>	Internet: #008000								-->
+<!--	Green-Yellow - 	<color>fff2ffda</color>	Internet: #adff2f								-->
+<!--	Light Blue - 	<color>ff6e8dda</color>	Internet: #ADD8E6								-->
+<!--	Lime - 			<color>ff00ff00</color>	Internet: #00FF00								-->
+<!--	Magenta - 		<color>ffff00ff</color>	Internet: #ff00ff								-->
+<!--	Pink - 			<color>ffbc0cff</color>	Internet: #ffc0cb								-->
+<!--	Purple - 		<color>ff080008</color>	Internet: #800080								-->
+<!--	Red - 			<color>ff0000ff</color>	Internet: #ff0000								-->
+<!--	Yellow - 		<color>ff00ffff</color>	Internet: #ffff00								-->
+<!--	Orange - 		<color>ffff5500</color>	Internet: #ffff00								-->
+<!--																							-->
+<!--	NOTE: The first two characters of the eight digit color code indicate the 				-->
+<!--	percentage of "fill" within the polygon area.  For example:								-->
+<!--				"ff" = 100%																	-->
+<!--				"54" = 33%																	-->
+<!--				"26" = 15%																	-->
+<!--				"00" = 0%																	-->
+<!--																							-->
+<!--					Last Update: December 7, 2020											-->
+<!--																							-->
+<!--	***************************************************************************************	-->
+
+
+<!--	***************************************************************************************	-->
+<!-- 							 Custom <BalloonStyle>											-->
+<!--																							-->
+<!--	***************************************************************************************	-->
+
+	<Style id="sID_CUST_BalloonStyle-Generic_Marker">
+		<BalloonStyle>
+			<bgColor>ff7dbeaf</bgColor>
+			<textColor>ff660000</textColor>
+			<text>
+				<![CDATA[
+					<!DOCTYPE html>
+					<html>
+						<head>
+						<style>
+							table, th {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}, 
+							td {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}
+						</style>
+						</head>
+						<body>
+							<h2>$[name]</h2>
+							<h3>Author's Description:</h3>
+							<table style="width:100%">
+								<tr><th>Author's Date:  </th><td>$[ExtendedData_Authors-Date]</td></tr>
+								<tr><th>Location:  </th><td>$[ExtendedData_Location-Name]</td></tr>
+								<tr><th>Author's Comment:  </th><td>$[ExtendedData_Authors-Info-Comment]</td></tr>
+							</table>
+						<hr />
+						<hr />
+						<h3>Editor's Narrantive or Interpretation:</h3>
+							<table style="width:100%">
+								<tr><th>Edit Date:  </th><td>$[ExtendedData_Edit-Review-Date]</td></tr>
+								<tr><th>Source of Data:  </th><td>$[ExtendedData_Source-of-Placemark-Data]</td></tr>
+								<tr><th>Location Confidence Factor:</th><td>$[ExtendedData_Confidence-Factor]</td></tr>
+							</table>
+						<h4>Discussion:</h4> 
+						<p>$[ExtendedData_Location-Discussion]</p>
+						<h4>Additional Notes:</h4>
+						<p> $[ExtendedData_Editors-Note]</p>
+						<hr />
+						<h3>Reference:</h3><p> $[ExtendedData_Research-Reference]</p>
+						<h3>Additional Information:</h3><p> $[ExtendedData_Additional-Information]</p>
+						<hr />
+						<h3>License Information</h3><p> $[ExtendedData_Data-License-Info]</p>
+						<hr />
+						<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>
+						</body>
+					</html>
+				]]>
+			</text>
+			<displayMode>default</displayMode>
+		</BalloonStyle>
+	</Style>
+	<Style id="sID_CUST_BalloonStyle-POW-Marker">
+		<BalloonStyle>
+			<bgColor>ff7dbeaf</bgColor>
+			<textColor>ff660000</textColor>
+			<text>
+				<![CDATA[
+					<!DOCTYPE html>
+					<html>
+						<head>
+						<style>
+							table, th {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}, 
+							td {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}
+						</style>
+						</head>
+						<body>
+							<h2>$[name]</h2>
+							<h3>Author's Description:</h3>
+							<table style="width:100%">
+								<tr><th>Author's Date:  </th><td>$[ExtendedData_Authors-Date]</td></tr>
+								<tr><th>Location:  </th><td>$[ExtendedData_Location-Name]</td></tr>
+								<tr><th>Author's Comment:  </th><td>$[ExtendedData_Authors-Info-Comment]</td></tr>
+							</table>
+						<hr />
+						<hr />
+						<h3>Editor's Narrantive or Interpretation:</h3>
+							<table style="width:100%">
+								<tr><th>Edit Date:  </th><td>$[ExtendedData_Edit-Review-Date]</td></tr>
+								<tr><th>Source of Data:  </th><td>$[ExtendedData_Source-of-Placemark-Data]</td></tr>
+								<tr><th>Location Confidence Factor:</th><td>$[ExtendedData_Confidence-Factor]</td></tr>
+							</table>
+						<h4>Discussion:</h4> 
+						<p>$[ExtendedData_Location-Discussion]</p>
+						<h4>Additional Notes:</h4>
+						<p> $[ExtendedData_Editors-Note]</p>
+						<hr />
+						<h3>Reference:</h3><p> $[ExtendedData_Research-Reference]</p>
+						<h3>Additional Information:</h3><p> $[ExtendedData_Additional-Information]</p>
+						<hr />
+						<h3>License Information</h3><p> $[ExtendedData_Data-License-Info]</p>
+						<hr />
+						<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>
+						</body>
+					</html>
+				]]>
+			</text>
+			<displayMode>default</displayMode>
+		</BalloonStyle>
+	</Style>
+
+	<Style id="sID_CUST_BalloonStyle-Pushpin-LtBlue">
+		<IconStyle>
+			<scale>0.8</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ltblu-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LabelStyle>
+			<scale>0.8</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<bgColor>ff7dbeaf</bgColor>
+			<textColor>ff660000</textColor>
+			<text>
+				<![CDATA[
+					<!DOCTYPE html>
+					<html>
+						<head>
+						<style>
+							table, th {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}, 
+							td {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}
+						</style>
+						</head>
+						<body>
+							<h2>$[name]</h2>
+							<h3>Author's Description:</h3>
+							<table style="width:100%">
+								<tr><th>Author's Date:  </th><td>$[ExtendedData_Authors-Date]</td></tr>
+								<tr><th>Location:  </th><td>$[ExtendedData_Location-Name]</td></tr>
+								<tr><th>Author's Comment:  </th><td>$[ExtendedData_Authors-Info-Comment]</td></tr>
+							</table>
+						<hr />
+						<hr />
+						<h3>Editor's Narrantive or Interpretation:</h3>
+							<table style="width:100%">
+								<tr><th>Edit Date:  </th><td>$[ExtendedData_Edit-Review-Date]</td></tr>
+								<tr><th>Source of Data:  </th><td>$[ExtendedData_Source-of-Placemark-Data]</td></tr>
+								<tr><th>Location Confidence Factor:</th><td>$[ExtendedData_Confidence-Factor]</td></tr>
+							</table>
+						<h4>Discussion:</h4> 
+						<p>$[ExtendedData_Location-Discussion]</p>
+						<h4>Additional Notes:</h4>
+						<p> $[ExtendedData_Editors-Note]</p>
+						<hr />
+						<h3>Reference:</h3><p> $[ExtendedData_Research-Reference]</p>
+						<h3>Additional Information:</h3><p> $[ExtendedData_Additional-Information]</p>
+						<hr />
+						<h3>License Information</h3><p> $[ExtendedData_Data-License-Info]</p>
+						<hr />
+						<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>
+						</body>
+					</html>
+				]]>
+			</text>
+			<displayMode>default</displayMode>
+		</BalloonStyle>
+	</Style>
+	<Style id="sID_CUST_BalloonStyle-Pushpin-LtBlue_Highlight">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ltblu-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LabelStyle>
+			<scale>1.2</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<bgColor>ff7dbeaf</bgColor>
+			<textColor>ff660000</textColor>
+			<text>
+				<![CDATA[
+					<!DOCTYPE html>
+					<html>
+						<head>
+						<style>
+							table, th {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}, 
+							td {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}
+						</style>
+						</head>
+						<body>
+							<h2>$[name]</h2>
+							<h3>Author's Description:</h3>
+							<table style="width:100%">
+								<tr><th>Author's Date:  </th><td>$[ExtendedData_Authors-Date]</td></tr>
+								<tr><th>Location:  </th><td>$[ExtendedData_Location-Name]</td></tr>
+								<tr><th>Author's Comment:  </th><td>$[ExtendedData_Authors-Info-Comment]</td></tr>
+							</table>
+						<hr />
+						<hr />
+						<h3>Editor's Narrantive or Interpretation:</h3>
+							<table style="width:100%">
+								<tr><th>Edit Date:  </th><td>$[ExtendedData_Edit-Review-Date]</td></tr>
+								<tr><th>Source of Data:  </th><td>$[ExtendedData_Source-of-Placemark-Data]</td></tr>
+								<tr><th>Location Confidence Factor:</th><td>$[ExtendedData_Confidence-Factor]</td></tr>
+							</table>
+						<h4>Discussion:</h4> 
+						<p>$[ExtendedData_Location-Discussion]</p>
+						<h4>Additional Notes:</h4>
+						<p> $[ExtendedData_Editors-Note]</p>
+						<hr />
+						<h3>Reference:</h3><p> $[ExtendedData_Research-Reference]</p>
+						<h3>Additional Information:</h3><p> $[ExtendedData_Additional-Information]</p>
+						<hr />
+						<h3>License Information</h3><p> $[ExtendedData_Data-License-Info]</p>
+						<hr />
+						<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>
+						</body>
+					</html>
+				]]>
+			</text>
+			<displayMode>default</displayMode>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="sMap_CUST_BalloonStyle-Pushpin-LtBlue">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_CUST_BalloonStyle-Pushpin-LtBlue</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_CUST_BalloonStyle-Pushpin-LtBlue_Highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+
+<!--	***************************************************************************************	-->
+<!-- 						Custom Lawn Sprinkler System Icon Styles 							-->
+<!--																							-->
+<!--	***************************************************************************************	-->
+
+	<Style id="sID_CUST_NewSprinkler Head_Zone-Lime">
+		<IconStyle>
+			<color>ff00ff00</color>
+			<scale>0.6</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/target.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff00ff00</color>
+			<scale>0.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<bgColor>ff7dbeaf</bgColor>
+			<textColor>ff660000</textColor>
+			<text>
+				<![CDATA[
+					<!DOCTYPE html>
+					<html>
+						<head>
+						<style>
+							table, th {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}, 
+							td {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}
+						</style>
+						</head>
+						<body>
+							<h2>$[name]</h2>
+							<h3>Author's Description:</h3>
+							<table style="width:100%">
+								<tr><th>Author's Date:  </th><td>$[ExtendedData_Authors-Date]</td></tr>
+								<tr><th>Location:  </th><td>$[ExtendedData_Location-Name]</td></tr>
+								<tr><th>Author's Comment:  </th><td>$[ExtendedData_Authors-Info-Comment]</td></tr>
+							</table>
+						<hr />
+						<hr />
+						<h3>Editor's Narrantive or Interpretation:</h3>
+							<table style="width:100%">
+								<tr><th>Edit Date:  </th><td>$[ExtendedData_Edit-Review-Date]</td></tr>
+								<tr><th>Source of Data:  </th><td>$[ExtendedData_Source-of-Placemark-Data]</td></tr>
+								<tr><th>Location Confidence Factor:</th><td>$[ExtendedData_Confidence-Factor]</td></tr>
+							</table>
+						<h4>Discussion:</h4> 
+						<p>$[ExtendedData_Location-Discussion]</p>
+						<h4>Additional Notes:</h4>
+						<p> $[ExtendedData_Editors-Note]</p>
+						<hr />
+						<h3>Reference:</h3><p> $[ExtendedData_Research-Reference]</p>
+						<h3>Additional Information:</h3><p> $[ExtendedData_Additional-Information]</p>
+						<hr />
+						<h3>License Information</h3><p> $[ExtendedData_Data-License-Info]</p>
+						<hr />
+						<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>
+						</body>
+					</html>
+				]]>
+			</text>
+			<displayMode>default</displayMode>
+		</BalloonStyle>
+	</Style>
+	<Style id="sID_CUST_NewSprinkler Head_Zone-Lime_Highlight">
+		<IconStyle>
+			<color>ff00ff00</color>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/target.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff00ff00</color>
+			<scale>1.2</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<bgColor>ff7dbeaf</bgColor>
+			<textColor>ff660000</textColor>
+			<text>
+				<![CDATA[
+					<!DOCTYPE html>
+					<html>
+						<head>
+						<style>
+							table, th {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}, 
+							td {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}
+						</style>
+						</head>
+						<body>
+							<h2>$[name]</h2>
+							<h3>Author's Description:</h3>
+							<table style="width:100%">
+								<tr><th>Author's Date:  </th><td>$[ExtendedData_Authors-Date]</td></tr>
+								<tr><th>Location:  </th><td>$[ExtendedData_Location-Name]</td></tr>
+								<tr><th>Author's Comment:  </th><td>$[ExtendedData_Authors-Info-Comment]</td></tr>
+							</table>
+						<hr />
+						<hr />
+						<h3>Editor's Narrantive or Interpretation:</h3>
+							<table style="width:100%">
+								<tr><th>Edit Date:  </th><td>$[ExtendedData_Edit-Review-Date]</td></tr>
+								<tr><th>Source of Data:  </th><td>$[ExtendedData_Source-of-Placemark-Data]</td></tr>
+								<tr><th>Location Confidence Factor:</th><td>$[ExtendedData_Confidence-Factor]</td></tr>
+							</table>
+						<h4>Discussion:</h4> 
+						<p>$[ExtendedData_Location-Discussion]</p>
+						<h4>Additional Notes:</h4>
+						<p> $[ExtendedData_Editors-Note]</p>
+						<hr />
+						<h3>Reference:</h3><p> $[ExtendedData_Research-Reference]</p>
+						<h3>Additional Information:</h3><p> $[ExtendedData_Additional-Information]</p>
+						<hr />
+						<h3>License Information</h3><p> $[ExtendedData_Data-License-Info]</p>
+						<hr />
+						<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>
+						</body>
+					</html>
+				]]>
+			</text>
+			<displayMode>default</displayMode>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="sMap_CUST_NewSprinkler Head_Zone-Lime">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_CUST_NewSprinkler Head_Zone-Lime_Highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+
+	<Style id="sID_CUST_ExistingSprinkler Head_Zone-Yellow">
+		<IconStyle>
+			<color>ff00ffff</color>
+			<scale>0.6</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/target.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff00ffff</color>
+			<scale>0.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<bgColor>ff7dbeaf</bgColor>
+			<textColor>ff660000</textColor>
+			<text>
+				<![CDATA[
+					<!DOCTYPE html>
+					<html>
+						<head>
+						<style>
+							table, th {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}, 
+							td {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}
+						</style>
+						</head>
+						<body>
+							<h2>$[name]</h2>
+							<h3>Author's Description:</h3>
+							<table style="width:100%">
+								<tr><th>Author's Date:  </th><td>$[ExtendedData_Authors-Date]</td></tr>
+								<tr><th>Location:  </th><td>$[ExtendedData_Location-Name]</td></tr>
+								<tr><th>Author's Comment:  </th><td>$[ExtendedData_Authors-Info-Comment]</td></tr>
+							</table>
+						<hr />
+						<hr />
+						<h3>Editor's Narrantive or Interpretation:</h3>
+							<table style="width:100%">
+								<tr><th>Edit Date:  </th><td>$[ExtendedData_Edit-Review-Date]</td></tr>
+								<tr><th>Source of Data:  </th><td>$[ExtendedData_Source-of-Placemark-Data]</td></tr>
+								<tr><th>Location Confidence Factor:</th><td>$[ExtendedData_Confidence-Factor]</td></tr>
+							</table>
+						<h4>Discussion:</h4> 
+						<p>$[ExtendedData_Location-Discussion]</p>
+						<h4>Additional Notes:</h4>
+						<p> $[ExtendedData_Editors-Note]</p>
+						<hr />
+						<h3>Reference:</h3><p> $[ExtendedData_Research-Reference]</p>
+						<h3>Additional Information:</h3><p> $[ExtendedData_Additional-Information]</p>
+						<hr />
+						<h3>License Information</h3><p> $[ExtendedData_Data-License-Info]</p>
+						<hr />
+						<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>
+						</body>
+					</html>
+				]]>
+			</text>
+			<displayMode>default</displayMode>
+		</BalloonStyle>
+	</Style>
+	<Style id="sID_CUST_ExistingSprinkler Head_Zone-Yellow_Highlight">
+		<IconStyle>
+			<color>ff00ffff</color>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/target.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff00ffff</color>
+			<scale>1.2</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<bgColor>ff7dbeaf</bgColor>
+			<textColor>ff660000</textColor>
+			<text>
+				<![CDATA[
+					<!DOCTYPE html>
+					<html>
+						<head>
+						<style>
+							table, th {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}, 
+							td {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}
+						</style>
+						</head>
+						<body>
+							<h2>$[name]</h2>
+							<h3>Author's Description:</h3>
+							<table style="width:100%">
+								<tr><th>Author's Date:  </th><td>$[ExtendedData_Authors-Date]</td></tr>
+								<tr><th>Location:  </th><td>$[ExtendedData_Location-Name]</td></tr>
+								<tr><th>Author's Comment:  </th><td>$[ExtendedData_Authors-Info-Comment]</td></tr>
+							</table>
+						<hr />
+						<hr />
+						<h3>Editor's Narrantive or Interpretation:</h3>
+							<table style="width:100%">
+								<tr><th>Edit Date:  </th><td>$[ExtendedData_Edit-Review-Date]</td></tr>
+								<tr><th>Source of Data:  </th><td>$[ExtendedData_Source-of-Placemark-Data]</td></tr>
+								<tr><th>Location Confidence Factor:</th><td>$[ExtendedData_Confidence-Factor]</td></tr>
+							</table>
+						<h4>Discussion:</h4> 
+						<p>$[ExtendedData_Location-Discussion]</p>
+						<h4>Additional Notes:</h4>
+						<p> $[ExtendedData_Editors-Note]</p>
+						<hr />
+						<h3>Reference:</h3><p> $[ExtendedData_Research-Reference]</p>
+						<h3>Additional Information:</h3><p> $[ExtendedData_Additional-Information]</p>
+						<hr />
+						<h3>License Information</h3><p> $[ExtendedData_Data-License-Info]</p>
+						<hr />
+						<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>
+						</body>
+					</html>
+				]]>
+			</text>
+			<displayMode>default</displayMode>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="sMap_CUST_ExistingSprinkler Head_Zone-Yellow">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_CUST_ExistingSprinkler Head_Zone-Yellow</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_CUST_ExistingSprinkler Head_Zone-Yellow_Highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+
+
+	<Style id="sID_CUST_DistributionBox-White">
+		<IconStyle>
+			<scale>0.8</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<scale>0.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<bgColor>ff7dbeaf</bgColor>
+			<textColor>ff660000</textColor>
+			<text>
+				<![CDATA[
+					<!DOCTYPE html>
+					<html>
+						<head>
+						<style>
+							table, th {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}, 
+							td {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}
+						</style>
+						</head>
+						<body>
+							<h2>$[name]</h2>
+							<h3>Author's Description:</h3>
+							<table style="width:100%">
+								<tr><th>Author's Date:  </th><td>$[ExtendedData_Authors-Date]</td></tr>
+								<tr><th>Location:  </th><td>$[ExtendedData_Location-Name]</td></tr>
+								<tr><th>Author's Comment:  </th><td>$[ExtendedData_Authors-Info-Comment]</td></tr>
+							</table>
+						<hr />
+						<hr />
+						<h3>Editor's Narrantive or Interpretation:</h3>
+							<table style="width:100%">
+								<tr><th>Edit Date:  </th><td>$[ExtendedData_Edit-Review-Date]</td></tr>
+								<tr><th>Source of Data:  </th><td>$[ExtendedData_Source-of-Placemark-Data]</td></tr>
+								<tr><th>Location Confidence Factor:</th><td>$[ExtendedData_Confidence-Factor]</td></tr>
+							</table>
+						<h4>Discussion:</h4> 
+						<p>$[ExtendedData_Location-Discussion]</p>
+						<h4>Additional Notes:</h4>
+						<p> $[ExtendedData_Editors-Note]</p>
+						<hr />
+						<h3>Reference:</h3><p> $[ExtendedData_Research-Reference]</p>
+						<h3>Additional Information:</h3><p> $[ExtendedData_Additional-Information]</p>
+						<hr />
+						<h3>License Information</h3><p> $[ExtendedData_Data-License-Info]</p>
+						<hr />
+						<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>
+						</body>
+					</html>
+				]]>
+			</text>
+			<displayMode>default</displayMode>
+		</BalloonStyle>
+	</Style>
+	<Style id="sID_CUST_DistributionBox-White_Highlight">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/cross-hairs_Highlight.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<scale>1.2</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<bgColor>ff7dbeaf</bgColor>
+			<textColor>ff660000</textColor>
+			<text>
+				<![CDATA[
+					<!DOCTYPE html>
+					<html>
+						<head>
+						<style>
+							table, th {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}, 
+							td {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}
+						</style>
+						</head>
+						<body>
+							<h2>$[name]</h2>
+							<h3>Author's Description:</h3>
+							<table style="width:100%">
+								<tr><th>Author's Date:  </th><td>$[ExtendedData_Authors-Date]</td></tr>
+								<tr><th>Location:  </th><td>$[ExtendedData_Location-Name]</td></tr>
+								<tr><th>Author's Comment:  </th><td>$[ExtendedData_Authors-Info-Comment]</td></tr>
+							</table>
+						<hr />
+						<hr />
+						<h3>Editor's Narrantive or Interpretation:</h3>
+							<table style="width:100%">
+								<tr><th>Edit Date:  </th><td>$[ExtendedData_Edit-Review-Date]</td></tr>
+								<tr><th>Source of Data:  </th><td>$[ExtendedData_Source-of-Placemark-Data]</td></tr>
+								<tr><th>Location Confidence Factor:</th><td>$[ExtendedData_Confidence-Factor]</td></tr>
+							</table>
+						<h4>Discussion:</h4> 
+						<p>$[ExtendedData_Location-Discussion]</p>
+						<h4>Additional Notes:</h4>
+						<p> $[ExtendedData_Editors-Note]</p>
+						<hr />
+						<h3>Reference:</h3><p> $[ExtendedData_Research-Reference]</p>
+						<h3>Additional Information:</h3><p> $[ExtendedData_Additional-Information]</p>
+						<hr />
+						<h3>License Information</h3><p> $[ExtendedData_Data-License-Info]</p>
+						<hr />
+						<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>
+						</body>
+					</html>
+				]]>
+			</text>
+			<displayMode>default</displayMode>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="sMap_CUST_DistributionBox-White">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_CUST_DistributionBox-White</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_CUST_DistributionBox-White_Highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+
+	<Style id="sID_CUST_New-Zone-Valve-Lime">
+		<IconStyle>
+			<color>ff00ff00</color>
+			<scale>0.6</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_square.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff00ff00</color>
+			<scale>0.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<bgColor>ff7dbeaf</bgColor>
+			<textColor>ff660000</textColor>
+			<text>
+				<![CDATA[
+					<!DOCTYPE html>
+					<html>
+						<head>
+						<style>
+							table, th {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}, 
+							td {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}
+						</style>
+						</head>
+						<body>
+							<h2>$[name]</h2>
+							<h3>Author's Description:</h3>
+							<table style="width:100%">
+								<tr><th>Author's Date:  </th><td>$[ExtendedData_Authors-Date]</td></tr>
+								<tr><th>Location:  </th><td>$[ExtendedData_Location-Name]</td></tr>
+								<tr><th>Author's Comment:  </th><td>$[ExtendedData_Authors-Info-Comment]</td></tr>
+							</table>
+						<hr />
+						<hr />
+						<h3>Editor's Narrantive or Interpretation:</h3>
+							<table style="width:100%">
+								<tr><th>Edit Date:  </th><td>$[ExtendedData_Edit-Review-Date]</td></tr>
+								<tr><th>Source of Data:  </th><td>$[ExtendedData_Source-of-Placemark-Data]</td></tr>
+								<tr><th>Location Confidence Factor:</th><td>$[ExtendedData_Confidence-Factor]</td></tr>
+							</table>
+						<h4>Discussion:</h4> 
+						<p>$[ExtendedData_Location-Discussion]</p>
+						<h4>Additional Notes:</h4>
+						<p> $[ExtendedData_Editors-Note]</p>
+						<hr />
+						<h3>Reference:</h3><p> $[ExtendedData_Research-Reference]</p>
+						<h3>Additional Information:</h3><p> $[ExtendedData_Additional-Information]</p>
+						<hr />
+						<h3>License Information</h3><p> $[ExtendedData_Data-License-Info]</p>
+						<hr />
+						<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>
+						</body>
+					</html>
+				]]>
+			</text>
+			<displayMode>default</displayMode>
+		</BalloonStyle>
+	</Style>
+	<Style id="sID_CUST_New-Zone-Valve-Lime_Highlight">
+		<IconStyle>
+			<color>ff00ff00</color>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_square_Highlight.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff00ff00</color>
+			<scale>1.2</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<bgColor>ff7dbeaf</bgColor>
+			<textColor>ff660000</textColor>
+			<text>
+				<![CDATA[
+					<!DOCTYPE html>
+					<html>
+						<head>
+						<style>
+							table, th {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}, 
+							td {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}
+						</style>
+						</head>
+						<body>
+							<h2>$[name]</h2>
+							<h3>Author's Description:</h3>
+							<table style="width:100%">
+								<tr><th>Author's Date:  </th><td>$[ExtendedData_Authors-Date]</td></tr>
+								<tr><th>Location:  </th><td>$[ExtendedData_Location-Name]</td></tr>
+								<tr><th>Author's Comment:  </th><td>$[ExtendedData_Authors-Info-Comment]</td></tr>
+							</table>
+						<hr />
+						<hr />
+						<h3>Editor's Narrantive or Interpretation:</h3>
+							<table style="width:100%">
+								<tr><th>Edit Date:  </th><td>$[ExtendedData_Edit-Review-Date]</td></tr>
+								<tr><th>Source of Data:  </th><td>$[ExtendedData_Source-of-Placemark-Data]</td></tr>
+								<tr><th>Location Confidence Factor:</th><td>$[ExtendedData_Confidence-Factor]</td></tr>
+							</table>
+						<h4>Discussion:</h4> 
+						<p>$[ExtendedData_Location-Discussion]</p>
+						<h4>Additional Notes:</h4>
+						<p> $[ExtendedData_Editors-Note]</p>
+						<hr />
+						<h3>Reference:</h3><p> $[ExtendedData_Research-Reference]</p>
+						<h3>Additional Information:</h3><p> $[ExtendedData_Additional-Information]</p>
+						<hr />
+						<h3>License Information</h3><p> $[ExtendedData_Data-License-Info]</p>
+						<hr />
+						<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>
+						</body>
+					</html>
+				]]>
+			</text>
+			<displayMode>default</displayMode>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="sMap_CUST_New-Zone-Valve-Lime">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_CUST_New-Zone-Valve-Lime</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_CUST_New-Zone-Valve-Lime_Highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+
+	<Style id="sID_CUST_Existing-Zone-Valve-Yellow">
+		<IconStyle>
+			<color>ff00ff00</color>
+			<scale>0.6</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_square.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff00ff00</color>
+			<scale>0.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<bgColor>ff7dbeaf</bgColor>
+			<textColor>ff660000</textColor>
+			<text>
+				<![CDATA[
+					<!DOCTYPE html>
+					<html>
+						<head>
+						<style>
+							table, th {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}, 
+							td {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}
+						</style>
+						</head>
+						<body>
+							<h2>$[name]</h2>
+							<h3>Author's Description:</h3>
+							<table style="width:100%">
+								<tr><th>Author's Date:  </th><td>$[ExtendedData_Authors-Date]</td></tr>
+								<tr><th>Location:  </th><td>$[ExtendedData_Location-Name]</td></tr>
+								<tr><th>Author's Comment:  </th><td>$[ExtendedData_Authors-Info-Comment]</td></tr>
+							</table>
+						<hr />
+						<hr />
+						<h3>Editor's Narrantive or Interpretation:</h3>
+							<table style="width:100%">
+								<tr><th>Edit Date:  </th><td>$[ExtendedData_Edit-Review-Date]</td></tr>
+								<tr><th>Source of Data:  </th><td>$[ExtendedData_Source-of-Placemark-Data]</td></tr>
+								<tr><th>Location Confidence Factor:</th><td>$[ExtendedData_Confidence-Factor]</td></tr>
+							</table>
+						<h4>Discussion:</h4> 
+						<p>$[ExtendedData_Location-Discussion]</p>
+						<h4>Additional Notes:</h4>
+						<p> $[ExtendedData_Editors-Note]</p>
+						<hr />
+						<h3>Reference:</h3><p> $[ExtendedData_Research-Reference]</p>
+						<h3>Additional Information:</h3><p> $[ExtendedData_Additional-Information]</p>
+						<hr />
+						<h3>License Information</h3><p> $[ExtendedData_Data-License-Info]</p>
+						<hr />
+						<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>
+						</body>
+					</html>
+				]]>
+			</text>
+			<displayMode>default</displayMode>
+		</BalloonStyle>
+	</Style>
+	<Style id="sID_CUST_Existing-Zone-Valve-Yellow_Highlight">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_square_Highlight.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<scale>1.2</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<bgColor>ff7dbeaf</bgColor>
+			<textColor>ff660000</textColor>
+			<text>
+				<![CDATA[
+					<!DOCTYPE html>
+					<html>
+						<head>
+						<style>
+							table, th {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}, 
+							td {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}
+						</style>
+						</head>
+						<body>
+							<h2>$[name]</h2>
+							<h3>Author's Description:</h3>
+							<table style="width:100%">
+								<tr><th>Author's Date:  </th><td>$[ExtendedData_Authors-Date]</td></tr>
+								<tr><th>Location:  </th><td>$[ExtendedData_Location-Name]</td></tr>
+								<tr><th>Author's Comment:  </th><td>$[ExtendedData_Authors-Info-Comment]</td></tr>
+							</table>
+						<hr />
+						<hr />
+						<h3>Editor's Narrantive or Interpretation:</h3>
+							<table style="width:100%">
+								<tr><th>Edit Date:  </th><td>$[ExtendedData_Edit-Review-Date]</td></tr>
+								<tr><th>Source of Data:  </th><td>$[ExtendedData_Source-of-Placemark-Data]</td></tr>
+								<tr><th>Location Confidence Factor:</th><td>$[ExtendedData_Confidence-Factor]</td></tr>
+							</table>
+						<h4>Discussion:</h4> 
+						<p>$[ExtendedData_Location-Discussion]</p>
+						<h4>Additional Notes:</h4>
+						<p> $[ExtendedData_Editors-Note]</p>
+						<hr />
+						<h3>Reference:</h3><p> $[ExtendedData_Research-Reference]</p>
+						<h3>Additional Information:</h3><p> $[ExtendedData_Additional-Information]</p>
+						<hr />
+						<h3>License Information</h3><p> $[ExtendedData_Data-License-Info]</p>
+						<hr />
+						<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>
+						</body>
+					</html>
+				]]>
+			</text>
+			<displayMode>default</displayMode>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="sMap_CUST_Existing-Zone-Valve-Yellow">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_CUST_Existing-Zone-Valve-Yellow</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_CUST_Existing-Zone-Valve-Yellow_Highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+
+
+	<Style id="sID_CUST_NewDistributionLine-Lime">
+		<IconStyle>
+			<color>ff00ff00</color>
+			<scale>0.8</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff00ff00</color>
+			<width>1</width>
+		</LineStyle>
+	</Style>
+	<Style id="sID_CUST_NewDistributionLine-Lime_Highlight">
+		<IconStyle>
+			<color>ff00ff00</color>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff00ff00</color>
+			<width>2</width>
+		</LineStyle>
+	</Style>
+	<StyleMap id="sMap_CUST_NewDistributionLine-Lime">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_CUST_NewDistributionLine-Lime</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_CUST_NewDistributionLine-Lime_Highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+
+	<Style id="sID_CUST_ExistingDistributionLine-Yellow">
+		<IconStyle>
+			<scale>0.8</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff00ffff</color>
+			<width>1</width>
+		</LineStyle>
+	</Style>
+	<Style id="sID_CUST_ExistingDistributionLine-Yellow_Highlight">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff00ffff</color>
+			<width>2</width>
+		</LineStyle>
+	</Style>
+	<StyleMap id="sMap_CUST_ExistingDistributionLine-Yellow">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_CUST_ExistingDistributionLine-Yellow</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_CUST_ExistingDistributionLine-Yellow_Highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+
+
+	<Style id="sID_CUST_NewSourceSegment-Red">
+		<IconStyle>
+			<scale>0.8</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>1</width>
+		</LineStyle>
+	</Style>
+	<Style id="sID_CUST_NewSourceSegment-Red_Highlight">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+	</Style>
+	<StyleMap id="sMap_CUST_NewSourceSegment-Red">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_CUST_ExistingSourceSegment-Magenta</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_CUST_ExistingSourceSegment-Magenta_Highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+
+	<Style id="sID_CUST_ExistingSourceSegment-Magenta">
+		<IconStyle>
+			<scale>0.8</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ffff00ff</color>
+			<width>1</width>
+		</LineStyle>
+	</Style>
+	<Style id="sID_CUST_ExistingSourceSegment-Magenta_Highlight">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ffff00ff</color>
+			<width>2</width>
+		</LineStyle>
+	</Style>
+	<StyleMap id="sMap_CUST_ExistingSourceSegment-Magenta">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_CUST_ExistingSourceSegment-Magenta</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_CUST_ExistingSourceSegment-Magenta_Highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+
+	<Style id="sID_CUST_NewWireCableSegment-Brown">
+		<IconStyle>
+			<scale>0.8</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff0055aa</color>
+			<width>1</width>
+		</LineStyle>
+	</Style>
+	<Style id="sID_CUST_NewWireCableSegment-Brown_Highlight">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff0055aa</color>
+			<width>2</width>
+		</LineStyle>
+	</Style>
+	<StyleMap id="sMap_CUST_NewWireCableSegment-Brown">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_CUST_NewWireCableSegment-Brown</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_CUST_NewWireCableSegment-Brown_Highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+
+
+
+	<Style id="sID_CUST_DripLine-Orange">
+		<IconStyle>
+			<color>ff0055ff</color>
+			<scale>0.8</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff0055ff</color>
+			<width>1</width>
+		</LineStyle>
+	</Style>
+	<Style id="sID_CUST_DripLine-Orange_Highlight">
+		<IconStyle>
+			<color>ff0055ff</color>
+			<scale>2.0</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff0055ff</color>
+			<width>2</width>
+		</LineStyle>
+	</Style>
+	<StyleMap id="sMap_CUST_DripLine-Orange">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_CUST_DripLine-Orange</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_CUST_DripLine-Orange_Highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+
+
+	<Style id="sID_CUST_RulerSegment-Red">
+		<IconStyle>
+			<scale>0.8</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>1</width>
+		</LineStyle>
+	</Style>
+	<Style id="sID_CUST_RulerSegment-Red_Highlight">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>5</width>
+		</LineStyle>
+	</Style>
+	<StyleMap id="sMap_CUST_RulerSegment-Red">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_CUST_RulerSegment-Red</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_CUST_RulerSegment-Red_Highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+
+
+<!--	***************************************************************************************	-->
+<!-- 								Custom Icon Styles 											-->
+<!--																							-->
+<!--	***************************************************************************************	-->
+
+	<Folder>
+		<name>Irrigation System</name>
+		<open>1</open>
+		<Folder>
+			<name>Source Segments</name>
+			<open>1</open>
+			<Folder>
+				<name>Distribution Boxes</name>
+				<open>1</open>
+				<Placemark>
+					<name>Distribution Box A-EXISTING</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_DistributionBox-White</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6095899007758,46.40961611708117,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Distribution Box B-EXISTING</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_DistributionBox-White</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6096906745497,46.40960035038967,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Distribution Box C</name>
+					<LookAt>
+						<longitude>-111.6096791459607</longitude>
+						<latitude>46.40980587655476</latitude>
+						<altitude>0</altitude>
+						<heading>-2.34899865999488e-11</heading>
+						<tilt>0</tilt>
+						<range>71.71766996608171</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_DistributionBox-White</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6097013902172,46.40961253927147,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Distribution Box D</name>
+					<LookAt>
+						<longitude>-111.6096791459607</longitude>
+						<latitude>46.40980587655476</latitude>
+						<altitude>0</altitude>
+						<heading>-2.34899865999488e-11</heading>
+						<tilt>0</tilt>
+						<range>71.71766996608171</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_DistributionBox-White</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6097864557943,46.40958994657268,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Distribution Box E</name>
+					<LookAt>
+						<longitude>-111.6099369599587</longitude>
+						<latitude>46.40988154954954</latitude>
+						<altitude>0</altitude>
+						<heading>-0.008705628705794423</heading>
+						<tilt>0</tilt>
+						<range>29.66049385422997</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_DistributionBox-White</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6099512583917,46.40989999394256,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Distribution Box F</name>
+					<LookAt>
+						<longitude>-111.6099369599587</longitude>
+						<latitude>46.40988154954954</latitude>
+						<altitude>0</altitude>
+						<heading>-0.008705628705794423</heading>
+						<tilt>0</tilt>
+						<range>29.66049385422997</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_DistributionBox-White</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6099378840894,46.40990256185396,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Distribution Box G</name>
+					<LookAt>
+						<longitude>-111.6096791459607</longitude>
+						<latitude>46.40980587655476</latitude>
+						<altitude>0</altitude>
+						<heading>-2.34899865999488e-11</heading>
+						<tilt>0</tilt>
+						<range>71.71766996608171</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_DistributionBox-White</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6094811166245,46.40953829112085,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Distribution Box I</name>
+					<LookAt>
+						<longitude>-111.6096791459607</longitude>
+						<latitude>46.40980587655476</latitude>
+						<altitude>0</altitude>
+						<heading>-2.34899865999488e-11</heading>
+						<tilt>0</tilt>
+						<range>71.71766996608171</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_DistributionBox-White</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6093034168098,46.4095694932685,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Distribution Box H-EXISTING</name>
+					<open>1</open>
+					<LookAt>
+						<longitude>-111.6096770316775</longitude>
+						<latitude>46.40973453724079</latitude>
+						<altitude>0</altitude>
+						<heading>-0.008517382571802965</heading>
+						<tilt>0</tilt>
+						<range>49.59388221021057</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_DistributionBox-White</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6095801010234,46.40961857004794,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Distribution Box K</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_DistributionBox-White</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6095621102601,46.40951586273049,0</coordinates>
+					</Point>
+				</Placemark>
+			</Folder>
+			<Folder>
+				<name>Source Segments</name>
+				<open>1</open>
+				<Placemark>
+					<name>New Source Segment-01 - 133&apos;</name>
+					<styleUrl>#sMap_CUST_NewSourceSegment-Red</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6095881584651,46.40962113030879,0 -111.6095562525129,46.40951120984111,0 -111.6092116733038,46.40959181255011,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Existing Source Segment-03 - 114&apos;</name>
+					<styleUrl>#sMap_CUST_NewSourceSegment-Red</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.609811871782,46.40978883146644,0 -111.609801706841,46.40976584950954,0 -111.6097483281401,46.40977234572355,0 -111.6096954074691,46.4096025328078,0 -111.6095870512963,46.40961621370987,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>New Source Segment-04 - 56&apos;</name>
+					<styleUrl>#sMap_CUST_NewSourceSegment-Red</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6099458573888,46.4098878073031,0 -111.6098320577256,46.40985205979604,0 -111.6098118617882,46.40978666181549,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>New Source Segment-05 - 24&apos;</name>
+					<styleUrl>#sMap_CUST_NewSourceSegment-Red</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.60969540672,46.40960556621841,0 -111.6097860974541,46.40958689155568,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+			</Folder>
+		</Folder>
+		<Folder>
+			<name>Rear Lawn</name>
+			<open>1</open>
+			<Placemark>
+				<name>Wire Cable Segment-01 - 60&apos;</name>
+				<styleUrl>#sMap_CUST_NewWireCableSegment-Brown</styleUrl>
+				<LineString>
+					<tessellate>1</tessellate>
+					<coordinates>
+						-111.609586755702,46.40961728869644,0 -111.6096953367291,46.40960234980926,0 -111.6096994706324,46.40961274330009,0 -111.6096985638685,46.40960215199182,0 -111.6097876312678,46.40958692669875,0 
+					</coordinates>
+				</LineString>
+			</Placemark>
+			<Placemark>
+				<name>Wire Cable Segment-03 - 100&apos;</name>
+				<styleUrl>#sMap_CUST_NewWireCableSegment-Brown</styleUrl>
+				<LineString>
+					<tessellate>1</tessellate>
+					<coordinates>
+						-111.6096904725019,46.40978779986362,0 -111.6098043521859,46.40977414081569,0 -111.6098326498927,46.40985232106912,0 -111.6099539517566,46.40989068872676,0 
+					</coordinates>
+				</LineString>
+			</Placemark>
+			<Folder>
+				<name>Zone 01</name>
+				<Placemark>
+					<name>Zone Valve_Zone-01</name>
+					<LookAt>
+						<longitude>-111.609515785792</longitude>
+						<latitude>46.40971045214574</latitude>
+						<altitude>0</altitude>
+						<heading>3.734328187379907e-05</heading>
+						<tilt>0</tilt>
+						<range>66.40292369955003</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_Existing-Zone-Valve-Yellow</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.609817336064,46.40980078166001,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Existing Distribution Segment_Zone-01-02</name>
+					<styleUrl>#sMap_CUST_ExistingDistributionLine-Yellow</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6098334864416,46.40985071761288,0 -111.6098130877497,46.40979001593902,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Existing Distribution Segment_Zone-01-02d</name>
+					<styleUrl>#sMap_CUST_ExistingDistributionLine-Yellow</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6097702728826,46.40986065776692,0 -111.6097901087009,46.4099080848693,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Existing Distribution Segment_Zone-01-02e</name>
+					<open>1</open>
+					<styleUrl>#sMap_CUST_ExistingDistributionLine-Yellow</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6098319076866,46.40984569545193,0 -111.6099242009854,46.40980799866407,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Existing Distribution Segment_Zone-01-02b</name>
+					<styleUrl>#sMap_CUST_ExistingDistributionLine-Yellow</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6098334864416,46.40985071761288,0 -111.6099490283835,46.40988489310373,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Existing Distribution Segment_Zone-01-02c</name>
+					<styleUrl>#sMap_CUST_ExistingDistributionLine-Yellow</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6096937747161,46.40987229259654,0 -111.6098329105421,46.4098507192897,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-01-01</name>
+					<LookAt>
+						<longitude>-111.6095536696588</longitude>
+						<latitude>46.40971282674779</latitude>
+						<altitude>0</altitude>
+						<heading>9.904468153287572e-06</heading>
+						<tilt>0</tilt>
+						<range>66.14421117626247</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_ExistingSprinkler Head_Zone-Yellow</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6099536072413,46.40988295141188,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-01-02</name>
+					<LookAt>
+						<longitude>-111.6095536696588</longitude>
+						<latitude>46.40971282674779</latitude>
+						<altitude>0</altitude>
+						<heading>9.904468153287572e-06</heading>
+						<tilt>0</tilt>
+						<range>66.14421117626247</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_ExistingSprinkler Head_Zone-Yellow</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6098721790362,46.40984487196368,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-01-03</name>
+					<LookAt>
+						<longitude>-111.6095536696588</longitude>
+						<latitude>46.40971282674779</latitude>
+						<altitude>0</altitude>
+						<heading>9.904468153287572e-06</heading>
+						<tilt>0</tilt>
+						<range>66.14421117626247</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_ExistingSprinkler Head_Zone-Yellow</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6097770671765,46.40986265164025,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-01-04</name>
+					<LookAt>
+						<longitude>-111.6095536696588</longitude>
+						<latitude>46.40971282674779</latitude>
+						<altitude>0</altitude>
+						<heading>9.904468153287572e-06</heading>
+						<tilt>0</tilt>
+						<range>66.14421117626247</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_ExistingSprinkler Head_Zone-Yellow</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6097933066672,46.40990723647463,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-01-05</name>
+					<LookAt>
+						<longitude>-111.6095536696588</longitude>
+						<latitude>46.40971282674779</latitude>
+						<altitude>0</altitude>
+						<heading>9.904468153287572e-06</heading>
+						<tilt>0</tilt>
+						<range>66.14421117626247</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_ExistingSprinkler Head_Zone-Yellow</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6096866903887,46.40987489374296,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-01-06</name>
+					<open>1</open>
+					<LookAt>
+						<longitude>-111.6096770316775</longitude>
+						<latitude>46.40973453724079</latitude>
+						<altitude>0</altitude>
+						<heading>-0.008517382571802965</heading>
+						<tilt>0</tilt>
+						<range>49.59388221021057</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6099255250916,46.4098080009786,0</coordinates>
+					</Point>
+				</Placemark>
+			</Folder>
+			<Folder>
+				<name>Zone 02</name>
+				<Placemark>
+					<name>Existing Distribution Segment_Zone-02-01a</name>
+					<styleUrl>#sMap_CUST_ExistingDistributionLine-Yellow</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6097289545374,46.40968432323434,0 -111.6096998776895,46.40959983115287,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Existing Distribution Segment_Zone-02-01c</name>
+					<styleUrl>#sMap_CUST_ExistingDistributionLine-Yellow</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6096985867806,46.40954713035375,0 -111.6096985654348,46.40960148041507,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Existing Distribution Segment_Zone-02-01b</name>
+					<styleUrl>#sMap_CUST_ExistingDistributionLine-Yellow</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6096459483641,46.40960192078912,0 -111.6096998776895,46.40959983115287,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Zone Valve_Zone-02</name>
+					<LookAt>
+						<longitude>-111.609515785792</longitude>
+						<latitude>46.40971045214574</latitude>
+						<altitude>0</altitude>
+						<heading>3.734328187379907e-05</heading>
+						<tilt>0</tilt>
+						<range>66.40292369955003</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_Existing-Zone-Valve-Yellow</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6096992609579,46.40960196203675,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-02-01</name>
+					<LookAt>
+						<longitude>-111.6095536696588</longitude>
+						<latitude>46.40971282674779</latitude>
+						<altitude>0</altitude>
+						<heading>9.904468153287572e-06</heading>
+						<tilt>0</tilt>
+						<range>66.14421117626247</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6097340532404,46.40967763014415,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-02-02</name>
+					<LookAt>
+						<longitude>-111.6095536696588</longitude>
+						<latitude>46.40971282674779</latitude>
+						<altitude>0</altitude>
+						<heading>9.904468153287572e-06</heading>
+						<tilt>0</tilt>
+						<range>66.14421117626247</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6097157151913,46.40964400886593,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-02-03</name>
+					<LookAt>
+						<longitude>-111.6095536696588</longitude>
+						<latitude>46.40971282674779</latitude>
+						<altitude>0</altitude>
+						<heading>9.904468153287572e-06</heading>
+						<tilt>0</tilt>
+						<range>66.14421117626247</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6096986915198,46.40959481595475,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-02-04</name>
+					<open>1</open>
+					<LookAt>
+						<longitude>-111.6096770316775</longitude>
+						<latitude>46.40973453724079</latitude>
+						<altitude>0</altitude>
+						<heading>-0.008517382571802965</heading>
+						<tilt>0</tilt>
+						<range>49.59388221021057</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6096443855809,46.4096026202986,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-02-05</name>
+					<open>1</open>
+					<LookAt>
+						<longitude>-111.6096770316775</longitude>
+						<latitude>46.40973453724079</latitude>
+						<altitude>0</altitude>
+						<heading>-0.008517382571802965</heading>
+						<tilt>0</tilt>
+						<range>49.59388221021057</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6096998931826,46.40954654740429,0</coordinates>
+					</Point>
+				</Placemark>
+			</Folder>
+			<Folder>
+				<name>Zone 03</name>
+				<open>1</open>
+				<Placemark>
+					<name>Distribution Segment_Zone-03 - 110&apos;</name>
+					<styleUrl>#sMap_CUST_NewDistributionLine-Lime</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6098582954358,46.40975872252599,0 -111.6097720074761,46.40955456780542,0 -111.6097515244184,46.40953977636801,0 -111.609732686033,46.40951906082755,0 -111.6097157503923,46.40948256856606,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Zone Valve-03</name>
+					<LookAt>
+						<longitude>-111.6095536696588</longitude>
+						<latitude>46.40971282674779</latitude>
+						<altitude>0</altitude>
+						<heading>9.904468153287572e-06</heading>
+						<tilt>0</tilt>
+						<range>66.14421117626247</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_New-Zone-Valve-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6098480351192,46.40973266641232,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-03-01</name>
+					<LookAt>
+						<longitude>-111.6095536696588</longitude>
+						<latitude>46.40971282674779</latitude>
+						<altitude>0</altitude>
+						<heading>9.904468153287572e-06</heading>
+						<tilt>0</tilt>
+						<range>66.14421117626247</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6098579836208,46.40974696976954,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-03-02</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6098442697249,46.4097033137921,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-03-03</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6098249508972,46.40965621990725,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-03-04</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6098029296361,46.40960801241218,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-03-05</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6097816911869,46.40955818552737,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-03-06</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6097441831851,46.40950995585375,0</coordinates>
+					</Point>
+				</Placemark>
+			</Folder>
+		</Folder>
+		<Folder>
+			<name>Front Lawn</name>
+			<open>1</open>
+			<Placemark>
+				<name>Wire Cable Segment-02 - 110&apos;</name>
+				<styleUrl>#sMap_CUST_NewWireCableSegment-Brown</styleUrl>
+				<LineString>
+					<tessellate>1</tessellate>
+					<coordinates>
+						-111.6095849421005,46.40961979880367,0 -111.6095544099419,46.4095112745822,0 -111.6093022846693,46.40956972257236,0 
+					</coordinates>
+				</LineString>
+			</Placemark>
+			<Folder>
+				<name>Zone 04</name>
+				<open>1</open>
+				<Placemark>
+					<name>Distribution Segment_Zone-04 - 90&apos;</name>
+					<styleUrl>#sMap_CUST_NewDistributionLine-Lime</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6095382131812,46.40976843403669,0 -111.6095083182649,46.40969023129012,0 -111.6095241941326,46.40966291961034,0 -111.609471974557,46.40953596507289,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Zone Valve-04</name>
+					<LookAt>
+						<longitude>-111.6095536696588</longitude>
+						<latitude>46.40971282674779</latitude>
+						<altitude>0</altitude>
+						<heading>9.904468153287572e-06</heading>
+						<tilt>0</tilt>
+						<range>66.14421117626247</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_New-Zone-Valve-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6095363385755,46.40976710674522,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-04-01</name>
+					<LookAt>
+						<longitude>-111.6095536696588</longitude>
+						<latitude>46.40971282674779</latitude>
+						<altitude>0</altitude>
+						<heading>9.904468153287572e-06</heading>
+						<tilt>0</tilt>
+						<range>66.14421117626247</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6095339980472,46.40975898305929,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-04-02</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6095164433373,46.40971969825752,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-04-03</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6095048181497,46.40968378206718,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-04-04</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6095124997805,46.40963551437947,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-04-05</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6094955131223,46.40959232496287,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-04-06</name>
+					<open>1</open>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6094766727764,46.40954285833475,0</coordinates>
+					</Point>
+				</Placemark>
+			</Folder>
+			<Folder>
+				<name>Zone 05</name>
+				<open>1</open>
+				<Placemark>
+					<name>Distribution Segment_Zone-05 - 109&apos;</name>
+					<styleUrl>#sMap_CUST_NewDistributionLine-Lime</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6094649735257,46.40953185812921,0 -111.6093790574007,46.40955697384583,0 -111.609477043279,46.40978243688492,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Zone Valve-05</name>
+					<LookAt>
+						<longitude>-111.6094676482063</longitude>
+						<latitude>46.40967336932029</latitude>
+						<altitude>0</altitude>
+						<heading>-0.00836596050298913</heading>
+						<tilt>0</tilt>
+						<range>37.56139759035244</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_New-Zone-Valve-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6095312744303,46.4097693193681,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-05-01</name>
+					<LookAt>
+						<longitude>-111.6095536696588</longitude>
+						<latitude>46.40971282674779</latitude>
+						<altitude>0</altitude>
+						<heading>9.904468153287572e-06</heading>
+						<tilt>0</tilt>
+						<range>66.14421117626247</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.609468786004,46.40977604395911,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-05-02</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6094553783775,46.40974213201122,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-05-03</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6094348288481,46.4096937145971,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-05-04</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6094153740689,46.40964817428245,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-05-05</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6093977066489,46.40961159430098,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-05-06</name>
+					<open>1</open>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.609376481803,46.40956443557172,0</coordinates>
+					</Point>
+				</Placemark>
+			</Folder>
+			<Folder>
+				<name>Zone 06</name>
+				<open>1</open>
+				<Placemark>
+					<name>Distribution Segment_Zone-06 - 91&apos;</name>
+					<styleUrl>#sMap_CUST_NewDistributionLine-Lime</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6094127244224,46.40980822799732,0 -111.6092973051066,46.40957233829969,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Zone Valve-06</name>
+					<LookAt>
+						<longitude>-111.6095536696588</longitude>
+						<latitude>46.40971282674779</latitude>
+						<altitude>0</altitude>
+						<heading>9.904468153287572e-06</heading>
+						<tilt>0</tilt>
+						<range>66.14421117626247</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_New-Zone-Valve-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6094120227177,46.40980905836141,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-06-01</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6094108510418,46.40980290093597,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-06-02</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6093871673969,46.40975743599928,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-06-03</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6093664321258,46.40971569080373,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-06-04</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6093452681468,46.40967072162849,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-06-05</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6093227683997,46.40962127030916,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-06-06</name>
+					<open>1</open>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.609302606642,46.40958121080546,0</coordinates>
+					</Point>
+				</Placemark>
+			</Folder>
+			<Folder>
+				<name>Zone 07</name>
+				<open>1</open>
+				<Placemark>
+					<name>Distribution Segment_Zone-07 - 115&apos;</name>
+					<styleUrl>#sMap_CUST_NewDistributionLine-Lime</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6092993773495,46.40956945274861,0 -111.6092223202022,46.40959519853954,0 -111.6093502210222,46.40983514582144,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Zone Valve-07</name>
+					<LookAt>
+						<longitude>-111.6094676482063</longitude>
+						<latitude>46.40967336932029</latitude>
+						<altitude>0</altitude>
+						<heading>-0.00836596050298913</heading>
+						<tilt>0</tilt>
+						<range>37.56139759035244</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_New-Zone-Valve-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.609411031464,46.40981328219046,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-07-01</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6093411070525,46.40983089049364,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-07-02</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6093202619789,46.40978908785148,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-07-03</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6092965237233,46.40974439120104,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-07-04</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6092727882975,46.40969848101371,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-07-05</name>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6092502198742,46.40965135056713,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Sprinkler Head_Zone-07-06</name>
+					<open>1</open>
+					<LookAt>
+						<longitude>-111.6095542559544</longitude>
+						<latitude>46.40971282668947</latitude>
+						<altitude>0</altitude>
+						<heading>9.479822029344581e-06</heading>
+						<tilt>0</tilt>
+						<range>66.13998621723967</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_NewSprinkler Head_Zone-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6092228819097,46.409602581058,0</coordinates>
+					</Point>
+				</Placemark>
+			</Folder>
+			<Folder>
+				<name>Zone 08</name>
+				<open>1</open>
+				<Placemark>
+					<name>Zone Valve-08</name>
+					<LookAt>
+						<longitude>-111.6095536696588</longitude>
+						<latitude>46.40971282674779</latitude>
+						<altitude>0</altitude>
+						<heading>9.904468153287572e-06</heading>
+						<tilt>0</tilt>
+						<range>66.14421117626247</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_New-Zone-Valve-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6095794767934,46.40959926515637,0</coordinates>
+					</Point>
+				</Placemark>
+			</Folder>
+			<Folder>
+				<name>Zone 09</name>
+				<open>1</open>
+				<Placemark>
+					<name>Zone Valve-09</name>
+					<LookAt>
+						<longitude>-111.6095157858132</longitude>
+						<latitude>46.40971045210778</latitude>
+						<altitude>0</altitude>
+						<heading>3.734326644969913e-05</heading>
+						<tilt>0</tilt>
+						<range>66.40291962535716</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_New-Zone-Valve-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6095700685612,46.40960877660683,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Dripline_Zone-09_01</name>
+					<styleUrl>#sMap_CUST_DripLine-Orange</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6095842221541,46.40961780196058,0 -111.6095303567586,46.40962634534651,0 -111.6095447970269,46.4096795057716,0 -111.6095311225143,46.40970374506006,0 -111.609548252066,46.40976285043939,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+			</Folder>
+			<Placemark>
+				<name>Wire Cable Segment-Feed-01 - 110&apos;</name>
+				<styleUrl>#sMap_CUST_NewWireCableSegment-Brown</styleUrl>
+				<LineString>
+					<tessellate>1</tessellate>
+					<coordinates>
+						-111.6096945651421,46.4097893734683,0 -111.6097164376617,46.40978618018605,0 -111.60970334615,46.40975761017723,0 -111.6096820022357,46.40975981089593,0 -111.6096960969917,46.4097529212968,0 -111.6096201412828,46.40976439336594,0 -111.6095812204764,46.40962424438023,0 -111.6095909790149,46.40962281330911,0 -111.6095868288939,46.40961648552771,0 
+					</coordinates>
+				</LineString>
+			</Placemark>
+		</Folder>
+		<Folder>
+			<name>North Drip Lines</name>
+			<open>1</open>
+			<Folder>
+				<name>Zone 10</name>
+				<Placemark>
+					<name>Drip Zone Valve-10</name>
+					<LookAt>
+						<longitude>-111.6099369599762</longitude>
+						<latitude>46.40988154956662</latitude>
+						<altitude>0</altitude>
+						<heading>-0.008705628718448261</heading>
+						<tilt>0</tilt>
+						<range>29.66049390995224</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_New-Zone-Valve-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.609958879596,46.40990651892577,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Dripline_Zone-10_01a</name>
+					<styleUrl>#sMap_CUST_DripLine-Orange</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6102242876733,46.40999796934489,0 -111.609594304884,46.41013396814935,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Dripline_Zone-10_01b</name>
+					<styleUrl>#sMap_CUST_DripLine-Orange</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6099390864792,46.40990947457767,0 -111.6099937131313,46.41004728666396,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+			</Folder>
+			<Folder>
+				<name>Zone 11</name>
+				<Placemark>
+					<name>Drip Zone Valve-11</name>
+					<LookAt>
+						<longitude>-111.6099369599762</longitude>
+						<latitude>46.40988154956662</latitude>
+						<altitude>0</altitude>
+						<heading>-0.008705628718448261</heading>
+						<tilt>0</tilt>
+						<range>29.66049390995224</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_New-Zone-Valve-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6099575897731,46.4099112546152,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Dripline_Zone-11_01a</name>
+					<styleUrl>#sMap_CUST_DripLine-Orange</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6103016279763,46.40993856813099,0 -111.6095316337215,46.41011009842094,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Dripline_Zone-11_01b</name>
+					<styleUrl>#sMap_CUST_DripLine-Orange</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6099190135342,46.40990756759678,0 -111.6099650848631,46.41001300432559,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+			</Folder>
+			<Folder>
+				<name>Zone 12</name>
+				<Placemark>
+					<name>Drip Zone Valve-12</name>
+					<LookAt>
+						<longitude>-111.6099369599762</longitude>
+						<latitude>46.40988154956662</latitude>
+						<altitude>0</altitude>
+						<heading>-0.008705628718448261</heading>
+						<tilt>0</tilt>
+						<range>29.66049390995224</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_New-Zone-Valve-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6099568238375,46.40991636364367,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Dripline_Zone-12_01a</name>
+					<styleUrl>#sMap_CUST_DripLine-Orange</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6102863285267,46.40991045359237,0 -111.6095103867619,46.41007046651376,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Dripline_Zone-12_01b</name>
+					<styleUrl>#sMap_CUST_DripLine-Orange</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6099016520201,46.40990063446427,0 -111.6099402324824,46.40998009427203,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+			</Folder>
+			<Folder>
+				<name>Zone 13</name>
+				<Placemark>
+					<name>Drip Zone Valve-13</name>
+					<LookAt>
+						<longitude>-111.6099369599762</longitude>
+						<latitude>46.40988154956662</latitude>
+						<altitude>0</altitude>
+						<heading>-0.008705628718448261</heading>
+						<tilt>0</tilt>
+						<range>29.66049390995224</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_New-Zone-Valve-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6099571113259,46.40992239461696,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Dripline_Zone-13_01a</name>
+					<styleUrl>#sMap_CUST_DripLine-Orange</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6101832809704,46.40989979542829,0 -111.6094861041159,46.41003409998012,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Dripline_Zone-13_01b</name>
+					<styleUrl>#sMap_CUST_DripLine-Orange</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.609887046805,46.40990438749206,0 -111.6099100007145,46.40995167144273,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+			</Folder>
+			<Folder>
+				<name>Zone 14</name>
+				<Placemark>
+					<name>Drip Zone Valve-14</name>
+					<LookAt>
+						<longitude>-111.6099369599762</longitude>
+						<latitude>46.40988154956662</latitude>
+						<altitude>0</altitude>
+						<heading>-0.008705628718448261</heading>
+						<tilt>0</tilt>
+						<range>29.66049390995224</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_New-Zone-Valve-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6099320950032,46.40991205339471,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Dripline_Zone-14_01a</name>
+					<styleUrl>#sMap_CUST_DripLine-Orange</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6101404690222,46.40985672713732,0 -111.6094340586731,46.40998042521879,0 -111.6094073418794,46.40993184589956,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+			</Folder>
+		</Folder>
+		<Folder>
+			<name>South Drip Lines</name>
+			<open>1</open>
+			<Folder>
+				<name>Zone 15</name>
+				<open>1</open>
+				<Placemark>
+					<name>Drip Zone Valve-15</name>
+					<LookAt>
+						<longitude>-111.6095536696588</longitude>
+						<latitude>46.40971282674779</latitude>
+						<altitude>0</altitude>
+						<heading>9.904468153287572e-06</heading>
+						<tilt>0</tilt>
+						<range>66.14421117626247</range>
+						<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+					</LookAt>
+					<styleUrl>#sMap_CUST_New-Zone-Valve-Lime</styleUrl>
+					<Point>
+						<gx:drawOrder>1</gx:drawOrder>
+						<coordinates>-111.6095551249867,46.40951736776302,0</coordinates>
+					</Point>
+				</Placemark>
+				<Placemark>
+					<name>Dripline_Zone-15_01a</name>
+					<styleUrl>#sMap_CUST_DripLine-Orange</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6098601605666,46.40940141860704,0 -111.6093083522087,46.4095113809651,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Dripline_Zone-15_01b</name>
+					<styleUrl>#sMap_CUST_DripLine-Orange</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							-111.6095268328353,46.40946671044787,0 -111.6095528797481,46.40951683740513,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+			</Folder>
+		</Folder>
+		<Folder>
+			<name>North Pasture</name>
+		</Folder>
+		<Folder>
+			<name>South Pasture</name>
+		</Folder>
+	</Folder>
+
+</Document>
+</kml>
