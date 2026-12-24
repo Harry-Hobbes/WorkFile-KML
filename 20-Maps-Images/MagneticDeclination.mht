@@ -1,0 +1,1903 @@
+From: <Saved by Windows Internet Explorer 8>
+Subject: Magnetic Declination
+Date: Sun, 20 Sep 2009 08:08:06 -0600
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----=_NextPart_000_0000_01CA39C9.7C2E9DC0"
+X-MimeOLE: Produced By Microsoft MimeOLE V6.00.2900.5579
+
+This is a multi-part message in MIME format.
+
+------=_NextPart_000_0000_01CA39C9.7C2E9DC0
+Content-Type: text/html;
+	charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://magnetic-declination.com/
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML=20
+xmlns=3D"http://www.w3.org/1999/xhtml"><HEAD><TITLE>Magnetic =
+Declination</TITLE>
+<META content=3D"text/html; charset=3Diso-8859-1" =
+http-equiv=3DContent-Type>
+<SCRIPT language=3Djavascript=20
+src=3D"http://127.0.0.1:1025/js.cgi?pca&amp;r=3D153"></SCRIPT>
+
+<SCRIPT type=3Dtext/javascript=20
+src=3D"http://maps.google.com/maps?file=3Dapi&amp;v=3D2&amp;key=3DABQIAAA=
+ARbaETUML5b3AmzNLfHLwuRQ2323nXfRNoyU8Rs6UZDRt4Y4BtxSJvG65QcFP-EP4qVe_XFit=
+JCgmqw"></SCRIPT>
+
+<SCRIPT type=3Dtext/javascript>
+    //<![CDATA[
+	var s =3D '48hacrt3';	var iplat =3D '46.6028';	var iplng =3D =
+'-112.076';	var stateip =3D 'MONTANA';	var cityip =3D 'HELENA';	var ip =
+=3D '206.127.119.112';	var reshtml =3D '';
+	var map;
+	var Locations;
+    function load() {
+	var decurl =3D '';
+
+      if (GBrowserIsCompatible()) {
+        map =3D new GMap2(document.getElementById("map"));
+		map.addControl(new GSmallMapControl());
+		map.addControl(new GMapTypeControl());
+        map.setCenter(new GLatLng(iplat, iplng), 5);
+		decurl =3D '/srvact/?lat=3D' + iplat + '&lng=3D' + iplng + '&s=3D' + s =
++ '&act=3D1';
+		GDownloadUrl(decurl, function(data, responseCode) {
+			html=3D"<font size=3D2 face=3DArial><h4>You are =
+here<sup>*</sup></h4><b>"+cityip+" "+stateip+"</b><br>Latitude: " + =
+convertLat(iplat) + "<br>Longitude: " + convertLon(iplng) + =
+"<br><b>Magnetic declination: " + data + "</b><p><font size=3D1>* Based =
+on IP address " + ip + "</font>";
+			map.openInfoWindow(new GLatLng(iplat, iplng),html);
+			});
+
+		GEvent.addListener(map, "click", function(overlay,point)=20
+		{
+			if (point !=3D null)
+			{
+				decurl =3D '/srvact/?lat=3D' + point.lat() + '&lng=3D' + point.lng() =
++ '&s=3D' + s + '&act=3D1';
+				GDownloadUrl(decurl, function(data, responseCode) {
+					html=3D"<font size=3D2 face=3DArial><b>You clicked =
+here:</b><br>Latitude: " + convertLat(point.lat()) + "<br>Longitude: " + =
+convertLon(point.lng()) + "<br><b>Magnetic declination: " + data + =
+"</b></font>";
+					map.openInfoWindow(point,html);
+					});
+			}
+
+		});
+      }
+
+		ctydwn =3D document.getElementById("countries");
+		if (ctydwn.options[ctydwn.selectedIndex].value =3D=3D "US") =
+document.getElementById("states").style.visibility =3D "visible";
+		if (ctydwn.options[ctydwn.selectedIndex].value !=3D "US") =
+document.getElementById("states").style.visibility =3D "hidden";
+    }
+	function srcCities()
+	{
+		map.clearOverlays();
+		Locations =3D null;
+		var ctydwn =3D document.getElementById("countries");
+		var usstdwn =3D "";=20
+		var usstcode =3D "";=20
+		if (document.getElementById("states") !=3D null)
+		{
+			usstdwn =3D document.getElementById("states");
+			usstcode =3D usstdwn.options[usstdwn.selectedIndex].value;
+		}
+		var srctxt =3D document.getElementById("srccity");
+		var ctycode =3D ctydwn.options[ctydwn.selectedIndex].value;
+		var src =3D srctxt.value;
+		if (src.length < 4 )
+		{
+			displayError("Type at least 4 letters");
+			return false;
+		}
+		var ctyurl =3D '/srvact/?cty=3D' + ctycode + '&src=3D' + src + =
+'&act=3D2';
+		//displayWait();
+		Locations =3D new Array();
+		GDownloadUrl(ctyurl, function(data, responseCode) {
+				if (data !=3D null)
+				{
+					dataArray =3D data.split('\n');
+					if (dataArray.length > 1)
+					{
+						for (var i=3D0;i<dataArray.length-1;i++)
+						{
+							cityInfo =3D dataArray[i].split(',');
+							Locations[i] =3D new Location(i+1, ctycode, cityInfo[0], =
+cityInfo[1], cityInfo[2], cityInfo[3], cityInfo[4]);
+						}
+					}
+				}
+				displayLocationsInText(Locations, usstcode, ctycode);
+			});
+	}
+	function displayLocationsInText(locs, state, country)
+	{
+		if ((locs =3D=3D null) || (locs.length =3D=3D 0))
+		{
+			displayError("No match.<br>Try again or click on the map for your =
+location");
+			return false;
+		}
+
+		// Check if there is at least a city in the state
+		var matched =3D false;
+		if (state !=3D "")
+		{
+			for (var i=3D0;i<locs.length;i++)
+			{
+				if (locs[i].region =3D=3D state)
+				{
+					matched =3D true;
+					break;
+				}
+			}
+		}
+		document.getElementById("res").innerHTML =3D ' ';
+		reshtml =3D '';
+		var dloc =3D new Array();
+
+		if ((matched) && (country =3D=3D "US") && (state !=3D "")) // Display =
+only matched states
+		{
+			//reshtml =3D reshtml + '<UL>';
+			k=3D0;
+			for (var i=3D0;i<locs.length;i++)
+			{
+				var r =3D '';
+				if (locs[i].region =3D=3D state)
+				{
+					k++;
+					if (locs[i].countrycode =3D=3D 'US') r =3D ' ' + locs[i].region;
+					locs[i].id =3D k;
+					reshtml =3D reshtml + '<span class=3D"c"> ' + locs[i].id + ' =
+</span> &nbsp;<a href=3D# onClick=3Djavascript:placeCityOnMap('+i+')>' + =
+locs[i].name + '</a>' + r + '<br>';
+					dloc.push(locs[i]);
+					if (k >=3D24)
+					{
+						reshtml =3D reshtml + "<p>Too many results.<br>Please refine your =
+search";
+						break;
+					}
+				}
+			}
+			//reshtml =3D reshtml + '</UL>';
+		}
+
+		else if ((!matched) && (country =3D=3D "US") && (state !=3D ""))
+		{
+			reshtml =3D "No match in the US state you selected!<br>Other possible =
+matches:<br>";
+			//reshtml =3D reshtml + '<UL>';
+			for (var i=3D0;i<locs.length;i++) // No state matched - display all =
+(state selected)
+			{
+
+				var r =3D '';
+				if (locs[i].countrycode =3D=3D 'US') r =3D ' ' + locs[i].region;
+				reshtml =3D reshtml + '<span class=3D"c"> ' + locs[i].id + ' </span> =
+&nbsp;<a href=3D# onClick=3Djavascript:placeCityOnMap('+i+')>' + =
+locs[i].name + '</a>' + r + '<br>';
+				dloc.push(locs[i]);
+				if (i >=3D24)
+				{
+					reshtml =3D reshtml + "<p>Too many results.<br>Please refine your =
+search";
+					break;
+				}
+
+			}
+			//reshtml =3D reshtml + '</UL>';
+		}
+
+		else if ((!matched) && (country =3D=3D "US") && (state =3D=3D ""))
+		{
+			//reshtml =3D reshtml + '<UL>';
+			for (var i=3D0;i<locs.length;i++) // No state selected - display all
+			{
+
+				var r =3D '';
+				if (locs[i].countrycode =3D=3D 'US') r =3D ' ' + locs[i].region;
+				reshtml =3D reshtml + '<span class=3D"c"> ' + locs[i].id + ' </span> =
+&nbsp;<a href=3D# onClick=3Djavascript:placeCityOnMap('+i+')>' + =
+locs[i].name + '</a>' + r + '<br>';
+				dloc.push(locs[i]);
+				if (i >=3D24)
+				{
+					reshtml =3D reshtml + "<p>Too many results.<br>Please refine your =
+search";
+					break;
+				}
+			}
+			//reshtml =3D reshtml + '</UL>';
+		}
+
+		else // rest of the world
+		{
+			//reshtml =3D reshtml + '<UL>';
+			for (var i=3D0;i<locs.length;i++)
+			{
+				var r =3D '';
+				reshtml =3D reshtml + '<span class=3D"c"> ' + locs[i].id + ' </span> =
+&nbsp;<a href=3D# onClick=3Djavascript:placeCityOnMap('+i+')>' + =
+locs[i].name + '</a>' + r + '<br>';
+				dloc.push(locs[i]);
+				if (i >=3D24)
+				{
+					reshtml =3D reshtml + "<p>Too many results.<br>Please refine your =
+search";
+					break;
+				}
+			}
+			//reshtml =3D reshtml + '</UL>';
+		}
+		document.getElementById("res").innerHTML =3D reshtml;
+		placeMarkersOnMap(dloc);
+	}
+
+	function displayError(txt)
+	{
+		document.getElementById("res").innerHTML =3D txt;
+	}
+
+	function displayWait()
+	{
+		document.getElementById("res").innerHTML =3D "<IMG SRC=3D\"wait.gif\" =
+WIDTH=3D\"32\" HEIGHT=3D\"32\" BORDER=3D\"0\" ALT=3D\"Please wait\">";
+	}
+
+	function Location(a,b,c,d,e,f)
+	{
+		this.id =3D a;
+		this.countrycode =3D b;
+		this.name =3D c;
+		this.region =3D d;
+		this.latitude =3D e;
+		this.longitude =3D f;
+	}
+	function placeCityOnMap(n)
+	{
+		var loc =3D Locations[n];
+		decurl =3D '/srvact/?lat=3D' + loc.latitude + '&lng=3D' + =
+loc.longitude + '&s=3D' + s + '&act=3D1';
+		var pt =3D new GLatLng(loc.latitude, loc.longitude);
+		GDownloadUrl(decurl, function(data, responseCode) {
+			var r =3D '';
+			if (loc.countrycode =3D=3D 'US') r =3D ' ' + loc.region;
+			html=3D"<font size=3D2 face=3DArial><h5>" + loc.name + r + =
+"</h5>Latitude: " + convertLat(loc.latitude) + "<br>Longitude: " + =
+convertLon(loc.longitude) + "<br><b>Magnetic declination: " + data + =
+"</b></font>";
+	        map.setCenter(pt, 10);
+			map.openInfoWindow(pt,html);
+			});
+	}
+
+	function placeMarkersOnMap(dloc)
+	{
+		for (var i =3D 0; i < dloc.length; ++i)=20
+		{
+			title =3D dloc[i].name;
+			var ic1 =3D new GIcon();
+			ic1.image =3D =
+"http://www.magnetic-declination.com/markers/iconr"+dloc[i].id+".png";
+			ic1.shadow =3D =
+"http://www.magnetic-declination.com/markers/iconshadow.png";
+			ic1.iconSize =3D new GSize(20, 34);
+			ic1.iconAnchor =3D new GPoint(10, 34);
+			ic1.infoWindowAnchor =3D new GPoint(10, 0);
+			citypoint =3D new GLatLng(dloc[i].latitude, dloc[i].longitude);
+			marker =3D generateMarker(citypoint, ic1, title)
+			map.addOverlay(marker);
+
+		}
+		map.setZoom(5);
+		map.setCenter(new GLatLng(dloc[0].latitude, dloc[0].longitude));
+      }
+
+	function generateMarker(pnt, icon, title)
+	{
+			mrk =3D new GMarker(pnt, {icon: icon, title: title});
+			GEvent.addListener(mrk, "click", function(overlay,citypoint)=20
+			{
+				if (pnt !=3D null)
+				{
+					decurl =3D '/srvact/?lat=3D' + pnt.lat() + '&lng=3D' + pnt.lng() + =
+'&s=3D' + s + '&act=3D1';
+					GDownloadUrl(decurl, function(data, responseCode) {
+						html=3D"<font size=3D2 face=3DArial><b>" + title + =
+"</b><br>Latitude: " + convertLat(pnt.lat()) + "<br>Longitude: " + =
+convertLon(pnt.lng()) + "<br><b>Magnetic declination: " + data + =
+"</b></font>";
+						map.openInfoWindow(pnt,html);
+						});
+				}
+
+			});
+
+		return mrk;
+	}
+	function convertLat(lat)
+	{
+	  if (lat >=3D 0) ss =3D "N";
+	  if (lat < 0) ss =3D "S";
+	  lat =3D Math.abs(lat);
+      LatDeg =3D Math.floor(lat);
+      LatMin =3D Math.floor((lat-LatDeg)*60);
+      LatSec =3D  (Math.round((((lat - LatDeg) - (LatMin/60)) * 60 * 60) =
+* 100) / 100 ) ;
+	  latd =3D LatDeg + "&deg; " + LatMin + "' " + round(LatSec,1) + "\" " =
++ ss;
+	  return latd;
+	}
+
+	function convertLon(lon)
+	{
+	  if (lon >=3D 0) ss =3D "E";
+	  if (lon < 0) ss =3D "W";
+	  lon =3D Math.abs(lon);
+      LonDeg =3D Math.floor(lon);
+      LonMin =3D Math.floor((lon-LonDeg)*60);
+      LonSec =3D (Math.round((((lon - LonDeg) - (LonMin / 60 )) * 60 * =
+60) * 100 ) / 100);
+	  lond =3D LonDeg + "&deg; " + LonMin + "' " + round(LonSec,1)  + "\" " =
++ ss;
+	  return lond;
+	}
+
+	function round(number,X) {=20
+		//
+	X =3D (!X? 2 : X);=20
+	return Math.round(number*Math.pow(10,X))/Math.pow(10,X);=20
+	}
+
+    //]]>
+    </SCRIPT>
+<LINK rel=3Dstylesheet type=3Dtext/css=20
+href=3D"http://magnetic-declination.com/includes/style.css">
+<META name=3DGENERATOR content=3D"MSHTML 8.00.6001.18812"></HEAD>
+<BODY onunload=3DGUnload() onload=3Dload()>
+<SCRIPT>
+window.google_analytics_uacct =3D "UA-330684-3"
+</SCRIPT>
+
+<TABLE width=3D840>
+  <TBODY>
+  <TR>
+    <TD width=3D100><A =
+href=3D"http://www.magnetic-declination.com/"><IMG border=3D0=20
+      alt=3D"" src=3D"http://magnetic-declination.com/img/comp.gif" =
+width=3D75=20
+      height=3D75></A> </TD>
+    <TD>
+      <H1 align=3Dcenter>Find the magnetic declination at your =
+location</H1></TD>
+    <TD width=3D100>&nbsp; </TD></TR></TBODY></TABLE>
+<TABLE border=3D0 width=3D850>
+  <TBODY>
+  <TR>
+    <TD align=3Dleft>Find your location or click on the map to display =
+your=20
+      magnetic declination </TD>
+    <TD align=3Dright><A=20
+      =
+href=3D"http://magnetic-declination.com/what-is-magnetic-declination.php"=
+>What=20
+      is Magnetic Declination?</A> </TD></TR></TBODY></TABLE>
+<TABLE border=3D0 width=3D850>
+  <TBODY>
+  <TR>
+    <TD=20
+    style=3D"BORDER-BOTTOM: #e1e1e1 1px solid; BORDER-LEFT: #e1e1e1 1px =
+solid; BORDER-TOP: #e1e1e1 1px solid; BORDER-RIGHT: #e1e1e1 1px solid"=20
+    vAlign=3Dtop width=3D240>
+      <CENTER>
+      <SCRIPT type=3Dtext/javascript><!--
+google_ad_client =3D "pub-8839140430005838";
+//234x60, created 1/28/08
+google_ad_slot =3D "4138307982";
+google_ad_width =3D 234;
+google_ad_height =3D 60;
+//--></SCRIPT>
+
+      <SCRIPT type=3Dtext/javascript=20
+      src=3D"http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</SCRIPT>
+      </CENTER>
+      <FORM onsubmit=3D"srcCities();return false">
+      <TABLE cellSpacing=3D0 cellPadding=3D0 width=3D"100%">
+        <TBODY>
+        <TR>
+          <TD><SELECT=20
+            style=3D"BORDER-BOTTOM: #e1e1e1 1px solid; BORDER-LEFT: =
+#e1e1e1 1px solid; WIDTH: 176px; BORDER-TOP: #e1e1e1 1px solid; =
+BORDER-RIGHT: #e1e1e1 1px solid"=20
+            id=3Dcountries=20
+            onchange=3D'javascript:if =
+(this.options[this.selectedIndex].value =3D=3D "US") =
+document.getElementById("states").style.visibility =3D "visible"; else =
+document.getElementById("states").style.visibility =3D "hidden";'>=20
+              <OPTION value=3D"">--- Select country ---</OPTION> <OPTION =
+
+              value=3DAF>Afghanistan (Islamic St.)</OPTION> <OPTION=20
+              value=3DAL>Albania</OPTION> <OPTION =
+value=3DDZ>Algeria</OPTION>=20
+              <OPTION value=3DAS>American Samoa</OPTION> <OPTION=20
+              value=3DAD>Andorra</OPTION> <OPTION =
+value=3DAO>Angola</OPTION> <OPTION=20
+              value=3DAI>Anguilla</OPTION> <OPTION =
+value=3DAQ>Antarctica</OPTION>=20
+              <OPTION value=3DAG>Antigua and Barbuda</OPTION> <OPTION=20
+              value=3DAR>Argentina</OPTION> <OPTION =
+value=3DAM>Armenia</OPTION>=20
+              <OPTION value=3DAW>Aruba</OPTION> <OPTION =
+value=3DAC>Ascension=20
+              Island</OPTION> <OPTION value=3DAU>Australia</OPTION> =
+<OPTION=20
+              value=3DAT>Austria</OPTION> <OPTION =
+value=3DAZ>Azerbaidjan</OPTION>=20
+              <OPTION value=3DBS>Bahamas</OPTION> <OPTION=20
+              value=3DBH>Bahrain</OPTION> <OPTION =
+value=3DBD>Bangladesh</OPTION>=20
+              <OPTION value=3DBB>Barbados</OPTION> <OPTION=20
+              value=3DBY>Belarus</OPTION> <OPTION =
+value=3DBE>Belgium</OPTION>=20
+              <OPTION value=3DBZ>Belize</OPTION> <OPTION =
+value=3DBJ>Benin</OPTION>=20
+              <OPTION value=3DBM>Bermuda</OPTION> <OPTION =
+value=3DBT>Bhutan</OPTION>=20
+              <OPTION value=3DBO>Bolivia</OPTION> <OPTION=20
+              value=3DBA>Bosnia-Herzegovina</OPTION> <OPTION=20
+              value=3DBW>Botswana</OPTION> <OPTION value=3DBV>Bouvet =
+Island</OPTION>=20
+              <OPTION value=3DBR>Brazil</OPTION> <OPTION =
+value=3DIO>British Indian=20
+              O. Ter.</OPTION> <OPTION value=3DBN>Brunei =
+Darussalam</OPTION>=20
+              <OPTION value=3DBG>Bulgaria</OPTION> <OPTION =
+value=3DBF>Burkina=20
+              Faso</OPTION> <OPTION value=3DBI>Burundi</OPTION> <OPTION=20
+              value=3DKH>Cambodia</OPTION> <OPTION =
+value=3DCM>Cameroon</OPTION>=20
+              <OPTION value=3DCA>Canada</OPTION> <OPTION value=3DCV>Cape =
+
+              Verde</OPTION> <OPTION value=3DKY>Cayman Islands</OPTION> =
+<OPTION=20
+              value=3DCF>Central African Rep.</OPTION> <OPTION=20
+              value=3DTD>Chad</OPTION> <OPTION value=3DCL>Chile</OPTION> =
+<OPTION=20
+              value=3DCN>China</OPTION> <OPTION value=3DCX>Christmas =
+Island</OPTION>=20
+              <OPTION value=3DCC>Cocos (Keeling) Isl.</OPTION> <OPTION=20
+              value=3DCO>Colombia</OPTION> <OPTION =
+value=3DKM>Comoros</OPTION>=20
+              <OPTION value=3DCG>Congo</OPTION> <OPTION value=3DCK>Cook=20
+              Islands</OPTION> <OPTION value=3DCR>Costa Rica</OPTION> =
+<OPTION=20
+              value=3DHR>Croatia</OPTION> <OPTION =
+value=3DCU>Cuba</OPTION> <OPTION=20
+              value=3DCY>Cyprus</OPTION> <OPTION value=3DCZ>Czech =
+Republic</OPTION>=20
+              <OPTION value=3DZR>Dem. Rep. of Congo</OPTION> <OPTION=20
+              value=3DDK>Denmark</OPTION> <OPTION =
+value=3DDJ>Djibouti</OPTION>=20
+              <OPTION value=3DDM>Dominica</OPTION> <OPTION =
+value=3DDO>Dominican=20
+              Republic</OPTION> <OPTION value=3DTP>East Timor</OPTION> =
+<OPTION=20
+              value=3DEC>Ecuador</OPTION> <OPTION =
+value=3DEG>Egypt</OPTION> <OPTION=20
+              value=3DSV>El Salvador</OPTION> <OPTION =
+value=3DGQ>Equatorial=20
+              Guinea</OPTION> <OPTION value=3DER>Eritrea</OPTION> =
+<OPTION=20
+              value=3DEE>Estonia</OPTION> <OPTION =
+value=3DET>Ethiopia</OPTION>=20
+              <OPTION value=3DFK>Falkland Isl . (Malvinas)</OPTION> =
+<OPTION=20
+              value=3DFO>Faroe Islands</OPTION> <OPTION =
+value=3DFJ>Fiji</OPTION>=20
+              <OPTION value=3DFI>Finland</OPTION> <OPTION =
+value=3DFR>France</OPTION>=20
+              <OPTION value=3DFX>France (European Ter.)</OPTION> <OPTION =
+
+              value=3DTF>French Southern Terr.</OPTION> <OPTION=20
+              value=3DGA>Gabon</OPTION> <OPTION =
+value=3DGM>Gambia</OPTION> <OPTION=20
+              value=3DGE>Georgia</OPTION> <OPTION =
+value=3DDE>Germany</OPTION>=20
+              <OPTION value=3DGH>Ghana</OPTION> <OPTION=20
+              value=3DGI>Gibraltar</OPTION> <OPTION value=3DGB>Great =
+Britain=20
+              (UK)</OPTION> <OPTION value=3DGR>Greece</OPTION> <OPTION=20
+              value=3DGL>Greenland</OPTION> <OPTION =
+value=3DGD>Grenada</OPTION>=20
+              <OPTION value=3DGP>Guadeloupe (Fr.)</OPTION> <OPTION =
+value=3DGU>Guam=20
+              (US)</OPTION> <OPTION value=3DGT>Guatemala</OPTION> =
+<OPTION=20
+              value=3DGG>Guernsey (Ch. Isl.)</OPTION> <OPTION =
+value=3DGF>Guiana=20
+              (Fr.)</OPTION> <OPTION value=3DGN>Guinea</OPTION> <OPTION=20
+              value=3DGW>Guinea Bissau</OPTION> <OPTION =
+value=3DGY>Guyana</OPTION>=20
+              <OPTION value=3DHT>Haiti</OPTION> <OPTION value=3DHM>Heard =
+&amp;=20
+              McDonald Isl.</OPTION> <OPTION =
+value=3DHN>Honduras</OPTION> <OPTION=20
+              value=3DHK>Hong Kong</OPTION> <OPTION =
+value=3DHU>Hungary</OPTION>=20
+              <OPTION value=3DIS>Iceland</OPTION> <OPTION =
+value=3DIN>India</OPTION>=20
+              <OPTION value=3DID>Indonesia</OPTION> <OPTION =
+value=3DIR>Iran</OPTION>=20
+              <OPTION value=3DIQ>Iraq</OPTION> <OPTION =
+value=3DIE>Ireland</OPTION>=20
+              <OPTION value=3DIM>Isle of Man</OPTION> <OPTION=20
+              value=3DIL>Israel</OPTION> <OPTION =
+value=3DIT>Italy</OPTION> <OPTION=20
+              value=3DCI>Ivory Coast</OPTION> <OPTION =
+value=3DJM>Jamaica</OPTION>=20
+              <OPTION value=3DJP>Japan</OPTION> <OPTION =
+value=3DJE>Jersey (Ch.=20
+              Isl.)</OPTION> <OPTION value=3DJO>Jordan</OPTION> <OPTION=20
+              value=3DKZ>Kazakstan</OPTION> <OPTION =
+value=3DKE>Kenya</OPTION>=20
+              <OPTION value=3DKI>Kiribati</OPTION> <OPTION =
+value=3DKP>Korea=20
+              (north)</OPTION> <OPTION value=3DKR>Korea (South)</OPTION> =
+<OPTION=20
+              value=3DKW>Kuwait</OPTION> <OPTION value=3DKG>Kyrgyz =
+Republic</OPTION>=20
+              <OPTION value=3DLA>Laos</OPTION> <OPTION =
+value=3DLV>Latvia</OPTION>=20
+              <OPTION value=3DLB>Lebanon</OPTION> <OPTION=20
+              value=3DLS>Lesotho</OPTION> <OPTION =
+value=3DLR>Liberia</OPTION>=20
+              <OPTION value=3DLY>Libya</OPTION> <OPTION=20
+              value=3DLI>Liechtenstein</OPTION> <OPTION=20
+              value=3DLT>Lithuania</OPTION> <OPTION =
+value=3DLU>Luxembourg</OPTION>=20
+              <OPTION value=3DMO>Macau</OPTION> <OPTION =
+value=3DMK>Macedonia (former=20
+              Yug.)</OPTION> <OPTION value=3DMG>Madagascar</OPTION> =
+<OPTION=20
+              value=3DMW>Malawi</OPTION> <OPTION =
+value=3DMY>Malaysia</OPTION>=20
+              <OPTION value=3DMV>Maldives</OPTION> <OPTION =
+value=3DML>Mali</OPTION>=20
+              <OPTION value=3DMT>Malta</OPTION> <OPTION =
+value=3DMH>Marshall=20
+              Islands</OPTION> <OPTION value=3DMQ>Martinique =
+(Fr.)</OPTION>=20
+              <OPTION value=3DMR>Mauritania</OPTION> <OPTION=20
+              value=3DMU>Mauritius</OPTION> <OPTION =
+value=3DYT>Mayotte</OPTION>=20
+              <OPTION value=3DMX>Mexico</OPTION> <OPTION=20
+              value=3DFM>Micronesia</OPTION> <OPTION =
+value=3DMD>Moldova</OPTION>=20
+              <OPTION value=3DMC>Monaco</OPTION> <OPTION=20
+              value=3DMN>Mongolia</OPTION> <OPTION =
+value=3DMS>Montserrat</OPTION>=20
+              <OPTION value=3DMA>Morocco</OPTION> <OPTION=20
+              value=3DMZ>Mozambique</OPTION> <OPTION =
+value=3DMM>Myanmar</OPTION>=20
+              <OPTION value=3DNA>Namibia</OPTION> <OPTION =
+value=3DNR>Nauru</OPTION>=20
+              <OPTION value=3DNP>Nepal</OPTION> <OPTION =
+value=3DAN>Netherland=20
+              Antilles</OPTION> <OPTION value=3DNL>Netherlands</OPTION> =
+<OPTION=20
+              value=3DNC>New Caledonia (Fr.)</OPTION> <OPTION =
+value=3DNZ>New=20
+              Zealand</OPTION> <OPTION value=3DNI>Nicaragua</OPTION> =
+<OPTION=20
+              value=3DNE>Niger</OPTION> <OPTION =
+value=3DNG>Nigeria</OPTION> <OPTION=20
+              value=3DNU>Niue</OPTION> <OPTION value=3DNF>Norfolk =
+Island</OPTION>=20
+              <OPTION value=3DMP>Northern Mariana Isl.</OPTION> <OPTION=20
+              value=3DNO>Norway</OPTION> <OPTION =
+value=3DOM>Oman</OPTION> <OPTION=20
+              value=3DPK>Pakistan</OPTION> <OPTION =
+value=3DPW>Palau</OPTION> <OPTION=20
+              value=3DPA>Panama</OPTION> <OPTION value=3DPG>Papua New=20
+              Guinea</OPTION> <OPTION value=3DPY>Paraguay</OPTION> =
+<OPTION=20
+              value=3DPE>Peru</OPTION> <OPTION =
+value=3DPH>Philippines</OPTION>=20
+              <OPTION value=3DPN>Pitcairn</OPTION> <OPTION=20
+              value=3DPL>Poland</OPTION> <OPTION value=3DPF>Polynesia =
+(Fr.)</OPTION>=20
+              <OPTION value=3DPT>Portugal</OPTION> <OPTION =
+value=3DPR>Puerto=20
+              Rico</OPTION> <OPTION value=3DQA>Qatar</OPTION> <OPTION=20
+              value=3DCD>Rep. Dem. Congo</OPTION> <OPTION =
+value=3DRE>Reunion=20
+              (Fr.)</OPTION> <OPTION value=3DRO>Romania</OPTION> <OPTION =
+
+              value=3DRU>Russian Federation</OPTION> <OPTION=20
+              value=3DRW>Rwanda</OPTION> <OPTION value=3DLC>Saint =
+Lucia</OPTION>=20
+              <OPTION value=3DSM>San Marino</OPTION> <OPTION =
+value=3DSA>Saudi=20
+              Arabia</OPTION> <OPTION value=3DSN>Senegal</OPTION> =
+<OPTION=20
+              value=3DSC>Seychelles</OPTION> <OPTION value=3DSL>Sierra=20
+              Leone</OPTION> <OPTION value=3DSG>Singapore</OPTION> =
+<OPTION=20
+              value=3DSK>Slovakia (Slovak Rep)</OPTION> <OPTION=20
+              value=3DSI>Slovenia</OPTION> <OPTION value=3DSB>Solomon=20
+              Islands</OPTION> <OPTION value=3DSO>Somalia</OPTION> =
+<OPTION=20
+              value=3DZA>South Africa</OPTION> <OPTION value=3DGS>South =
+Georgia and=20
+              South Sandwich Islands</OPTION> <OPTION value=3DSU>Soviet=20
+              Union</OPTION> <OPTION value=3DES>Spain</OPTION> <OPTION=20
+              value=3DLK>Sri Lanka</OPTION> <OPTION value=3DSH>St. =
+Helena</OPTION>=20
+              <OPTION value=3DKN>St. Kitts Nevis Anguilla</OPTION> =
+<OPTION=20
+              value=3DPM>St. Pierre &amp; Miquelon</OPTION> <OPTION =
+value=3DST>St.=20
+              Tome and Principe</OPTION> <OPTION value=3DVC>St. Vincent =
+&amp;=20
+              Grenadines</OPTION> <OPTION value=3DSD>Sudan</OPTION> =
+<OPTION=20
+              value=3DSR>Suriname</OPTION> <OPTION value=3DSJ>Svalbard =
+&amp; Jan=20
+              Mayen Isl.</OPTION> <OPTION value=3DSZ>Swaziland</OPTION> =
+<OPTION=20
+              value=3DSE>Sweden</OPTION> <OPTION =
+value=3DCH>Switzerland</OPTION>=20
+              <OPTION value=3DSY>Syria</OPTION> <OPTION=20
+              value=3DTJ>Tadjikistan</OPTION> <OPTION =
+value=3DTW>Taiwan</OPTION>=20
+              <OPTION value=3DTZ>Tanzania</OPTION> <OPTION=20
+              value=3DTH>Thailand</OPTION> <OPTION =
+value=3DTG>Togo</OPTION> <OPTION=20
+              value=3DTK>Tokelau</OPTION> <OPTION =
+value=3DTO>Tonga</OPTION> <OPTION=20
+              value=3DTT>Trinidad &amp; Tobago</OPTION> <OPTION=20
+              value=3DTN>Tunisia</OPTION> <OPTION =
+value=3DTR>Turkey</OPTION> <OPTION=20
+              value=3DTM>Turkmenistan</OPTION> <OPTION value=3DTC>Turks =
+&amp; Caicos=20
+              Islands</OPTION> <OPTION value=3DTV>Tuvalu</OPTION> =
+<OPTION=20
+              value=3DUG>Uganda</OPTION> <OPTION =
+value=3DUA>Ukraine</OPTION> <OPTION=20
+              value=3DAE>United Arab Emirates</OPTION> <OPTION=20
+              value=3DUY>Uruguay</OPTION> <OPTION value=3DUM>US Minor =
+Outlying=20
+              Isl.</OPTION> <OPTION selected value=3DUS>USA</OPTION> =
+<OPTION=20
+              value=3DUZ>Uzbekistan</OPTION> <OPTION =
+value=3DVU>Vanuatu</OPTION>=20
+              <OPTION value=3DVA>Vatican City State</OPTION> <OPTION=20
+              value=3DVE>Venezuela</OPTION> <OPTION =
+value=3DVN>Vietnam</OPTION>=20
+              <OPTION value=3DVG>Virgin Islands (Brit)</OPTION> <OPTION=20
+              value=3DVI>Virgin Islands (US)</OPTION> <OPTION=20
+              value=3DWF>Wallis&amp;Futuna Islands</OPTION> <OPTION=20
+              value=3DEH>Western Sahara</OPTION> <OPTION =
+value=3DWS>Western=20
+              Samoa</OPTION> <OPTION value=3DYE>Yemen</OPTION> <OPTION=20
+              value=3DYU>Yugoslavia</OPTION> <OPTION =
+value=3DZM>Zambia</OPTION>=20
+              <OPTION value=3DZW>Zimbabwe</OPTION></SELECT>&nbsp; =
+<SELECT=20
+            style=3D"BORDER-BOTTOM: #e1e1e1 1px solid; BORDER-LEFT: =
+#e1e1e1 1px solid; BORDER-TOP: #e1e1e1 1px solid; BORDER-RIGHT: #e1e1e1 =
+1px solid"=20
+            id=3Dstates> <OPTION selected value=3D"">State</OPTION> =
+<OPTION=20
+              value=3DAL>AL</OPTION> <OPTION value=3DAK>AK</OPTION> =
+<OPTION=20
+              value=3DAS>AS</OPTION> <OPTION value=3DAZ>AZ</OPTION> =
+<OPTION=20
+              value=3DAR>AR</OPTION> <OPTION value=3DCA>CA</OPTION> =
+<OPTION=20
+              value=3DCO>CO</OPTION> <OPTION value=3DCT>CT</OPTION> =
+<OPTION=20
+              value=3DDE>DE</OPTION> <OPTION value=3DDC>DC</OPTION> =
+<OPTION=20
+              value=3DFM>FM</OPTION> <OPTION value=3DFL>FL</OPTION> =
+<OPTION=20
+              value=3DGA>GA</OPTION> <OPTION value=3DGU>GU</OPTION> =
+<OPTION=20
+              value=3DHI>HI</OPTION> <OPTION value=3DID>ID</OPTION> =
+<OPTION=20
+              value=3DIL>IL</OPTION> <OPTION value=3DIN>IN</OPTION> =
+<OPTION=20
+              value=3DIA>IA</OPTION> <OPTION value=3DKS>KS</OPTION> =
+<OPTION=20
+              value=3DKY>KY</OPTION> <OPTION value=3DLA>LA</OPTION> =
+<OPTION=20
+              value=3DME>ME</OPTION> <OPTION value=3DMH>MH</OPTION> =
+<OPTION=20
+              value=3DMD>MD</OPTION> <OPTION value=3DMA>MA</OPTION> =
+<OPTION=20
+              value=3DMI>MI</OPTION> <OPTION value=3DMN>MN</OPTION> =
+<OPTION=20
+              value=3DMS>MS</OPTION> <OPTION value=3DMO>MO</OPTION> =
+<OPTION=20
+              value=3DMT>MT</OPTION> <OPTION value=3DNE>NE</OPTION> =
+<OPTION=20
+              value=3DNV>NV</OPTION> <OPTION value=3DNH>NH</OPTION> =
+<OPTION=20
+              value=3DNJ>NJ</OPTION> <OPTION value=3DNM>NM</OPTION> =
+<OPTION=20
+              value=3DNY>NY</OPTION> <OPTION value=3DNC>NC</OPTION> =
+<OPTION=20
+              value=3DND>ND</OPTION> <OPTION value=3DMP>MP</OPTION> =
+<OPTION=20
+              value=3DOH>OH</OPTION> <OPTION value=3DOK>OK</OPTION> =
+<OPTION=20
+              value=3DOR>OR</OPTION> <OPTION value=3DPW>PW</OPTION> =
+<OPTION=20
+              value=3DPA>PA</OPTION> <OPTION value=3DPR>PR</OPTION> =
+<OPTION=20
+              value=3DRI>RI</OPTION> <OPTION value=3DSC>SC</OPTION> =
+<OPTION=20
+              value=3DSD>SD</OPTION> <OPTION value=3DTN>TN</OPTION> =
+<OPTION=20
+              value=3DTX>TX</OPTION> <OPTION value=3DUT>UT</OPTION> =
+<OPTION=20
+              value=3DVT>VT</OPTION> <OPTION value=3DVI>VI</OPTION> =
+<OPTION=20
+              value=3DVA>VA</OPTION> <OPTION value=3DWA>WA</OPTION> =
+<OPTION=20
+              value=3DWV>WV</OPTION> <OPTION value=3DWI>WI</OPTION> =
+<OPTION=20
+              value=3DWY>WY</OPTION></SELECT> </TD></TR>
+        <TR>
+          <TD><INPUT id=3Dsrccity=20
+            onfocus=3D'document.getElementById("srccity").value=3D"";'=20
+            value=3D"Enter a city..." size=3D16 type=3Dtext> <INPUT =
+class=3Dbutton value=3DSEARCH type=3Dsubmit name=3Dgo>=20
+      </TD></TR></TBODY></TABLE></FORM></SELECT>
+      <DIV id=3Dres></DIV></TD>
+    <TD vAlign=3Dtop><A name=3Dgmap></A>
+      <DIV=20
+      style=3D"BORDER-BOTTOM: #acacac 1px solid; BORDER-LEFT: #acacac =
+1px solid; WIDTH: 600px; HEIGHT: 600px; BORDER-TOP: #acacac 1px solid; =
+BORDER-RIGHT: #acacac 1px solid"=20
+      id=3Dmap></DIV></TD></TR></TBODY></TABLE>
+<TABLE width=3D840>
+  <TBODY>
+  <TR>
+    <TD align=3Dmiddle>
+      <P><A=20
+      =
+href=3D"http://www.magnetic-declination.com/">Home</A>&nbsp;&nbsp;&nbsp; =
+<!-- <A HREF=3D"">Terms and Conditions</A>&nbsp;&nbsp;&nbsp;
+<A HREF=3D"">Privacy Policy</A>&nbsp;&nbsp;&nbsp;
+<A HREF=3D"">Credits</A>&nbsp;&nbsp;&nbsp;
+<A HREF=3D"">Links</A>&nbsp;&nbsp;&nbsp;
+<A HREF=3D"">Contact Us</A>&nbsp;&nbsp;&nbsp; -->
+      <P><I>Copyright =A92008 Magnetic-Declination.com</I> <BR><IMG =
+border=3D0=20
+      alt=3D"" src=3D"http://magnetic-declination.com/img/questions.gif" =
+width=3D297=20
+      height=3D17> </P></TD></TR></TBODY></TABLE>
+<SCRIPT type=3Dtext/javascript>
+var gaJsHost =3D (("https:" =3D=3D document.location.protocol) ? =
+"https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src=3D'" + gaJsHost + =
+"google-analytics.com/ga.js' =
+type=3D'text/javascript'%3E%3C/script%3E"));
+</SCRIPT>
+
+<SCRIPT type=3Dtext/javascript>
+var pageTracker =3D _gat._getTracker("UA-330684-3");
+pageTracker._trackPageview();
+</SCRIPT>
+
+<SCRIPT language=3Djavascript>postamble();</SCRIPT>
+</BODY></HTML>
+
+------=_NextPart_000_0000_01CA39C9.7C2E9DC0
+Content-Type: image/gif
+Content-Transfer-Encoding: base64
+Content-Location: http://magnetic-declination.com/img/comp.gif
+
+R0lGODlhSwBLAPcAAB0XJMyUJHRSLJiQlFRSZPTelJwkJIp0akM3O8PM08S0pPjszLR+dJRuPPS+
+JHt5hKRSLDw6TGFSVGRKLKyxvNza1MSmlKyenNvo8JB/fIFiXJ+PjKxaZPzeXOv2/PzZMIODi8K/
+wZpybH9UTIVNM106NFQyMGpka83R3DQnLIleOWtGPOHv9GhNTZyhrOSqJKaUldbc5KaHhHdTP9Cr
+XsQaHLGurLnAzG1pdEpHU/jZSZl4diwqPISFlOTRzOfERIFbVHVKQ3h0fFI/QbG3wJBpZOTy/NGv
+PJyYm3BdXJBjU2A/NEoyLK6mrNEtKdSurFhOXIRudOTh5J1tZNTT1MSGbKx+dFhOU4B6fDw2ROPm
+5I99hFtTXOSSjJCKjMTBzPzjSry6zJJkXI9UM/TknFE4N4xyXLuOhPz+/OQ4JnhsbMvW4PDw8cy+
+rPHNRIZeXIZ1eL25vl1CRLSEfYySpM7M0OxuLOfc17efn+np7Pn5946Eidji64RaP94dHMy2tKl6
+dLxSTNSWNLw6PNzOxLSihORWTPHntKSEPMyGLPzcdPikHK5pOuROTNyuVIQyLOxybNS/tPy4HMCk
+cKRmTMy+lKBIQPTENJh4ROSyRNyqLCcgLHwqLORCNMGWRGRdZKmAfPzSVKKor7mZh+QlIpRiRPTW
+bPzYVPDsxMEjJOymlPzcPOReXPTKLNyCPNzCpIBaMHRONMjGw6p6bPiyIHRudjcyPeQyJOzu5LBu
+OJiapPTehLAiJPTirExCTIJ+haympGxOQKeamrq2s7jG0NzW1JBuaJhqUK6qrrSKcJhaNPzSTOy6
+QPTepHJUT3hHMqV0bHdkaXdOTIhVQlhITYxcVOQuJO/n48imjPzeRHdOQ8fGzraKguzi1LSmpMSq
+bNS6pPzeNJleNImKlNy2PKyGcNTW3dy2TMSeRKSGfPyuJOyyrHRUNJORnO/r1HR6jNvb3KOgpFw6
+PC8pNGlHRNTe7J+IjLKvtIxqbGNBPEQwNLSCdK+RjPjMTOzEPGBdbCH5BAAAAAAALAAAAABLAEsA
+Bwj/ANEIHEiwoMGDCBMqXMiwocOHECNKlKhHz8SLGAlWZCOlWJ1tIeLEqRODDRuLGVMq1MMGRYgm
+MPjJALQDkAhQgEDJgBFvWJ08J1UKrVisCT9+Z+Zwm8OU2xlu3EDNkWoTlL14P9kIxainzgZuSEFB
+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
+
+------=_NextPart_000_0000_01CA39C9.7C2E9DC0
+Content-Type: image/gif
+Content-Transfer-Encoding: base64
+Content-Location: http://magnetic-declination.com/img/questions.gif
+
+R0lGODlhKQERAPcAAAAAAAgICBAQEBgYGCEhISkpKTExMTk5OUJCQkpKSlJSUlpaWmNjY2tra3Nz
+c3t7e4SEhIyMjJSUlJycnKWlpa2trbW1tb29vcbGxs7OztbW1t7e3ufn5+/v7/f39///////////
+////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////ywAAAAAKQERAAAI/gA/CBxI
+sKDBgwgTKlzIsKHDhxAjSpxIsaLFixgzatzIsaPHjyBDihxJsqTJkyhTqlzJsqXLlzAfblAQIICC
+DRg5DARwkcMBAAdwVuTpUefDCQgCABCgAMNKox+IPpTakChVhlCvruxQgIIHDxIIdLgoYCMDrw8Q
+WNSasWxDDwgUWBi7QYKACCrdTmSbkO9CvTEdTCA4wcFFvxIFjPWAmGFjio8FNqBgUIMApygjI9Qs
+kDNBzyQLCBW4oUDnnQI7IACAYOwHCkoLXIgKwKpADqsRGAUQYUAAyh8q1JZdEAOBggRwZgDgdMNx
+1axdA9BQ4MBuCQEEULAgAEAFgRgM/iwdHHz47NpEobfuHIFAhgYfNizIDmHAhwkJOmPXzt07ePEC
+kOfTXVb19ltquY2F3mkfdJAAAAVgRpBPAUyQXoK3PRghgwX6Blx449Fm2we4sbabgcAR5CCEmJWo
+m37Zbdfdd58ZNGJUAjGA0wQMdDaYBfbhyCADg1WwQGcOeCCcjx8ASdAFA1hQUAODRRAABB9IAJ+O
+9/UYVQMeXOAlAGBaUAAEShJVgJSwMemkkB9wyWNnFHTAwAUdDICmBwzk10EAnZV5ZpoCrfkaoHEO
+xoBVSS4Z545johbndxWYVhADeC2aI6Q5SlnBcUIySugHhrYJJ1FEBndkVI1qxQCl/pYuUOSqZHpg
+JpqOSlrjqQK5ladACCRggQe6EiUAsR64BQCxQgY7LEHczVaQBQp8kIADagn7ga9BAmCUstIxqxVR
+zjILJ7edESsWpgN5YFio4TK467EkWiVur6l1KylgBilWL74NBslvqOnKK6lUxiKr7L0FDUxvsp3F
+C2eho32gAagId4ZeegfUlIG8N4acWscBfFyolAYlm2wHx9K7sci8MtjBAwoQwLHHIG/M4baukUgZ
+BpZmLDPNNoNstIi1HX3VgjG/bPDOMc9cM8xCC73r1TBP/MEDeFnbgASRNmgsQh5MoC+DDyur6wdl
+B6k1QQdEoBYCaQH82WJqH23A/gMVbEBV2/IObBtgDmgQJ5YxC7l338aOxQHMgu+rkAA6PW73QJET
+zODifh+d9tEEOaww6FdxVYEHFBAQgOFRne4AqoZPYEChlFolXY6DUUCrpAXU3hAEAmAJwZU5xj47
+q8GFHfPqHTSgpu9RucaA8QwW4IECD3iwwescSGAAw8tr0DyqeDl/9PT3HQ/A7XFKaaZBDKD5evHp
+d9pk0FALybz50Q+Z++5Pa9/9BCIrVZHOIBygiQAe8ID8lCcAEiBKiQrAOqDVhkYPYpCLdiMpC/on
+gANZjlMwAACTTZB1AABSAtgXs9QRCDwFuKBAMkii1VCQQQ+gQAIDQAAKGMAmcz2zGlFcGAGODcBR
+QjvhDEcEnQ0VRDUDoIAEbci6JmJmREIjIlFoOEUTKW0gVrxNbjgIuoSgLCZo7Ml6DBIBB1aEZWmM
+oxznmEYMJKBvqblAAhBgrogEQEp1o6MgB0nIkczsh0tBAHkoQoEBeLGQkDRIQAAAOw==
+
+------=_NextPart_000_0000_01CA39C9.7C2E9DC0
+Content-Type: text/css;
+	charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://magnetic-declination.com/includes/style.css
+
+BODY {
+	FONT: 12px arial
+}
+.button {
+	FONT: 12px arial
+}
+.c {
+	BORDER-BOTTOM: #4b4b4b 1px solid; BORDER-LEFT: #4b4b4b 1px solid; =
+BACKGROUND-COLOR: #ff7171; BORDER-TOP: #4b4b4b 1px solid; FONT-WEIGHT: =
+bold; BORDER-RIGHT: #4b4b4b 1px solid
+}
+
+------=_NextPart_000_0000_01CA39C9.7C2E9DC0
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:1025/js.cgi?pca&r=153
+
+
+var blockedReferrer =3D 'blockedReferrer';
+NS_ActualWrite=3Ddocument.write;
+// Popup Blocker -->
+RanPostamble=3D0;
+NS_ActualOpen=3Dwindow.open;
+function NS_NullWindow(){this.window;}
+function nullDoc() {
+   this.open =3D NS_NullWindow;
+   this.write =3D NS_NullWindow;
+   this.close =3D NS_NullWindow;
+}
+function NS_NewOpen(url,nam,atr){
+    if((nam!=3D'' && nam=3D=3Dwindow.name) || nam=3D=3D'_top'){
+       return(NS_ActualOpen(url,nam,atr));}
+    obj=3Dnew NS_NullWindow();
+    obj.focus =3D NS_NullWindow;
+    obj.blur =3D NS_NullWindow;
+    obj.opener =3D this.window;
+    obj.document =3D new nullDoc();
+    return(obj);
+}
+function NS_NullWindow2(){this.window;}
+function NS_NewOpen2(url,nam,atr){
+    if((nam!=3D'' && nam=3D=3Dwindow.name) || nam=3D=3D'_top'){
+       return(NS_ActualOpen(url,nam,atr));}
+    return(new NS_NullWindow2());
+}
+function op_stop() { NS_ActualOpen2=3Dwindow.open; =
+window.open=3DNS_NewOpen2; }
+function op_start() { window.open=3DNS_ActualOpen2; }
+function noopen_load() {=20
+    op_stop(); if(zl_orig_onload) zl_orig_onload(); op_start();
+}
+function noopen_unload() { op_stop(); if(zl_orig_onunload) =
+zl_orig_onunload(); op_start(); }
+function postamble() {=0A=
+=0A=
+  if(!RanPostamble) {
+    RanPostamble=3D1;
+    zl_orig_onload =3D window.onload;
+    zl_orig_onunload =3D window.onunload;
+    window.open=3DNS_ActualOpen;
+  }
+}
+window.open=3DNS_NewOpen;
+document.ignore =3D new Object();
+
+------=_NextPart_000_0000_01CA39C9.7C2E9DC0
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://maps.google.com/maps?file=api&v=2&key=ABQIAAAARbaETUML5b3AmzNLfHLwuRQ2323nXfRNoyU8Rs6UZDRt4Y4BtxSJvG65QcFP-EP4qVe_XFitJCgmqw
+
+(function(){=0A=
+function a(c){this.t=3D{};this.tick=3Dfunction(d,e,b){var f=3Db?b:(new =
+Date).getTime();this.t[d]=3D[f,e]};this.tick("start",null,c)}var g=3Dnew =
+a;window.jstiming=3D{Timer:a,load:g};try{window.jstiming.pt=3Dwindow.gtbE=
+xternal&&window.gtbExternal.pageT()||window.external&&window.external.pag=
+eT}catch(h){};=0A=
+})();=0A=
+var timers =3D {};var cadObject =3D {};function tickImpl(name, timerObj, =
+opt_value) {timerObj[name] =3D opt_value || (new =
+Date()).getTime();}function tick(name, opt_value) {if =
+(window.gErrorLogger) gErrorLogger.tick(flowType_, name);tickImpl(name, =
+timers, opt_value);}function getTick(tick) {return timers[tick] || =
+0;}function actionData(key, value) {cadObject[key] =3D =
+value;}tick("start");var expected_ =3D 1;var flowType_ =3D null;var =
+beforeReportFn_ =3D null;function branch(opt_tick) {expected_++;if =
+(opt_tick) tick(opt_tick);}function done(opt_tick) {expected_--;if =
+(opt_tick) tick(opt_tick);if (expected_ =3D=3D 0) {if (beforeReportFn_) =
+beforeReportFn_();_stats(timers, flowType_);}}function =
+setFlowType(flowType) {flowType_ =3D flowType;}function beforeReport(fn) =
+{beforeReportFn_ =3D fn;}function _stats(timerObj, requestType) {if =
+(typeof reportStats !=3D "undefined") {reportStats(timerObj, =
+requestType);}}var G_INCOMPAT =3D false;function GScript(src) =
+{document.write('<' + 'script src=3D"' + src + '"' +' =
+type=3D"text/javascript"><' + '/script>');}function =
+GBrowserIsCompatible() {if (G_INCOMPAT) return false;return =
+true;}function GApiInit() {if (GApiInit.called) return;GApiInit.called =
+=3D true;window.GAddMessages && GAddMessages({160: '\x3cH1\x3eServer =
+Error\x3c/H1\x3eThe server encountered a temporary error and could not =
+complete your request.\x3cp\x3ePlease try again in a minute or =
+so.\x3c/p\x3e',1415: '.',1416: ',',1547: 'mi',1616: 'km',4100: 'm',4101: =
+'ft',10018: 'Loading...',10021: 'Zoom In',10022: 'Zoom Out',10024: 'Drag =
+to zoom',10029: 'Return to the last result',10049: 'Map',10050: =
+'Satellite',10093: 'Terms of Use',10111: 'Map',10112: 'Sat',10116: =
+'Hybrid',10117: 'Hyb',10120: 'We are sorry, but we don\x27t have maps at =
+this zoom level for this region.\x3cp\x3eTry zooming out for a broader =
+look.\x3c/p\x3e',10121: 'We are sorry, but we don\x27t have imagery at =
+this zoom level for this region.\x3cp\x3eTry zooming out for a broader =
+look.\x3c/p\x3e',10507: 'Pan left',10508: 'Pan right',10509: 'Pan =
+up',10510: 'Pan down',10511: 'Show street map',10512: 'Show satellite =
+imagery',10513: 'Show imagery with street names',10806: 'Click to see =
+this area on Google Maps',10807: 'Traffic',10808: 'Show Traffic',10809: =
+'Hide Traffic',12150: '%1$s on %2$s',12151: '%1$s on %2$s at =
+%3$s',12152: '%1$s on %2$s between %3$s and %4$s',10985: 'Zoom =
+in',10986: 'Zoom out',11047: 'Center map here',11089: '\x3ca =
+href\x3d\x22javascript:void(0);\x22\x3eZoom In\x3c/a\x3e to see traffic =
+for this region',11259: 'Full-screen',11751: 'Show street map with =
+terrain',11752: 'Style:',11757: 'Change map style',11758: =
+'Terrain',11759: 'Ter',11794: 'Show labels',11303: 'Street View =
+Help',11274: 'To use street view, you need Adobe Flash Player version =
+%1$d or newer.',11382: 'Get the latest Flash Player.',11314: 'We\x27re =
+sorry, street view is currently unavailable due to high =
+demand.\x3cbr\x3ePlease try again later!',1559: 'N',1560: 'S',1561: =
+'W',1562: 'E',1608: 'NW',1591: 'NE',1605: 'SW',1606: 'SE',11907: 'This =
+image is no longer available',10041: 'Help',12471: 'Current =
+Location',12492: 'Earth',12823: 'Google has disabled usage of the Maps =
+API for this application. See the Terms of Service for more information: =
+%1$s.',12822: 'http://code.google.com/apis/maps/terms.html',12915: =
+'Improve the map',12916: 'Google, Europa Technologies',13171: 'Hybrid =
+3D',0: ''});if =
+(!GValidateKey("36df6de75df44da3253c46ce9464346de18e01b7")) {G_INCOMPAT =
+=3D true;alert("This web site needs a different Google Maps API key. A =
+new key can be generated at =
+http://code.google.com/apis/maps/.");return;}}var GLoad;(function() {var =
+jslinker=3D{version:"158",jsbinary:[{id:"maps2",url:"http://maps.gstatic.=
+com/intl/en_us/mapfiles/164e/maps2/main.js"},{id:"maps2.api",url:"http://=
+maps.gstatic.com/intl/en_us/mapfiles/164e/maps2.api/main.js"},{id:"gc",ur=
+l:"http://maps.gstatic.com/intl/en_us/mapfiles/164e/gc.js"},{id:"suggest"=
+,url:"http://maps.gstatic.com/intl/en_us/mapfiles/164e/suggest/main.js"},=
+{id:"adsense",url:"http://maps.google.com/mapfiles/adsense/1.0/adsense.js=
+"}]};GLoad =3D function(callback) {var callee =3D arguments.callee;if =
+(!callee.called) {tick('e');}var apiCallback =3D callback;GApiInit();var =
+opts =3D =
+{public_api:true,export_legacy_names:true,tile_override:[{maptype:0,min_z=
+oom:7,max_zoom:7,rect:[{lo:{lat_e7:330000000,lng_e7:1246050000},hi:{lat_e=
+7:386200000,lng_e7:1293600000}},{lo:{lat_e7:366500000,lng_e7:1297000000},=
+hi:{lat_e7:386200000,lng_e7:1320034790}}],uris:["http://mt0.gmaptiles.co.=
+kr/mt/v=3Dkr1.11\x26hl=3Den\x26src=3Dapi\x26","http://mt1.gmaptiles.co.kr=
+/mt/v=3Dkr1.11\x26hl=3Den\x26src=3Dapi\x26","http://mt2.gmaptiles.co.kr/m=
+t/v=3Dkr1.11\x26hl=3Den\x26src=3Dapi\x26","http://mt3.gmaptiles.co.kr/mt/=
+v=3Dkr1.11\x26hl=3Den\x26src=3Dapi\x26"],mapprint_url:"http://www.gmaptil=
+es.co.kr/mapprint"},{maptype:0,min_zoom:8,max_zoom:9,rect:[{lo:{lat_e7:33=
+0000000,lng_e7:1246050000},hi:{lat_e7:386200000,lng_e7:1279600000}},{lo:{=
+lat_e7:345000000,lng_e7:1279600000},hi:{lat_e7:386200000,lng_e7:128670000=
+0}},{lo:{lat_e7:348900000,lng_e7:1286700000},hi:{lat_e7:386200000,lng_e7:=
+1293600000}},{lo:{lat_e7:354690000,lng_e7:1293600000},hi:{lat_e7:38620000=
+0,lng_e7:1320034790}}],uris:["http://mt0.gmaptiles.co.kr/mt/v=3Dkr1.11\x2=
+6hl=3Den\x26src=3Dapi\x26","http://mt1.gmaptiles.co.kr/mt/v=3Dkr1.11\x26h=
+l=3Den\x26src=3Dapi\x26","http://mt2.gmaptiles.co.kr/mt/v=3Dkr1.11\x26hl=3D=
+en\x26src=3Dapi\x26","http://mt3.gmaptiles.co.kr/mt/v=3Dkr1.11\x26hl=3Den=
+\x26src=3Dapi\x26"],mapprint_url:"http://www.gmaptiles.co.kr/mapprint"},{=
+maptype:0,min_zoom:10,max_zoom:18,rect:[{lo:{lat_e7:329890840,lng_e7:1246=
+055600},hi:{lat_e7:386930130,lng_e7:1284960940}},{lo:{lat_e7:344646740,ln=
+g_e7:1284960940},hi:{lat_e7:386930130,lng_e7:1288476560}},{lo:{lat_e7:350=
+277470,lng_e7:1288476560},hi:{lat_e7:386930130,lng_e7:1310531620}},{lo:{l=
+at_e7:370277730,lng_e7:1310531620},hi:{lat_e7:386930130,lng_e7:1320034790=
+}}],uris:["http://mt0.gmaptiles.co.kr/mt/v=3Dkr1.11\x26hl=3Den\x26src=3Da=
+pi\x26","http://mt1.gmaptiles.co.kr/mt/v=3Dkr1.11\x26hl=3Den\x26src=3Dapi=
+\x26","http://mt2.gmaptiles.co.kr/mt/v=3Dkr1.11\x26hl=3Den\x26src=3Dapi\x=
+26","http://mt3.gmaptiles.co.kr/mt/v=3Dkr1.11\x26hl=3Den\x26src=3Dapi\x26=
+"],mapprint_url:"http://www.gmaptiles.co.kr/mapprint"},{maptype:3,min_zoo=
+m:7,max_zoom:7,rect:[{lo:{lat_e7:330000000,lng_e7:1246050000},hi:{lat_e7:=
+386200000,lng_e7:1293600000}},{lo:{lat_e7:366500000,lng_e7:1297000000},hi=
+:{lat_e7:386200000,lng_e7:1320034790}}],uris:["http://mt0.gmaptiles.co.kr=
+/mt/v=3Dkr1p.11\x26hl=3Den\x26src=3Dapi\x26","http://mt1.gmaptiles.co.kr/=
+mt/v=3Dkr1p.11\x26hl=3Den\x26src=3Dapi\x26","http://mt2.gmaptiles.co.kr/m=
+t/v=3Dkr1p.11\x26hl=3Den\x26src=3Dapi\x26","http://mt3.gmaptiles.co.kr/mt=
+/v=3Dkr1p.11\x26hl=3Den\x26src=3Dapi\x26"]},{maptype:3,min_zoom:8,max_zoo=
+m:9,rect:[{lo:{lat_e7:330000000,lng_e7:1246050000},hi:{lat_e7:386200000,l=
+ng_e7:1279600000}},{lo:{lat_e7:345000000,lng_e7:1279600000},hi:{lat_e7:38=
+6200000,lng_e7:1286700000}},{lo:{lat_e7:348900000,lng_e7:1286700000},hi:{=
+lat_e7:386200000,lng_e7:1293600000}},{lo:{lat_e7:354690000,lng_e7:1293600=
+000},hi:{lat_e7:386200000,lng_e7:1320034790}}],uris:["http://mt0.gmaptile=
+s.co.kr/mt/v=3Dkr1p.11\x26hl=3Den\x26src=3Dapi\x26","http://mt1.gmaptiles=
+.co.kr/mt/v=3Dkr1p.11\x26hl=3Den\x26src=3Dapi\x26","http://mt2.gmaptiles.=
+co.kr/mt/v=3Dkr1p.11\x26hl=3Den\x26src=3Dapi\x26","http://mt3.gmaptiles.c=
+o.kr/mt/v=3Dkr1p.11\x26hl=3Den\x26src=3Dapi\x26"]},{maptype:3,min_zoom:10=
+,rect:[{lo:{lat_e7:329890840,lng_e7:1246055600},hi:{lat_e7:386930130,lng_=
+e7:1284960940}},{lo:{lat_e7:344646740,lng_e7:1284960940},hi:{lat_e7:38693=
+0130,lng_e7:1288476560}},{lo:{lat_e7:350277470,lng_e7:1288476560},hi:{lat=
+_e7:386930130,lng_e7:1310531620}},{lo:{lat_e7:370277730,lng_e7:1310531620=
+},hi:{lat_e7:386930130,lng_e7:1320034790}}],uris:["http://mt0.gmaptiles.c=
+o.kr/mt/v=3Dkr1p.11\x26hl=3Den\x26src=3Dapi\x26","http://mt1.gmaptiles.co=
+.kr/mt/v=3Dkr1p.11\x26hl=3Den\x26src=3Dapi\x26","http://mt2.gmaptiles.co.=
+kr/mt/v=3Dkr1p.11\x26hl=3Den\x26src=3Dapi\x26","http://mt3.gmaptiles.co.k=
+r/mt/v=3Dkr1p.11\x26hl=3Den\x26src=3Dapi\x26"]}],jsmain:"http://maps.gsta=
+tic.com/intl/en_us/mapfiles/164e/maps2.api/main.js",allow_max_zoom:true};=
+var pageArgs =3D {timers: =
+window.timers};apiCallback(["http://mt0.google.com/vt/lyrs\x3dm@107\x26hl=
+\x3den\x26src\x3dapi\x26","http://mt1.google.com/vt/lyrs\x3dm@107\x26hl\x=
+3den\x26src\x3dapi\x26","http://mt2.google.com/vt/lyrs\x3dm@107\x26hl\x3d=
+en\x26src\x3dapi\x26","http://mt3.google.com/vt/lyrs\x3dm@107\x26hl\x3den=
+\x26src\x3dapi\x26"], =
+["http://khm0.google.com/kh/v\x3d45\x26","http://khm1.google.com/kh/v\x3d=
+45\x26","http://khm2.google.com/kh/v\x3d45\x26","http://khm3.google.com/k=
+h/v\x3d45\x26"], =
+["http://mt0.google.com/vt/lyrs\x3dh@107\x26hl\x3den\x26src\x3dapi\x26","=
+http://mt1.google.com/vt/lyrs\x3dh@107\x26hl\x3den\x26src\x3dapi\x26","ht=
+tp://mt2.google.com/vt/lyrs\x3dh@107\x26hl\x3den\x26src\x3dapi\x26","http=
+://mt3.google.com/vt/lyrs\x3dh@107\x26hl\x3den\x26src\x3dapi\x26"],"ABQIA=
+AAARbaETUML5b3AmzNLfHLwuRQ2323nXfRNoyU8Rs6UZDRt4Y4BtxSJvG65QcFP-EP4qVe_XF=
+itJCgmqw","","",true,"google.maps.",opts,["http://mt0.google.com/vt/v\x3d=
+app.107\x26hl\x3den\x26src\x3dapi\x26","http://mt1.google.com/vt/v\x3dapp=
+.107\x26hl\x3den\x26src\x3dapi\x26","http://mt2.google.com/vt/v\x3dapp.10=
+7\x26hl\x3den\x26src\x3dapi\x26","http://mt3.google.com/vt/v\x3dapp.107\x=
+26hl\x3den\x26src\x3dapi\x26"],jslinker,pageArgs);if (!callee.called) =
+{callee.called =3D true;tick('f');}}})();function GUnload() {if =
+(window.GUnloadApi) {GUnloadApi();}}var _mIsRtl =3D false;var _mF =3D [ =
+,,false,,,20,4096,"bounds_cippppt.txt","cities_cippppt.txt","local/add/fl=
+agStreetView",true,,400,,,,,,,"/maps/c/ui/HovercardLauncher/dommanifest.j=
+s",,,,false,false,,,,,,true,,,,,,,,"http://maps.google.com/maps/stk/fetch=
+",0,,true,,,,true,,,,"http://maps.google.com/maps/stk/style",,"1074856022=
+40773805043.00043dadc95ca3874f1fa",,,false,1000,,"http://cbk0.google.com"=
+,false,,"ar,iw",,,,,,,,"/maps/complete","http://pagead2.googlesyndication=
+.com/pagead/imgad?id\x3dCMKp3NaV5_mE1AEQEBgQMgieroCd6vHEKA",,,false,false=
+,,false,5000,,,,"SS","en,fr,ja",,,,,,,true,,,false,,,true,,,,,"","1",,fal=
+se,false,,false,,,,"AU,BE,FR,NZ,US",,,false,true,500,"http://chart.apis.g=
+oogle.com/chart?cht\x3dqr\x26chs\x3d80x80\x26chld\x3d|0\x26chl\x3d",,,,tr=
+ue,,,,,false,,,false,false,true,,,true,,,,,,,false,10,,true,true,,,false,=
+30,"infowindow_v1","",false,true,22,'http://khm.google.com/vt/lbw/lyrs\x3=
+dm\x26hl\x3den\x26src\x3dapi\x26','http://khm.google.com/vt/lbw/lyrs\x3ds=
+\x26hl\x3den\x26src\x3dapi\x26','http://khm.google.com/vt/lbw/lyrs\x3dy\x=
+26hl\x3den\x26src\x3dapi\x26','http://khm.google.com/vt/lbw/lyrs\x3dp\x26=
+hl\x3den\x26src\x3dapi\x26',,,false,"US,AU,NZ,FR,DK,MX,BE,CA,DE,GB,IE,PR,=
+PT,RU,SG,JM,HK,TW,MY,TH,AT,CZ,CN,IN,KR",,,"windows-ie,windows-firefox,win=
+dows-chrome,macos-safari,macos-firefox",true,false,20000,600,30,,,,,,fals=
+e,false,,,"maps.google.com",,,true,true,"",true,true,false,,true,"4:http:=
+//gt%1$d.google.com/mt?v\x3dgwm.fresh\x26","4:http://gt%1$d.google.com/mt=
+?v\x3dgwh.fresh\x26",true,false,false,,0.25,,"107485602240773805043.00045=
+61b22ebdc3750300",false,,,"/ig/ifr",false,,,true,,8,,true,true,,false,"ht=
+tps://cbks0.google.com",false,true,,,,false,,false,,,,,,,true,false,,,tru=
+e,true,false,true,,,true,"http://mt0.google.com/vt/ft",false,,"http://cha=
+rt.apis.google.com/chart",false,,false,1,,,'0.25',false,false,,,,false,fa=
+lse,2,160,true,true,false,false,false,true,true,false,false,false,,45,tru=
+e,true,false,true,true,false,true,false,false,false,false,,false,false,fa=
+lse,false,false,false,false,false,true,false,false,false,false,false,fals=
+e,false,true,false ];var _mHost =3D "http://maps.google.com";var _mUri =
+=3D "/maps";var _mDomain =3D "google.com";var _mStaticPath =3D =
+"http://maps.gstatic.com/intl/en_us/mapfiles/";var _mRelativeStaticPath =
+=3D "/intl/en_us/mapfiles/";var _mJavascriptVersion =3D G_API_VERSION =
+=3D "164e";var _mTermsUrl =3D =
+"http://www.google.com/intl/en_us/help/terms_maps.html";var =
+_mLocalSearchUrl =3D =
+"http://www.google.com/uds/solutions/localsearch/gmlocalsearch.js";var =
+_mHL =3D "en";var _mGL =3D "us";var _mTrafficEnableApi =3D true;var =
+_mTrafficTileServerUrls =3D =
+['http://mt0.google.com/mapstt','http://mt1.google.com/mapstt','http://mt=
+2.google.com/mapstt','http://mt3.google.com/mapstt'];var =
+_mCityblockLatestFlashUrl =3D =
+"http://maps.google.com/local_url?q=3Dhttp://www.adobe.com/shockwave/down=
+load/download.cgi%3FP1_Prod_Version%3DShockwaveFlash&amp;dq=3D&amp;file=3D=
+api&amp;v=3D2&amp;key=3DABQIAAAARbaETUML5b3AmzNLfHLwuRQ2323nXfRNoyU8Rs6UZ=
+DRt4Y4BtxSJvG65QcFP-EP4qVe_XFitJCgmqw&amp;s=3DANYYN7manSNIV_th6k0SFvGB4jz=
+36is1Gg";var _mCityblockFrogLogUsage =3D false;var =
+_mCityblockInfowindowLogUsage =3D false;var =
+_mCityblockDrivingDirectionsLogUsage =3Dfalse;var =
+_mCityblockPrintwindowLogUsage =3Dfalse;var =
+_mCityblockPrintwindowImpressionLogUsage =3Dfalse;var _mCityblockUseSsl =
+=3D false;var _mAddressBookUrl =3D =
+"/maps?file\x3dapi\x26v\x3d2\x26key\x3dABQIAAAARbaETUML5b3AmzNLfHLwuRQ232=
+3nXfRNoyU8Rs6UZDRt4Y4BtxSJvG65QcFP-EP4qVe_XFitJCgmqw\x26ie\x3dUTF8\x26hl\=
+x3den\x26sidr\x3d1\x26oi\x3dsl_menu_edit";var _mWizActions =3D =
+{hyphenSep: 1,breakSep: 2,dir: 3,searchNear: 6,savePlace: 9};var =
+_mIGoogleUseXSS =3D false;var _mIGoogleEt =3D "FmaZOjJZ";var =
+_mIGoogleServerTrustedUrl =3D "";var _mMMEnablePanelTab =3D true;var =
+_mIdcRouterPath =3D "/maps/mpl/router";var _mIdcRelayPath =3D =
+"/maps/mpl/relay";var _mIGoogleServerUntrustedUrl =3D =
+"http://maps.gmodules.com";var _mMplGGeoXml =3D 100;var _mMplGPoly =3D =
+100;var _mMplMapViews =3D 100;var _mMplGeocoding =3D 100;var =
+_mMplDirections =3D 100;var _mMplEnableGoogleLinks =3D true;var =
+_mMMEnableAddContent =3D true;var _mMSEnablePublicView =3D true;var =
+_mMSSurveyUrl =3D "";var _mMMLogPanelLoad =3D true;var _mSatelliteToken =
+=3D "fzwq2nXgQ426N8B00w773eFc3WZqxYyvRN2v7g";var _mMapCopy =3D "Map data =
+\x26#169;2009 ";var _mSatelliteCopy =3D "Imagery \x26#169;2009 ";var =
+_mGoogleCopy =3D "\x26#169;2009 Google";var _mPreferMetric =3D false;var =
+_mMapPrintUrl =3D 'http://www.google.com/mapprint';var _mSvgForced =3D =
+true;var _mLogPanZoomClks =3D false;var _mSXBmwAssistUrl =3D '';var =
+_mSXCarEnabled =3D true;var _mSXServices =3D {};var _mSXPhoneEnabled =3D =
+true;var _mSXQRCodeEnabled =3D false;var _mLyrcItems =3D =
+[{label:"12102",layer_id:"com.panoramio.all"},{label:"12103",layer_id:"co=
+m.youtube.all"},{label:"12210",layer_id:"org.wikipedia.en"},{label:"12953=
+",layer_id:"com.google.webcams"}];var _mAttrInpNumMap =3D {'hundred': =
+100,'thousand': 1000,'k': 1000,'million': 1000000,'m': =
+1000000,'billion': 1000000000,'b': 1000000000};var _mMSMarker =3D =
+'Placemark';var _mMSLine =3D 'Line';var _mMSPolygon =3D 'Shape';var =
+_mMSImage =3D 'Image';var _mDirectionsDragging =3D true;var =
+_mDirectionsEnableCityblock =3D true;var _mDirectionsEnableApi =3D =
+true;var _mDBM =3D '';var _mAdSenseForMapsEnable =3D "true";var =
+_mAdSenseForMapsFeedUrl =3D =
+"http://pagead2.googlesyndication.com/afmaps/ads";var _mReviewsWidgetUrl =
+=3D =
+"http://www.google.com/reviews/scripts/annotations_bootstrap.js?hl\x3den\=
+x26amp;gl\x3dus";var _mPerTileBase =3D =
+"http://mt0.google.com/vt/pt";function GLoadMapsScript() {if =
+(!GLoadMapsScript.called && GBrowserIsCompatible()) =
+{GLoadMapsScript.called =3D =
+true;tick("d");GScript("http://maps.gstatic.com/intl/en_us/mapfiles/164e/=
+maps2.api/main.js");}}(function() {if (!window.google) window.google =3D =
+{};if (!window.google.maps) window.google.maps =3D {};var ns =3D =
+window.google.maps;ns.BrowserIsCompatible =3D =
+GBrowserIsCompatible;ns.Unload =3D GUnload;})();GLoadMapsScript();var =
+_mObfuscatedGaiaId =3D "113200692770435659719";
+------=_NextPart_000_0000_01CA39C9.7C2E9DC0
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://pagead2.googlesyndication.com/pagead/show_ads.js
+
+(function(){var g=3Dtrue,h=3Dnull,j=3Dfalse,aa=3D(new =
+Date).getTime(),k=3Dfunction(a){var b=3D(new =
+Date).getTime()-aa;b=3D"&dtd=3D"+(b<1000?b:"M");return a+b};var =
+l=3Dthis,ba=3Dfunction(a,b,c){a=3Da.split(".");c=3Dc||l;!(a[0]in =
+c)&&c.execScript&&c.execScript("var "+a[0]);for(var =
+d;a.length&&(d=3Da.shift());)if(!a.length&&b!=3D=3Dundefined)c[d]=3Db;els=
+e c=3Dc[d]?c[d]:(c[d]=3D{})},n=3Dfunction(a){var b=3Dtypeof =
+a;if(b=3D=3D"object")if(a){if(a instanceof Array||!(a instanceof =
+Object)&&Object.prototype.toString.call(a)=3D=3D"[object Array]"||typeof =
+a.length=3D=3D"number"&&typeof a.splice!=3D"undefined"&&typeof =
+a.propertyIsEnumerable!=3D"undefined"&&!a.propertyIsEnumerable("splice"))=
+return"array";=0A=
+if(!(a instanceof =
+Object)&&(Object.prototype.toString.call(a)=3D=3D"[object =
+Function]"||typeof a.call!=3D"undefined"&&typeof =
+a.propertyIsEnumerable!=3D"undefined"&&!a.propertyIsEnumerable("call")))r=
+eturn"function"}else return"null";else if(b=3D=3D"function"&&typeof =
+a.call=3D=3D"undefined")return"object";return b},o=3Dfunction(a){return =
+n(a)=3D=3D"array"},ca=3Dfunction(a){var b=3Dn(a);return =
+b=3D=3D"array"||b=3D=3D"object"&&typeof =
+a.length=3D=3D"number"},p=3Dfunction(a){return typeof =
+a=3D=3D"string"},da=3Dfunction(a){a=3Dn(a);return a=3D=3D"object"||=0A=
+a=3D=3D"array"||a=3D=3D"function"};Math.floor(Math.random()*2147483648).t=
+oString(36);=0A=
+var ea=3Dfunction(a){var =
+b=3Dn(a);if(b=3D=3D"object"||b=3D=3D"array"){if(a.clone)return =
+a.clone.call(a);b=3Db=3D=3D"array"?[]:{};for(var c in =
+a)b[c]=3Dea(a[c]);return b}return a},fa=3Dfunction(a,b){var =
+c=3Da.A;if(arguments.length>2){var =
+d=3DArray.prototype.slice.call(arguments,2);c&&d.unshift.apply(d,c);c=3Dd=
+}b=3Da.C||b;a=3Da.B||a;var e=3Db||l;d=3Dc?function(){var =
+f=3DArray.prototype.slice.call(arguments);f.unshift.apply(f,c);return =
+a.apply(e,f)}:function(){return =
+a.apply(e,arguments)};d.A=3Dc;d.C=3Db;d.B=3Da;return =
+d},ga=3DDate.now||function(){return(new Date).getTime()},=0A=
+q=3Dfunction(a,b,c){ba(a,b,c)};var =
+ha=3Dfunction(a,b,c){if(a.forEach)a.forEach(b,c);else =
+if(Array.forEach)Array.forEach(a,b,c);else for(var =
+d=3Da.length,e=3Dp(a)?a.split(""):a,f=3D0;f<d;f++)f in =
+e&&b.call(c,e[f],f,a)},ia=3Dfunction(a){if(o(a))return =
+a.concat();else{for(var =
+b=3D[],c=3D0,d=3Da.length;c<d;c++)b[c]=3Da[c];return b}};var =
+r=3Dfunction(a,b){this.x=3Da!=3D=3Dundefined?a:0;this.y=3Db!=3D=3Dundefin=
+ed?b:0};r.prototype.clone=3Dfunction(){return new =
+r(this.x,this.y)};r.prototype.toString=3Dfunction(){return"("+this.x+", =
+"+this.y+")"};var =
+s=3Dfunction(a,b){this.width=3Da;this.height=3Db};s.prototype.clone=3Dfun=
+ction(){return new =
+s(this.width,this.height)};s.prototype.toString=3Dfunction(){return"("+th=
+is.width+" x =
+"+this.height+")"};s.prototype.ceil=3Dfunction(){this.width=3DMath.ceil(t=
+his.width);this.height=3DMath.ceil(this.height);return =
+this};s.prototype.floor=3Dfunction(){this.width=3DMath.floor(this.width);=
+this.height=3DMath.floor(this.height);return this};=0A=
+s.prototype.round=3Dfunction(){this.width=3DMath.round(this.width);this.h=
+eight=3DMath.round(this.height);return =
+this};s.prototype.scale=3Dfunction(a){this.width*=3Da;this.height*=3Da;re=
+turn this};var ja=3Dfunction(a,b,c){for(var d in =
+a)b.call(c,a[d],d,a)};var ka=3Dfunction(a){return =
+a.replace(/^[\s\xa0]+|[\s\xa0]+$/g,"")},qa=3Dfunction(a,b){if(b)return =
+a.replace(la,"&amp;").replace(ma,"&lt;").replace(na,"&gt;").replace(oa,"&=
+quot;");else{if(!pa.test(a))return =
+a;if(a.indexOf("&")!=3D-1)a=3Da.replace(la,"&amp;");if(a.indexOf("<")!=3D=
+-1)a=3Da.replace(ma,"&lt;");if(a.indexOf(">")!=3D-1)a=3Da.replace(na,"&gt=
+;");if(a.indexOf('"')!=3D-1)a=3Da.replace(oa,"&quot;");return =
+a}},la=3D/&/g,ma=3D/</g,na=3D/>/g,oa=3D/\"/g,pa=3D/[&<>\"]/,ta=3Dfunction=
+(a){if(u(a,"&"))return"document"in l&&!u(a,"<")?=0A=
+ra(a):sa(a);return a},ra=3Dfunction(a){var =
+b=3Dl.document.createElement("a");b.innerHTML=3Da;b.normalize&&b.normaliz=
+e();a=3Db.firstChild.nodeValue;b.innerHTML=3D"";return =
+a},sa=3Dfunction(a){return =
+a.replace(/&([^;]+);/g,function(b,c){switch(c){case "amp":return"&";case =
+"lt":return"<";case "gt":return">";case =
+"quot":return'"';default:if(c.charAt(0)=3D=3D"#"){c=3DNumber("0"+c.substr=
+(1));if(!isNaN(c))return String.fromCharCode(c)}return =
+b}})},ua=3Dfunction(a,b){for(var c=3Db.length,d=3D0;d<c;d++){var =
+e=3Dc=3D=3D1?b:b.charAt(d);=0A=
+if(a.charAt(0)=3D=3De&&a.charAt(a.length-1)=3D=3De)return =
+a.substring(1,a.length-1)}return a},u=3Dfunction(a,b){return =
+a.indexOf(b)!=3D-1},wa=3Dfunction(a,b){var =
+c=3D0;a=3Dka(String(a)).split(".");b=3Dka(String(b)).split(".");for(var =
+d=3DMath.max(a.length,b.length),e=3D0;c=3D=3D0&&e<d;e++){var =
+f=3Da[e]||"",i=3Db[e]||"",m=3Dnew RegExp("(\\d*)(\\D*)","g"),t=3Dnew =
+RegExp("(\\d*)(\\D*)","g");do{var =
+A=3Dm.exec(f)||["","",""],B=3Dt.exec(i)||["","",""];if(A[0].length=3D=3D0=
+&&B[0].length=3D=3D0)break;c=3DA[1].length=3D=3D0?0:parseInt(A[1],10);var=
+ zb=3DB[1].length=3D=3D=0A=
+0?0:parseInt(B[1],10);c=3Dva(c,zb)||va(A[2].length=3D=3D0,B[2].length=3D=3D=
+0)||va(A[2],B[2])}while(c=3D=3D0)}return =
+c},va=3Dfunction(a,b){if(a<b)return-1;else if(a>b)return 1;return =
+0};ga();var v,xa,w,ya,za,Aa,Ba,Ca,Da,Ea,Fa=3Dfunction(){return =
+l.navigator?l.navigator.userAgent:h},x=3Dfunction(){return =
+l.navigator},Ga=3Dfunction(){Aa=3Dza=3Dya=3Dw=3Dxa=3Dv=3Dj;var =
+a;if(a=3DFa()){var =
+b=3Dx();v=3Da.indexOf("Opera")=3D=3D0;xa=3D!v&&a.indexOf("MSIE")!=3D-1;ya=
+=3D(w=3D!v&&a.indexOf("WebKit")!=3D-1)&&a.indexOf("Mobile")!=3D-1;Aa=3D(z=
+a=3D!v&&!w&&b.product=3D=3D"Gecko")&&b.vendor=3D=3D"Camino"}};Ga();=0A=
+var y=3Dv,z=3Dxa,Ha=3Dza,C=3Dw,Ia=3Dya,Ja=3Dfunction(){var =
+a=3Dx();return =
+a&&a.platform||""},Ka=3DJa(),La=3Dfunction(){Ba=3Du(Ka,"Mac");Ca=3Du(Ka,"=
+Win");Da=3Du(Ka,"Linux");Ea=3D!!x()&&u(x().appVersion||"","X11")};La();=0A=
+var Ma=3DBa,Na=3DCa,Oa=3DDa,Pa=3Dfunction(){var =
+a=3D"",b;if(y&&l.opera){a=3Dl.opera.version;a=3Dtypeof =
+a=3D=3D"function"?a():a}else{if(Ha)b=3D/rv\:([^\);]+)(\)|;)/;else =
+if(z)b=3D/MSIE\s+([^\);]+)(\)|;)/;else =
+if(C)b=3D/WebKit\/(\S+)/;if(b)a=3D(a=3Db.exec(Fa()))?a[1]:""}return =
+a},Qa=3DPa(),Ra=3D{},D=3Dfunction(a){return =
+Ra[a]||(Ra[a]=3Dwa(Qa,a)>=3D0)};var E;var Sa=3Dfunction(a){return =
+p(a)?document.getElementById(a):a},Ta=3DSa,Va=3Dfunction(a,b){ja(b,functi=
+on(c,d){if(d=3D=3D"style")a.style.cssText=3Dc;else =
+if(d=3D=3D"class")a.className=3Dc;else =
+if(d=3D=3D"for")a.htmlFor=3Dc;else if(d in =
+Ua)a.setAttribute(Ua[d],c);else =
+a[d]=3Dc})},Ua=3D{cellpadding:"cellPadding",cellspacing:"cellSpacing",col=
+span:"colSpan",rowspan:"rowSpan",valign:"vAlign",height:"height",width:"w=
+idth",usemap:"useMap",frameborder:"frameBorder",type:"type"},Wa=3Dfunctio=
+n(a){var b=3Da.document;if(C&&!D("500")&&!Ia){if(typeof a.innerHeight=3D=3D=0A=
+"undefined")a=3Dwindow;b=3Da.innerHeight;var =
+c=3Da.document.documentElement.scrollHeight;if(a=3D=3Da.top)if(c<b)b-=3D1=
+5;return new =
+s(a.innerWidth,b)}a=3Db.compatMode=3D=3D"CSS1Compat"&&(!y||y&&D("9.50"))?=
+b.documentElement:b.body;return new =
+s(a.clientWidth,a.clientHeight)},Xa=3Dfunction(a){a=3D!C&&a.compatMode=3D=
+=3D"CSS1Compat"?a.documentElement:a.body;return new =
+r(a.scrollLeft,a.scrollTop)},Za=3Dfunction(){return =
+Ya(document,arguments)},Ya=3Dfunction(a,b){var =
+c=3Db[0],d=3Db[1];if(z&&d&&(d.name||d.type)){c=3D["<",c];d.name&&c.push('=
+ name=3D"',=0A=
+qa(d.name),'"');if(d.type){c.push(' =
+type=3D"',qa(d.type),'"');d=3Dea(d);delete =
+d.type}c.push(">");c=3Dc.join("")}var =
+e=3Da.createElement(c);if(d)if(p(d))e.className=3Dd;else =
+Va(e,d);if(b.length>2){function =
+f(i){if(i)e.appendChild(p(i)?a.createTextNode(i):i)}for(d=3D2;d<b.length;=
+d++){c=3Db[d];ca(c)&&!(da(c)&&c.nodeType>0)?ha($a(c)?ia(c):c,f):f(c)}}ret=
+urn e},ab=3Dfunction(a,b){a.appendChild(b)},bb=3Dfunction(a){return =
+a&&a.parentNode?a.parentNode.removeChild(a):h},cb=3Dfunction(a,b){var =
+c=3Db.parentNode;c&&c.replaceChild(a,=0A=
+b)},db=3DC&&D("522"),eb=3Dfunction(a,b){if(typeof =
+a.contains!=3D"undefined"&&!db&&b.nodeType=3D=3D1)return =
+a=3D=3Db||a.contains(b);if(typeof =
+a.compareDocumentPosition!=3D"undefined")return =
+a=3D=3Db||Boolean(a.compareDocumentPosition(b)&16);for(;b&&a!=3Db;)b=3Db.=
+parentNode;return b=3D=3Da},F=3Dfunction(a){return =
+a.nodeType=3D=3D9?a:a.ownerDocument||a.document},$a=3Dfunction(a){if(a&&t=
+ypeof a.length=3D=3D"number")if(da(a))return typeof =
+a.item=3D=3D"function"||typeof a.item=3D=3D"string";else =
+if(n(a)=3D=3D"function")return typeof a.item=3D=3D"function";return j},=0A=
+G=3Dfunction(a){this.a=3Da||l.document||document};G.prototype.createEleme=
+nt=3Dfunction(a){return =
+this.a.createElement(a)};G.prototype.createTextNode=3Dfunction(a){return =
+this.a.createTextNode(a)};G.prototype.p=3Dfunction(){return =
+this.a.compatMode=3D=3D"CSS1Compat"};G.prototype.o=3Dfunction(){return =
+Xa(this.a)};G.prototype.appendChild=3Dab;G.prototype.removeNode=3Dbb;G.pr=
+ototype.replaceNode=3Dcb;G.prototype.contains=3Deb;function =
+H(a,b){a=3DparseFloat(a);return isNaN(a)||a>1||a<0?b:a}function =
+I(a,b){if(a=3D=3D"true")return g;if(a=3D=3D"false")return j;return =
+b}function J(a,b){var c=3D/^([\w-]+\.)+[\w-]{2,}(\:[0-9]+)?$/;return =
+c.test(a)?a:b};var =
+fb=3D"pagead2.googlesyndication.com",gb=3D"googleads.g.doubleclick.net",h=
+b=3D"pubads.g.doubleclick.net",ib=3D"securepubads.g.doubleclick.net",jb=3D=
+"partner.googleadservices.com",K=3DJ("pagead2.googlesyndication.com",fb),=
+kb=3DJ("googleads.g.doubleclick.net",gb),lb=3DJ("pagead2.googlesyndicatio=
+n.com",fb);J("pubads.g.doubleclick.net",hb);J("partner.googleadservices.c=
+om",jb);J("securepubads.g.doubleclick.net",ib);function L(a){return =
+typeof =
+encodeURIComponent=3D=3D"function"?encodeURIComponent(a):escape(a)}functi=
+on mb(a,b,c){var =
+d=3Ddocument.createElement("script");d.type=3D"text/javascript";if(b)d.on=
+load=3Db;if(c)d.id=3Dc;d.src=3Da;var =
+e=3Ddocument.getElementsByTagName("head")[0];if(!e)return =
+j;window.setTimeout(function(){e.appendChild(d)},0);return g}function =
+nb(a,b){a.google_image_requests||(a.google_image_requests=3D[]);var =
+c=3Dnew Image;c.src=3Db;a.google_image_requests.push(c)}=0A=
+function ob(a){if(a in pb)return pb[a];return =
+pb[a]=3Dnavigator.userAgent.toLowerCase().indexOf(a)!=3D-1}var pb=3D{};=0A=
+function qb(){if(navigator.plugins&&navigator.mimeTypes.length){var =
+a=3Dnavigator.plugins["Shockwave Flash"];if(a&&a.description)return =
+a.description.replace(/([a-zA-Z]|\s)+/,"").replace(/(\s)+r/,".")}else =
+if(navigator.userAgent&&navigator.userAgent.indexOf("Windows =
+CE")>=3D0){a=3D3;for(var b=3D1;b;)try{b=3Dnew =
+ActiveXObject("ShockwaveFlash.ShockwaveFlash."+(a+1));a++}catch(c){b=3Dh}=
+return a.toString()}else if(ob("msie")&&!window.opera){b=3Dh;try{b=3Dnew =
+ActiveXObject("ShockwaveFlash.ShockwaveFlash.7")}catch(d){a=3D=0A=
+0;try{b=3Dnew =
+ActiveXObject("ShockwaveFlash.ShockwaveFlash.6");a=3D6;b.AllowScriptAcces=
+s=3D"always"}catch(e){if(a=3D=3D6)return a.toString()}try{b=3Dnew =
+ActiveXObject("ShockwaveFlash.ShockwaveFlash")}catch(f){}}if(b){a=3Db.Get=
+Variable("$version").split(" ")[1];return =
+a.replace(/,/g,".")}}return"0"}function M(a){var =
+b=3Da.google_ad_format;if(b)return b.indexOf("_0ads")>0;return =
+a.google_ad_output!=3D"html"&&a.google_num_radlinks>0}function =
+N(a){return!!a&&a.indexOf("_sdo")!=3D-1}=0A=
+function O(a,b){var =
+c=3DMath.random();if(c<b){b=3DMath.floor(c/b*a.length);return =
+a[b]}return""}=0A=
+var rb=3Dfunction(a){a.u_tz=3D-(new =
+Date).getTimezoneOffset();a.u_his=3Dwindow.history.length;a.u_java=3Dnavi=
+gator.javaEnabled();if(window.screen){a.u_h=3Dwindow.screen.height;a.u_w=3D=
+window.screen.width;a.u_ah=3Dwindow.screen.availHeight;a.u_aw=3Dwindow.sc=
+reen.availWidth;a.u_cd=3Dwindow.screen.colorDepth}if(navigator.plugins)a.=
+u_nplug=3Dnavigator.plugins.length;if(navigator.mimeTypes)a.u_nmime=3Dnav=
+igator.mimeTypes.length},sb=3Dfunction(a){if(a.body)try{return =
+Wa(window)}catch(b){return new s(-12245933,-12245933)}else return new =
+s(-1,=0A=
+-1)};var =
+tb=3D{google_ad_channel:"channel",google_ad_host:"host",google_ad_host_ch=
+annel:"h_ch",google_ad_host_tier_id:"ht_id",google_ad_section:"region",go=
+ogle_ad_type:"ad_type",google_adtest:"adtest",google_allow_expandable_ads=
+:"ea",google_alternate_ad_url:"alternate_ad_url",google_alternate_color:"=
+alt_color",google_bid:"bid",google_city:"gcs",google_color_bg:"color_bg",=
+google_color_border:"color_border",google_color_line:"color_line",google_=
+color_link:"color_link",google_color_text:"color_text",google_color_url:"=
+color_url",=0A=
+google_contents:"contents",google_country:"gl",google_cust_age:"cust_age"=
+,google_cust_ch:"cust_ch",google_cust_gender:"cust_gender",google_cust_id=
+:"cust_id",google_cust_interests:"cust_interests",google_cust_job:"cust_j=
+ob",google_cust_l:"cust_l",google_cust_lh:"cust_lh",google_cust_u_url:"cu=
+st_u_url",google_disable_video_autoplay:"disable_video_autoplay",google_e=
+d:"ed",google_encoding:"oe",google_feedback:"feedback_link",google_flash_=
+version:"flash",google_font_face:"f",google_font_size:"fs",google_hints:"=
+hints",=0A=
+google_kw:"kw",google_kw_type:"kw_type",google_language:"hl",google_page_=
+url:"url",google_referrer_url:"ref",google_region:"gr",google_reuse_color=
+s:"reuse_colors",google_safe:"adsafe",google_tag_info:"gut",google_target=
+ing:"targeting",google_ui_features:"ui",google_ui_version:"uiv",google_vi=
+deo_doc_id:"video_doc_id",google_video_product_type:"video_product_type"}=
+,ub=3D{google_ad_client:"client",google_ad_format:"format",google_ad_outp=
+ut:"output",google_ad_callback:"callback",google_ad_height:"h",google_ad_=
+override:"google_ad_override",=0A=
+google_ad_slot:"slotname",google_ad_width:"w",google_ctr_threshold:"ctr_t=
+",google_image_size:"image_size",google_last_modified_time:"lmt",google_m=
+ax_num_ads:"num_ads",google_max_radlink_len:"max_radlink_len",google_num_=
+radlinks:"num_radlinks",google_num_radlinks_per_unit:"num_radlinks_per_un=
+it",google_only_ads_with_video:"only_ads_with_video",google_page_location=
+:"loc",google_rl_dest_url:"rl_dest_url",google_rl_filtering:"rl_filtering=
+",google_rl_mode:"rl_mode",google_rt:"rt",google_skip:"skip"},vb=3D=0A=
+{google_only_pyv_ads:"pyv",google_with_pyv_ads:"withpyv"};function =
+wb(a,b){try{return a.top.document.URL=3D=3Db.URL}catch(c){}return =
+j}function =
+xb(a,b,c,d){c=3Dc||a.google_ad_width;d=3Dd||a.google_ad_height;if(wb(a,b)=
+)return j;var e=3Db.documentElement;if(c&&d){var =
+f=3D1,i=3D1;if(a.innerHeight){f=3Da.innerWidth;i=3Da.innerHeight}else =
+if(e&&e.clientHeight){f=3De.clientWidth;i=3De.clientHeight}else =
+if(b.body){f=3Db.body.clientWidth;i=3Db.body.clientHeight}if(i>2*d||f>2*c=
+)return j}return g}function yb(a,b){for(var c in b)a["google_"+c]=3Db[c]}=0A=
+function Ab(a,b){if(!b)return a.URL;return a.referrer}function =
+Bb(a,b){if(!b&&a.google_referrer_url=3D=3Dh)return"0";else =
+if(b&&a.google_referrer_url=3D=3Dh)return"1";else =
+if(!b&&a.google_referrer_url!=3Dh)return"2";else =
+if(b&&a.google_referrer_url!=3Dh)return"3";return"4"}function =
+Cb(a,b,c,d){a.page_url=3DAb(c,d);a.page_location=3Dh}function =
+Db(a,b,c,d){a.page_url=3Db.google_page_url;a.page_location=3DAb(c,d)||"EM=
+PTY"}=0A=
+function Eb(a,b){var =
+c=3D{},d=3Dxb(a,b,a.google_ad_width,a.google_ad_height);c.iframing=3DBb(a=
+,d);a.google_page_url?Db(c,a,b,d):Cb(c,a,b,d);c.last_modified_time=3Db.UR=
+L=3D=3Dc.page_url?Date.parse(b.lastModified)/1000:h;c.referrer_url=3Dd?a.=
+google_referrer_url:a.google_page_url&&a.google_referrer_url?a.google_ref=
+errer_url:b.referrer;return c}function Fb(a){var =
+b=3D{},c=3Da.URL.substring(a.URL.lastIndexOf("http"));b.iframing=3Dh;b.pa=
+ge_url=3Dc;b.page_location=3Da.URL;b.last_modified_time=3Dh;b.referrer_ur=
+l=3Dc;return b}=0A=
+function Gb(a,b){b=3DHb(a,b);yb(a,b)}function Hb(a,b){return =
+a=3Da.google_page_url=3D=3Dh&&Ib[b.domain]?Fb(b):Eb(a,b)}var =
+Ib=3D{};Ib["ad.yieldmanager.com"]=3Dg;var =
+Jb=3Ddocument,Kb=3DI("true",j),Lb=3DI("true",j),Mb=3DI("false",j);I("fals=
+e",j);var P=3Dwindow;var =
+Nb=3Dfunction(a,b,c){b=3Dfa(b,l,a);a=3Dwindow.onerror;window.onerror=3Db;=
+try{c()}catch(d){c=3Dd.toString();var =
+e=3D"";if(d.fileName)e=3Dd.fileName;var =
+f=3D-1;if(d.lineNumber)f=3Dd.lineNumber;b=3Db(c,e,f);if(!b)throw =
+d;}window.onerror=3Da};q("google_protectAndRun",Nb);=0A=
+var Pb=3Dfunction(a,b,c,d){if(Math.random()<0.01){var =
+e=3DJb;a=3D["http://",lb,"/pagead/gen_204","?id=3Djserror","&jscb=3D",Kb?=
+1:0,"&jscd=3D",Lb?1:0,"&context=3D",L(a),"&msg=3D",L(b),"&file=3D",L(c),"=
+&line=3D",L(d.toString()),"&url=3D",L(e.URL.substring(0,512)),"&ref=3D",L=
+(e.referrer.substring(0,512))];a.push(Ob());nb(P,a.join(""))}return!Mb};q=
+("google_handleError",Pb);=0A=
+var Rb=3Dfunction(a){Qb|=3Da},Qb=3D0,Ob=3Dfunction(){var =
+a=3D["&client=3D",L(P.google_ad_client),"&format=3D",L(P.google_ad_format=
+),"&slotname=3D",L(P.google_ad_slot),"&output=3D",L(P.google_ad_output),"=
+&ad_type=3D",L(P.google_ad_type)];return a.join("")};var =
+Q=3D"",Ub=3Dfunction(){if(window.google_ad_frameborder=3D=3Dh)window.goog=
+le_ad_frameborder=3D0;if(window.google_ad_output=3D=3Dh)window.google_ad_=
+output=3D"html";if(N(window.google_ad_format)){var =
+a=3Dwindow.google_ad_format.match(/^(\d+)x(\d+)_.*/);if(a){window.google_=
+ad_width=3DparseInt(a[1],10);window.google_ad_height=3DparseInt(a[2],10);=
+window.google_ad_output=3D"html"}}window.google_ad_format=3DSb(window.goo=
+gle_ad_format,window.google_ad_output,window.google_ad_width,window.googl=
+e_ad_height,window.google_ad_slot,=0A=
+!!window.google_override_format);Q=3Dwindow.google_ad_client||"";window.g=
+oogle_ad_client=3DTb(window.google_ad_format,window.google_ad_client);Gb(=
+window,document);if(window.google_num_slots_by_channel=3D=3Dh)window.goog=
+le_num_slots_by_channel=3D{};if(window.google_viewed_host_channels=3D=3Dh=
+)window.google_viewed_host_channels=3D{};if(window.google_num_slots_by_cl=
+ient=3D=3Dh)window.google_num_slots_by_client=3D{};if(window.google_prev_=
+ad_formats_by_region=3D=3Dh)window.google_prev_ad_formats_by_region=3D{};=
+if(window.google_prev_ad_slotnames_by_region=3D=3D=0A=
+h)window.google_prev_ad_slotnames_by_region=3D{};if(window.google_correla=
+tor=3D=3Dh)window.google_correlator=3D(new =
+Date).getTime();if(window.google_adslot_loaded=3D=3Dh)window.google_adslo=
+t_loaded=3D{};if(window.google_adContentsBySlot=3D=3Dh)window.google_adCo=
+ntentsBySlot=3D{};if(window.google_flash_version=3D=3Dh)window.google_fla=
+sh_version=3Dqb();if(window.google_new_domain_checked=3D=3Dh)window.googl=
+e_new_domain_checked=3D0;if(window.google_new_domain_enabled=3D=3Dh)windo=
+w.google_new_domain_enabled=3D0;if(!window.google_num_ad_slots)window.goo=
+gle_num_ad_slots=3D=0A=
+0;if(!window.google_num_0ad_slots)window.google_num_0ad_slots=3D0;if(!win=
+dow.google_num_sdo_slots)window.google_num_sdo_slots=3D0;window.google_ad=
+_section=3Dwindow.google_ad_section||window.google_ad_region||"";window.g=
+oogle_country=3Dwindow.google_country||window.google_gl||"";a=3D(new =
+Date).getTime();if(o(window.google_color_bg))window.google_color_bg=3DR(w=
+indow.google_color_bg,a);if(o(window.google_color_text))window.google_col=
+or_text=3DR(window.google_color_text,a);if(o(window.google_color_link))wi=
+ndow.google_color_link=3D=0A=
+R(window.google_color_link,a);if(o(window.google_color_url))window.google=
+_color_url=3DR(window.google_color_url,a);if(o(window.google_color_border=
+))window.google_color_border=3DR(window.google_color_border,a);if(o(windo=
+w.google_color_line))window.google_color_line=3DR(window.google_color_lin=
+e,a)},Vb=3Dfunction(a){var b;for(b in tb)a[b]=3Dh;for(b in =
+ub)a[b]=3Dh;for(b in =
+vb)a[b]=3Dh;a.google_container_id=3Dh;a.google_eids=3Dh;a.google_ad_regio=
+n=3Dh;a.google_gl=3Dh},R=3Dfunction(a,b){Rb(2);return =
+a[b%a.length]},Tb=3Dfunction(a,=0A=
+b){if(!b)return"";b=3Db.toLowerCase();return =
+b=3DN(a)?Wb(b):Xb(b)},Xb=3Dfunction(a){if(a&&a.substring(0,3)!=3D"ca-")a=3D=
+"ca-"+a;return =
+a},Wb=3Dfunction(a){if(a&&a.substring(0,9)!=3D"dist-aff-")a=3D"dist-aff-"=
++a;return =
+a},Sb=3Dfunction(a,b,c,d,e,f){if(!a&&b=3D=3D"html")a=3Dc+"x"+d;return =
+a=3DYb(a,e,f)?a.toLowerCase():""},Yb=3Dfunction(a,b,c){if(!a)return =
+j;if(!b)return g;return c};var S=3Ddocument,T=3Dnavigator,U=3Dwindow;=0A=
+function Zb(){var a=3DS.cookie,b=3DMath.round((new =
+Date).getTime()/1000),c=3DU.google_analytics_domain_name;c=3Dtypeof =
+c=3D=3D"undefined"?$b("auto"):$b(c);var =
+d=3Da.indexOf("__utma=3D"+c+".")>-1,e=3Da.indexOf("__utmb=3D"+c)>-1,f=3Da=
+.indexOf("__utmc=3D"+c)>-1,i=3D{},m=3D!!U&&!!U.gaGlobal;if(d){a=3Da.split=
+("__utma=3D"+c+".")[1].split(";")[0].split(".");i.sid=3De&&f?a[3]+"":m&&U=
+.gaGlobal.sid?U.gaGlobal.sid:b+"";i.vid=3Da[0]+"."+a[1];i.from_cookie=3Dg=
+}else{i.sid=3Dm&&U.gaGlobal.sid?U.gaGlobal.sid:b+"";i.vid=3Dm&&U.gaGlobal=
+.vid?U.gaGlobal.vid:=0A=
+(Math.round(Math.random()*2147483647)^ac()&2147483647)+"."+b;i.from_cooki=
+e=3Dj}i.dh=3Dc;i.hid=3Dm&&U.gaGlobal.hid?U.gaGlobal.hid:Math.round(Math.r=
+andom()*2147483647);return U.gaGlobal=3Di}=0A=
+function ac(){var =
+a=3DS.cookie?S.cookie:"",b=3DU.history.length,c,d=3D[T.appName,T.version,=
+T.language?T.language:T.browserLanguage,T.platform,T.userAgent,T.javaEnab=
+led()?1:0].join("");if(U.screen)d+=3DU.screen.width+"x"+U.screen.height+U=
+.screen.colorDepth;else =
+if(U.java){c=3Djava.awt.Toolkit.getDefaultToolkit().getScreenSize();d+=3D=
+c.screen.width+"x"+c.screen.height}d+=3Da;d+=3DS.referrer?S.referrer:"";f=
+or(a=3Dd.length;b>0;)d+=3Db--^a++;return bc(d)}=0A=
+function bc(a){var =
+b=3D1,c=3D0,d;if(!(a=3D=3Dundefined||a=3D=3D"")){b=3D0;for(d=3Da.length-1=
+;d>=3D0;d--){c=3Da.charCodeAt(d);b=3D(b<<6&268435455)+c+(c<<14);c=3Db&266=
+338304;b=3Dc!=3D0?b^c>>21:b}}return b}function =
+$b(a){if(!a||a=3D=3D""||a=3D=3D"none")return =
+1;if("auto"=3D=3Da){a=3DS.domain;if("www."=3D=3Da.substring(0,4))a=3Da.su=
+bstring(4,a.length)}return bc(a.toLowerCase())};var =
+cc=3D{google:1,googlegroups:1,gmail:1,googlemail:1,googleimages:1,googlep=
+rint:1};function =
+dc(a){a=3Da.google_page_location||a.google_page_url;if(!a)return =
+j;a=3Da.toString();if(a.indexOf("http://")=3D=3D0)a=3Da.substring(7,a.len=
+gth);else =
+if(a.indexOf("https://")=3D=3D0)a=3Da.substring(8,a.length);var =
+b=3Da.indexOf("/");if(b=3D=3D-1)b=3Da.length;a=3Da.substring(0,b);a=3Da.s=
+plit(".");b=3Dj;if(a.length>=3D3)b=3Da[a.length-3]in =
+cc;if(a.length>=3D2)b=3Db||a[a.length-2]in cc;return b}=0A=
+function ec(a,b,c){if(dc(a)){a.google_new_domain_checked=3D1;return =
+j}if(a.google_new_domain_checked=3D=3D0){var =
+d=3DMath.random();if(d<=3Dc){c=3D"http://"+kb+"/pagead/test_domain.js";d=3D=
+"script";b.write("<"+d+' =
+src=3D"'+c+'"></'+d+">");a.google_new_domain_checked=3D1;return =
+g}}return j}function =
+fc(a){if(!dc(a)&&a.google_new_domain_enabled=3D=3D1)return"http://"+kb;re=
+turn"http://"+lb};document.URL&&(document.URL.indexOf("?google_debug")>0|=
+|document.URL.indexOf("&google_debug")>0);var =
+V=3Dfunction(a){this.z=3Da;this.j=3D[];this.s=3Dthis.i=3D0;this.e=3D[];th=
+is.q=3Dj;this.k=3Dthis.l=3D""};V.prototype.v=3Dfunction(a,b){var =
+c=3Dthis.z[b],d=3Dthis.j;this.z[b]=3Dfunction(e){if(e&&e.length>0){var =
+f=3De.length>1?e[1].url:h;d.push([a,ta(e[0].url),f])}c(e)}};V.prototype.u=
+=3Dfunction(){this.i++};V.prototype.r=3Dfunction(){if(!this.q){mb("http:/=
+/"+K+"/pagead/osd.js");this.q=3Dg}};=0A=
+V.prototype.m=3Dfunction(a){if(this.i>0)for(var =
+b=3Ddocument.getElementsByTagName("iframe"),c=3D0;c<b.length;c++)b.item(c=
+).name=3D=3D"google_ads_frame"&&a(b.item(c),b.item(c).src)};=0A=
+V.prototype.n=3Dfunction(a){var b=3Dthis.j;if(b.length>0)for(var =
+c=3Ddocument.getElementsByTagName("a"),d=3Dfunction(A,B){return =
+A.innerHTML.indexOf(B)>0},e=3D0;e<c.length;e++)for(var =
+f=3D0;f<b.length;f++)if(c.item(e).href=3D=3Db[f][1]){var =
+i=3Dc.item(e).parentNode;if(b[f][2])for(var =
+m=3Di,t=3D0;t<4;t++){if(d(m,b[f][2])){i=3Dm;break}m=3Dm.parentNode}a(i,b[=
+f][0]);b.splice(f,1);break}};V.prototype.f=3Dfunction(a){this.n(a);this.m=
+(a)};V.prototype.w=3Dfunction(a,b,c){this.s=3Da;this.l=3Db;this.k=3Dc};V.=
+prototype.c=3Dfunction(){return this.s};=0A=
+V.prototype.b=3Dfunction(){return =
+this.l};V.prototype.g=3Dfunction(){return =
+this.k};V.prototype.h=3Dfunction(){return =
+this.j.length+this.i};V.prototype.d=3Dfunction(a){this.e=3Da};V.prototype=
+.t=3Dfunction(a,b){if(this.e.length>0){for(var =
+c=3D0;c<this.e.length;c++)if(this.e[c]=3D=3Da)if(a=3D=3D"js")this.v(b,"go=
+ogle_ad_request_done");else a=3D=3D"html"&&this.u();this.r()}};var =
+gc=3Dfunction(){window.__google_ad_urls||(window.__google_ad_urls=3Dnew =
+V(window));return window.__google_ad_urls};=0A=
+q("Goog_AdSense_getAdAdapterInstance",gc);q("Goog_AdSense_OsdAdapter",V);=
+q("Goog_AdSense_OsdAdapter.prototype.numBlocks",V.prototype.h);q("Goog_Ad=
+Sense_OsdAdapter.prototype.findBlocks",V.prototype.f);q("Goog_AdSense_Osd=
+Adapter.prototype.getOsdMode",V.prototype.c);q("Goog_AdSense_OsdAdapter.p=
+rototype.getEid",V.prototype.b);q("Goog_AdSense_OsdAdapter.prototype.getC=
+orrelator",V.prototype.g);var =
+hc,ic,jc,kc,lc,mc,nc=3Dfunction(){mc=3Dlc=3Dkc=3Djc=3Dic=3Dhc=3Dj;var =
+a=3DFa();if(a)if(a.indexOf("Firefox")!=3D-1)hc=3Dg;else =
+if(a.indexOf("Camino")!=3D-1)ic=3Dg;else =
+if(a.indexOf("iPhone")!=3D-1||a.indexOf("iPod")!=3D-1)jc=3Dg;else =
+if(a.indexOf("Android")!=3D-1)kc=3Dg;else =
+if(a.indexOf("Chrome")!=3D-1)lc=3Dg;else =
+if(a.indexOf("Safari")!=3D-1)mc=3Dg};nc();var oc=3Dfunction(a,b){var =
+c=3DF(a);if(c.defaultView&&c.defaultView.getComputedStyle)if(a=3Dc.defaul=
+tView.getComputedStyle(a,""))return a[b];return =
+h},W=3Dfunction(a,b){return =
+oc(a,b)||(a.currentStyle?a.currentStyle[b]:h)||a.style[b]},pc=3Dfunction(=
+a){a=3Da?a.nodeType=3D=3D9?a:F(a):document;if(z&&!(a?new =
+G(F(a)):E||(E=3Dnew G)).p())return a.body;return =
+a.documentElement},qc=3Dfunction(a){var =
+b=3Da.getBoundingClientRect();if(z){a=3Da.ownerDocument;b.left-=3Da.docum=
+entElement.clientLeft+a.body.clientLeft;b.top-=3Da.documentElement.client=
+Top+=0A=
+a.body.clientTop}return b},rc=3Dfunction(a){if(z)return =
+a.offsetParent;var =
+b=3DF(a),c=3DW(a,"position"),d=3Dc=3D=3D"fixed"||c=3D=3D"absolute";for(a=3D=
+a.parentNode;a&&a!=3Db;a=3Da.parentNode){c=3DW(a,"position");d=3Dd&&c=3D=3D=
+"static"&&a!=3Db.documentElement&&a!=3Db.body;if(!d&&(a.scrollWidth>a.cli=
+entWidth||a.scrollHeight>a.clientHeight||c=3D=3D"fixed"||c=3D=3D"absolute=
+"))return a}return h},sc=3Dfunction(a){var =
+b,c=3DF(a),d=3DW(a,"position"),e=3DHa&&c.getBoxObjectFor&&!a.getBoundingC=
+lientRect&&d=3D=3D"absolute"&&(b=3Dc.getBoxObjectFor(a))&&(b.screenX<0||=0A=
+b.screenY<0),f=3Dnew r(0,0),i=3Dpc(c);if(a=3D=3Di)return =
+f;if(a.getBoundingClientRect){b=3Dqc(a);a=3D(c?new G(F(c)):E||(E=3Dnew =
+G)).o();f.x=3Db.left+a.x;f.y=3Db.top+a.y}else =
+if(c.getBoxObjectFor&&!e){b=3Dc.getBoxObjectFor(a);a=3Dc.getBoxObjectFor(=
+i);f.x=3Db.screenX-a.screenX;f.y=3Db.screenY-a.screenY}else{b=3Da;do{f.x+=
+=3Db.offsetLeft;f.y+=3Db.offsetTop;if(b!=3Da){f.x+=3Db.clientLeft||0;f.y+=
+=3Db.clientTop||0}if(C&&W(b,"position")=3D=3D"fixed"){f.x+=3Dc.body.scrol=
+lLeft;f.y+=3Dc.body.scrollTop;break}b=3Db.offsetParent}while(b&&b!=3Da);i=
+f(y||C&&d=3D=3D"absolute")f.y-=3D=0A=
+c.body.offsetTop;for(b=3Da;(b=3Drc(b))&&b!=3Dc.body&&b!=3Di;){f.x-=3Db.sc=
+rollLeft;if(!y||b.tagName!=3D"TR")f.y-=3Db.scrollTop}}return =
+f},tc=3Dfunction(a,b,c,d){if(/^\d+px?$/.test(b))return =
+parseInt(b,10);else{var =
+e=3Da.style[c],f=3Da.runtimeStyle[c];a.runtimeStyle[c]=3Da.currentStyle[c=
+];a.style[c]=3Db;b=3Da.style[d];a.style[c]=3De;a.runtimeStyle[c]=3Df;retu=
+rn b}},uc=3Dfunction(a){var =
+b=3DF(a),c=3D"";if(b.createTextRange){c=3Db.body.createTextRange();c.move=
+ToElementText(a);c=3Dc.queryCommandValue("FontName")}if(!c){c=3DW(a,"font=
+Family");if(y&&=0A=
+Oa)c=3Dc.replace(/ =
+\[[^\]]*\]/,"")}a=3Dc.split(",");if(a.length>1)c=3Da[0];return =
+ua(c,"\"'")},vc=3D/[^\d]+$/,wc=3Dfunction(a){return(a=3Da.match(vc))&&a[0=
+]||h},xc=3D{cm:1,"in":1,mm:1,pc:1,pt:1},yc=3D{em:1,ex:1},zc=3Dfunction(a)=
+{var b=3DW(a,"fontSize"),c=3Dwc(b);if(b&&"px"=3D=3Dc)return =
+parseInt(b,10);if(z)if(c in xc)return tc(a,b,"left","pixelLeft");else =
+if(a.parentNode&&a.parentNode.nodeType=3D=3D1&&c in =
+yc){a=3Da.parentNode;c=3DW(a,"fontSize");return =
+tc(a,b=3D=3Dc?"1em":b,"left","pixelLeft")}c=3DZa("span",{style:"visibilit=
+y:hidden;position:absolute;line-height:0;padding:0;margin:0;border:0;heig=
+ht:1em;"});=0A=
+ab(a,c);b=3Dc.offsetHeight;bb(c);return b};var X=3D{};function =
+Ac(a){if(a=3D=3D1)return g;return!X[a]}function =
+Y(a,b){if(a)if(b=3D=3D1)if(X[b])X[b]+=3D","+a;else X[b]=3Da;else =
+X[b]=3Da}function Bc(){var a=3D[];for(var b in X)a.push(X[b]);return =
+a.join(",")}function Cc(a,b){if(a&&a instanceof Array)for(var =
+c=3D0;c<a.length;c++)a[c]&&typeof a[c]=3D=3D"string"&&Y(a[c],b)}var =
+Z=3Dj;=0A=
+function Dc(a,b){var =
+c=3D"script";Z=3DEc(a,b);if(!Z)a.google_allow_expandable_ads=3Dj;var =
+d=3D!Fc();Z&&d&&b.write("<"+c+' =
+src=3D"http://'+K+'/pagead/expansion_embed.js"></'+c+">");a=3Dec(a,b,H("1=
+",0.01));(d=3Dd||a)&&ob("msie")&&!window.opera?b.write("<"+c+' =
+src=3D"http://'+K+'/pagead/render_ads.js"></'+c+">"):b.write("<"+c+'>goog=
+le_protectAndRun("ads_core.google_render_ad", google_handleError, =
+google_render_ad);</'+c+">")}function $(a){return a!=3Dh?'"'+a+'"':'""'}=0A=
+function Gc(a){var b=3D"google_unique_id";if(a[b])++a[b];else =
+a[b]=3D1;return a[b]}var Hc=3Dfunction(a,b){var =
+c=3Db.slice(-1);c=3Dc=3D=3D"?"||c=3D=3D"#"?"":"&";b=3D[b];for(var d in =
+a){var e=3Da[d];if(e||e=3D=3D=3D0||e=3D=3D=3Dj){if(typeof =
+e=3D=3D"boolean")e=3De?1:0;b.push(c,d,"=3D",L(e));c=3D"&"}}return =
+b.join("")};function Ic(){var =
+a=3Dz&&D("6"),b=3DHa&&D("1.8.1"),c=3DC&&D("525");if(Na&&(a||b||c))return =
+g;else if(Ma&&(c||b))return g;else if(Oa&&b)return g;return j}=0A=
+function Fc(){return(typeof =
+ExpandableAdSlotFactory=3D=3D"function"||typeof =
+ExpandableAdSlotFactory=3D=3D"object")&&typeof =
+ExpandableAdSlotFactory.createIframe=3D=3D"function"}function =
+Ec(a,b){if(a.google_allow_expandable_ads=3D=3D=3Dj||!b.body||a.google_ad_=
+output!=3D"html"||xb(a,b)||!Jc(a)||isNaN(a.google_ad_height)||isNaN(a.goo=
+gle_ad_width)||!Ic())return j;return g}function Jc(a){var =
+b=3Da.google_ad_format;if(N(b))return =
+j;if(M(a)&&b!=3D"468x15_0ads_al")return j;return g}=0A=
+function Kc(){var =
+a;if(P.google_ad_output=3D=3D"html"&&!(M(P)||N(P.google_ad_format))&&Ac(0=
+)){a=3D["6083035","6083034"];a=3DO(a,H("0.001",0));Y(a,0)}return =
+a=3D=3D"6083035"}function =
+Lc(a,b){if((a.google_unique_id||0)=3D=3D0&&a.google_ad_output=3D=3D"html"=
+&&document.body&&typeof =
+b.body.getBoundingClientRect=3D=3D"function")return =
+O(["36812001","36812002"],H("0.01",0));return""}=0A=
+function =
+Mc(a,b){if((a.google_unique_id||0)!=3D0||N(a.google_ad_format))return"";v=
+ar =
+c=3D"";a=3DM(a);if(b=3D=3D"html"||a)c=3DO(["36815001","36815002"],H("0.00=
+6",0));if(c=3D=3D""&&(b=3D=3D"js"||a))c=3DO(["36815003","36815004"],H("0.=
+006",0));if(c=3D=3D""&&(b=3D=3D"html"||b=3D=3D"js"))c=3DO(["36813005","36=
+813006"],H("0.008",0));return c}=0A=
+function Nc(){var =
+a=3Dgc(),b=3Dwindow.google_enable_osd,c=3D"";if(b=3D=3D=3Dg){c=3D"3681300=
+6";Oc(c,a)}else =
+if(b!=3D=3Dj&&Ac(0)){c=3DO(["68120011","68120021","68120031","68120041"],=
+H("0",0))||Lc(window,document);if(c=3D=3D""){c=3DMc(window,window.google_=
+ad_output);if(c!=3D"")Oc(c,a);else c=3Da.b()}}return c}=0A=
+function Oc(a,b){var c=3Db.c();switch(a){case =
+"36815004":c=3D1;b.d(["js"]);break;case =
+"36815002":c=3D1;b.d(["html"]);break;case =
+"36813006":c=3D0;b.d(["html","js"]);break}b.w(c,a,window.google_correlato=
+r)}=0A=
+function Pc(a,b,c,d){var =
+e=3DGc(a);c=3DHc({ifi:e},c);c=3Dc.substring(0,1992);c=3Dc.replace(/%\w?$/=
+,"");var =
+f=3D"script";if((a.google_ad_output=3D=3D"js"||a.google_ad_output=3D=3D"j=
+son_html")&&(a.google_ad_request_done||a.google_radlink_request_done))b.w=
+rite("<"+f+' language=3D"JavaScript1.1" =
+src=3D'+$(k(c))+"></"+f+">");else =
+if(a.google_ad_output=3D=3D"html")if(Z&&Fc()){b=3Da.google_container_id||=
+d||h;a["google_expandable_ad_slot"+e]=3DExpandableAdSlotFactory.createIfr=
+ame("google_ads_frame"+e,k(c),a.google_ad_width,a.google_ad_height,=0A=
+b)}else{e=3D'<iframe name=3D"google_ads_frame" =
+width=3D'+$(a.google_ad_width)+" height=3D"+$(a.google_ad_height)+" =
+frameborder=3D"+$(a.google_ad_frameborder)+" src=3D"+$(k(c))+' =
+marginwidth=3D"0" marginheight=3D"0" vspace=3D"0" hspace=3D"0" =
+allowtransparency=3D"true" =
+scrolling=3D"no"></iframe>';a.google_container_id?Qc(a.google_container_i=
+d,b,e):b.write(e)}return c}function Rc(a){Vb(a)}function =
+Sc(a,b){if(!Tc())return j;var =
+c=3DKc();a=3DUc(a,b);c=3Dfc(window)+Vc(a.google_ad_format,c);window.googl=
+e_ad_url=3DHc(a,c);return g}=0A=
+var Yc=3Dfunction(a){a.dt=3Daa;var =
+b=3Dwindow.google_prev_ad_formats_by_region,c=3Dwindow.google_ad_section,=
+d=3Dwindow.google_ad_format,e=3Dwindow.google_ad_slot;if(b[c])if(!N(d)){a=
+.prev_fmts=3Db[c];if(window.google_num_slots_by_client.length>1)a.slot=3D=
+window.google_num_slots_by_client[Q]}var =
+f=3Dwindow.google_prev_ad_slotnames_by_region;if(f[c])a.prev_slotnames=3D=
+f[c].toLowerCase();if(d){if(!N(d))if(b[c])b[c]+=3D","+d;else =
+b[c]=3Dd}else if(e)if(f[c])f[c]+=3D","+e;else =
+f[c]=3De;a.correlator=3Dwindow.google_correlator;if(window.google_new_dom=
+ain_checked=3D=3D=0A=
+1&&window.google_new_domain_enabled=3D=3D0)a.dblk=3D1;if(window.google_ad=
+_channel){b=3Dwindow.google_num_slots_by_channel;c=3D"";d=3Dwindow.google=
+_ad_channel.split(Wc);for(e=3D0;e<d.length;e++){f=3Dd[e];if(b[f])c+=3Df+"=
++";else =
+b[f]=3D1}a.pv_ch=3Dc}if(window.google_ad_host_channel){b=3DXc(window.goog=
+le_ad_host_channel,window.google_viewed_host_channels);a.pv_h_ch=3Db}if(K=
+b)a.jscb=3D1;if(Lb)a.jscd=3D1;a.frm=3Dwindow.google_iframing;b=3DZb();a.g=
+a_vid=3Db.vid;a.ga_sid=3Db.sid;a.ga_hid=3Db.hid;a.ga_fc=3Db.from_cookie;a=
+.ga_wpids=3Dwindow.google_analytics_uacct},=0A=
+Zc=3Dfunction(a,b,c){var d;if(b)if(typeof =
+a.getBoundingClientRect=3D=3D"function"){a=3Da.getBoundingClientRect();d=3D=
+{x:a.left,y:a.top}}else{d=3D{};d.x=3D"-252738";d.y=3D"-252738"}else =
+try{d=3Dsc(a)}catch(e){d=3D{};d.x=3D"-252738";d.y=3D"-252738"}if(d){c.adx=
+=3Dd.x;c.ady=3Dd.y}},$c=3Dfunction(a){var =
+b=3Dsb(document);if(b){a.biw=3Db.width;a.bih=3Db.height}};=0A=
+function Xc(a,b){var c=3Da.split("|");a=3D-1;for(var =
+d=3D[],e=3D0;e<c.length;e++){var =
+f=3Dc[e].split(Wc);b[e]||(b[e]=3D{});for(var =
+i=3D"",m=3D0;m<f.length;m++){var =
+t=3Df[m];if(t!=3D"")if(b[e][t])i+=3D"+"+t;else =
+b[e][t]=3D1}i=3Di.slice(1);d[e]=3Di;if(i!=3D"")a=3De}b=3D"";if(a>-1){for(=
+e=3D0;e<a;e++)b+=3Dd[e]+"|";b+=3Dd[a]}return b}=0A=
+function ad(){var a=3DNc();Y(a,0);var b=3Dj,c=3Dj,d=3Dj;switch(a){case =
+"68120031":d=3Dg;case "68120021":c=3Dg;case "68120041":b=3Dg;break;case =
+"36812002":if(!window.google_atf_included){window.google_atf_included=3Dg=
+;mb("http://"+K+"/pagead/atf.js")}break}var e;if(b){var =
+f=3D"google_temp_span";e=3Dwindow.google_container_id&&Ta(window.google_c=
+ontainer_id)||Ta(f);if(!e&&!window.google_container_id){document.write("<=
+span =
+id=3D"+f+"></span>");e=3DTa(f)}}a=3Dj;a=3Dc?Sc(e,d):Sc();e&&e.id=3D=3Df&&=
+bb(e);if(a){c=3DPc(window,document,window.google_ad_url);=0A=
+gc().t(window.google_ad_output,c);Rc(window)}}var bd=3Dfunction(a){var =
+b;for(b in ub)a[ub[b]]=3Dwindow[b];for(b in =
+tb)a[tb[b]]=3Dwindow[b];for(b in =
+vb)a[vb[b]]=3Dwindow[b]},cd=3Dfunction(a){Cc(window.google_eids,1);a.eid=3D=
+Bc()};function dd(a,b,c,d){a=3DPb(a,b,c,d);Dc(window,document);return =
+a}function ed(){Ub()}=0A=
+function fd(a){var =
+b=3D{};a=3Da.split("?");a=3Da[a.length-1].split("&");for(var =
+c=3D0;c<a.length;c++){var =
+d=3Da[c].split("=3D");if(d[0])try{b[d[0].toLowerCase()]=3Dd.length>1?wind=
+ow.decodeURIComponent?decodeURIComponent(d[1].replace(/\+/g," =
+")):unescape(d[1]):""}catch(e){}}return b}function gd(){var =
+a=3Dwindow,b=3Dfd(document.URL);if(b.google_ad_override){a.google_ad_over=
+ride=3Db.google_ad_override;a.google_adtest=3D"on"}}=0A=
+function =
+Qc(a,b,c){if(a)if((a=3Db.getElementById(a))&&c&&c.length!=3D""){a.style.v=
+isibility=3D"visible";a.innerHTML=3Dc}}=0A=
+var Vc=3Dfunction(a,b){return =
+a=3DN(a)?"/pagead/sdo?":b?"/pagead/render_iframe_ads.html#":"/pagead/ads?=
+"},hd=3Dfunction(a,b){b.dff=3Duc(a);b.dfs=3Dzc(a)},Tc=3Dfunction(){var =
+a=3Dwindow.google_prev_ad_formats_by_region,b=3Dwindow.google_prev_ad_slo=
+tnames_by_region,c=3Dwindow.google_ad_section;if(N(window.google_ad_forma=
+t)){window.google_num_sdo_slots+=3D1;if(window.google_num_sdo_slots>4)ret=
+urn j}else =
+if(M(window)){window.google_num_0ad_slots+=3D1;if(window.google_num_0ad_s=
+lots>3)return j}else{window.google_num_ad_slots+=3D=0A=
+1;if(window.google_num_slots_to_rotate){Rb(1);a[c]=3Dh;b[c]=3Dh;if(window=
+.google_num_slot_to_show=3D=3Dh)window.google_num_slot_to_show=3D(new =
+Date).getTime()%window.google_num_slots_to_rotate+1;if(window.google_num_=
+slot_to_show!=3Dwindow.google_num_ad_slots)return j}else =
+if(window.google_num_ad_slots>6&&c=3D=3D"")return =
+j}a=3Dwindow.google_num_slots_by_client;if(a[Q])a[Q]+=3D1;else{a[Q]=3D1;a=
+.length+=3D1}return g},Uc=3Dfunction(a,b){var =
+c=3D{};bd(c);Yc(c);rb(c);if(a){hd(a,c);Zc(a,!!b,c)}$c(c);cd(c);c.fu=3DQb;=
+return c},Wc=3D/[+, ]/;=0A=
+window.google_render_ad=3Dad;var =
+id=3D["30143070","30143071","30143075"],jd=3Dtypeof =
+window.postMessage=3D=3D"function"||typeof =
+window.postMessage=3D=3D"object"||typeof =
+document.postMessage=3D=3D"function",ld=3Dfunction(a,b){typeof =
+A1_googleCreateSlot=3D=3D"function"?A1_googleCreateSlot(a.google_ad_clien=
+t):kd(a,b)},nd=3Dfunction(){if(!md())return j;return =
+g},od=3Dfunction(a){if(N(a.google_ad_format))return j;var =
+b=3Da.google_ad_output;if(b&&b!=3D"html")return =
+j;a=3Da.google_ad_client;if(typeof =
+a!=3D"string"||a.substring(0,4)!=3D"pub-"&&a.substring(0,7)!=3D"ca-pub-")=
+return j;=0A=
+return g},qd=3Dfunction(a){if(typeof =
+a.google_a1_eid=3D=3D"string")return a.google_a1_eid;var =
+b=3DH("0.001",0);a.google_a1_eid=3Dpd(id,b);return =
+a.google_a1_eid},kd=3Dfunction(a,b){if(!a.google_included_a1_script){var =
+c=3D"script",d=3D"/pagead/show_ads_sra3.js?v\x3d1";b.write("<"+c+' =
+src=3D"http://'+K+d+'"></'+c+">");a.google_included_a1_script=3Dg}},md=3D=
+function(){if(z&&D("8"))return j;return jd||!C},pd=3Dfunction(a,b){var =
+c=3DMath.random();if(c<b){b=3DMath.floor(c/b*a.length);return =
+a[b]}return""};function =
+rd(){gd();Nb("show_ads.google_init_globals",dd,ed);Dc(window,document)}fu=
+nction sd(){if(!nd(window)||!od(window))rd();else =
+if(Mb&&window.google_use_a1=3D=3D=3Dg)ld(window,document);else{var =
+a=3Dqd(window);if(a){Y(a,0);window.google_allow_expandable_ads=3Dj}!a||a=3D=
+=3D"30143070"?rd():ld(window,document)}}Nb("show_ads.main",Pb,sd);})()=0A=
+
+------=_NextPart_000_0000_01CA39C9.7C2E9DC0--

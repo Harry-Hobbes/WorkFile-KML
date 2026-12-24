@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Temporary Folder.kml</name>
+	<Style id="listing_A">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/mapfiles/kml/paddle/A.png</href>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text>$[description]</text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>00ffffff</color>
+		</LineStyle>
+	</Style>
+	<Style id="listing_A0">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/mapfiles/kml/paddle/A.png</href>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text>$[description]</text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>00ffffff</color>
+		</LineStyle>
+	</Style>
+	<StyleMap id="listing_A1">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#listing_A</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#listing_A0</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder>
+		<name>Temporary Folder</name>
+		<open>1</open>
+		<Folder id="results">
+			<name>Park Street, Dumbarton, UK</name>
+			<Placemark id="1.2.1">
+				<name>Park St</name>
+				<address>Dumbarton, UK</address>
+				<snippet>Dumbarton, UK</snippet>
+				<description><![CDATA[<!DOCTYPE html><html><head></head><body><script type="text/javascript">window.location.href="https://www.google.com/earth/rpc/entity?lat=55.943453299999994&lng=-4.556982999999999&fid=0x4888529e67312455:0x4dca7fe19deedd0f&hl=en&gl=us&client=earth-client&cv=7.3.2.5776&useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)";</script></body></html>]]></description>
+				<styleUrl>#geocode</styleUrl>
+				<ExtendedData>
+					<Data name="placepageUri">
+						<value>https://www.google.com/earth/rpc/entity?lat=55.943453299999994&amp;lng=-4.556982999999999&amp;fid=0x4888529e67312455:0x4dca7fe19deedd0f&amp;hl=en&amp;gl=us&amp;client=earth-client&amp;cv=7.3.2.5776&amp;useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)</value>
+					</Data>
+				</ExtendedData>
+				<MultiGeometry>
+					<Point>
+						<coordinates>-4.556983,55.94345329999999,0</coordinates>
+					</Point>
+					<LinearRing>
+						<coordinates>
+							-4.559433257228064,55.94161560707894,0 -4.559433257228064,55.94529099292105,0 -4.554532742771936,55.94529099292105,0 -4.554532742771936,55.94161560707894,0 -4.559433257228064,55.94161560707894,0 
+						</coordinates>
+					</LinearRing>
+				</MultiGeometry>
+			</Placemark>
+		</Folder>
+		<Folder id="results">
+			<name>preston road, brighton, uk</name>
+			<Placemark id="1.2.1">
+				<name>Preston Rd</name>
+				<address>Brighton, UK</address>
+				<snippet>Brighton, UK</snippet>
+				<description><![CDATA[<!DOCTYPE html><html><head></head><body><script type="text/javascript">window.location.href="https://www.google.com/earth/rpc/entity?lat=50.838488899999994&lng=-0.1472018&fid=0x4875857b8f4b7ff3:0xeb9814322ff246ed&hl=en&gl=us&client=earth-client&cv=7.3.2.5776&useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)";</script></body></html>]]></description>
+				<styleUrl>#geocode</styleUrl>
+				<ExtendedData>
+					<Data name="placepageUri">
+						<value>https://www.google.com/earth/rpc/entity?lat=50.838488899999994&amp;lng=-0.1472018&amp;fid=0x4875857b8f4b7ff3:0xeb9814322ff246ed&amp;hl=en&amp;gl=us&amp;client=earth-client&amp;cv=7.3.2.5776&amp;useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)</value>
+					</Data>
+				</ExtendedData>
+				<MultiGeometry>
+					<Point>
+						<coordinates>-0.1472018,50.83848889999999,0</coordinates>
+					</Point>
+					<LinearRing>
+						<coordinates>
+							-0.1499648835556951,50.83641658733323,0 -0.1499648835556951,50.84056121266677,0 -0.1444387164443049,50.84056121266677,0 -0.1444387164443049,50.83641658733323,0 -0.1499648835556951,50.83641658733323,0 
+						</coordinates>
+					</LinearRing>
+				</MultiGeometry>
+			</Placemark>
+		</Folder>
+		<Folder id="results">
+			<name>heathfield, uk</name>
+			<Placemark id="1.2.1">
+				<name>Heathfield</name>
+				<address>Heathfield, UK</address>
+				<snippet>Heathfield, UK</snippet>
+				<description><![CDATA[<!DOCTYPE html><html><head></head><body><script type="text/javascript">window.location.href="https://www.google.com/earth/rpc/entity?lat=50.9670548&lng=0.24956959999999997&fid=0x47df690bb82d0f51:0xdc3e3f615edc980&hl=en&gl=us&client=earth-client&cv=7.3.2.5776&useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)";</script></body></html>]]></description>
+				<styleUrl>#geocode</styleUrl>
+				<ExtendedData>
+					<Data name="placepageUri">
+						<value>https://www.google.com/earth/rpc/entity?lat=50.9670548&amp;lng=0.24956959999999997&amp;fid=0x47df690bb82d0f51:0xdc3e3f615edc980&amp;hl=en&amp;gl=us&amp;client=earth-client&amp;cv=7.3.2.5776&amp;useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)</value>
+					</Data>
+				</ExtendedData>
+				<MultiGeometry>
+					<Point>
+						<coordinates>0.2564428,50.96674009999999,0</coordinates>
+					</Point>
+					<LinearRing>
+						<coordinates>
+							0.2343990496729974,50.95020728725474,0 0.2343990496729974,50.98327291274525,0 0.2784865503270025,50.98327291274525,0 0.2784865503270025,50.95020728725474,0 0.2343990496729974,50.95020728725474,0 
+						</coordinates>
+					</LinearRing>
+				</MultiGeometry>
+			</Placemark>
+		</Folder>
+		<Folder id="results">
+			<name>summerlands, heathfield, uk</name>
+			<Placemark id="1.2.1">
+				<name>Summerlands Care Home</name>
+				<address>Summerhill Ln, Lindfield, Haywards Heath RH16 1RW, United Kingdom</address>
+				<phoneNumber>+44 1444 459836</phoneNumber>
+				<snippet>Summerhill Ln, Lindfield, Haywards Heath RH16 1RW, United Kingdom</snippet>
+				<description><![CDATA[<!DOCTYPE html><html><head></head><body><script type="text/javascript">window.location.href="https://www.google.com/earth/rpc/entity?lat=51.10295849999999&lng=0.35488084999999997&fid=0x48758caae01d0859:0x869b2645a957dbf6&hl=en&gl=us&client=earth-client&cv=7.3.2.5776&useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)";</script></body></html>]]></description>
+				<styleUrl>#listing_A</styleUrl>
+				<ExtendedData>
+					<Data name="placepageUri">
+						<value>https://www.google.com/earth/rpc/entity?lat=51.10295849999999&amp;lng=0.35488084999999997&amp;fid=0x48758caae01d0859:0x869b2645a957dbf6&amp;hl=en&amp;gl=us&amp;client=earth-client&amp;cv=7.3.2.5776&amp;useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)</value>
+					</Data>
+				</ExtendedData>
+				<Point>
+					<coordinates>-0.09542669999999999,51.0108928,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark id="1.3.1">
+				<name>Summerlands</name>
+				<address>Summerlands Residential Home/Ashford Rd, Ashford TN27 0EE, United Kingdom</address>
+				<phoneNumber>+44 1233 713454</phoneNumber>
+				<snippet>Summerlands Residential Home/Ashford Rd, Ashford TN27 0EE, United Kingdom</snippet>
+				<description><![CDATA[<!DOCTYPE html><html><head></head><body><script type="text/javascript">window.location.href="https://www.google.com/earth/rpc/entity?lat=51.10295849999999&lng=0.35488084999999997&fid=0x47ded772f58c5c99:0x890d93883b4c3997&hl=en&gl=us&client=earth-client&cv=7.3.2.5776&useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)";</script></body></html>]]></description>
+				<styleUrl>#listing_B</styleUrl>
+				<ExtendedData>
+					<Data name="placepageUri">
+						<value>https://www.google.com/earth/rpc/entity?lat=51.10295849999999&amp;lng=0.35488084999999997&amp;fid=0x47ded772f58c5c99:0x890d93883b4c3997&amp;hl=en&amp;gl=us&amp;client=earth-client&amp;cv=7.3.2.5776&amp;useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)</value>
+					</Data>
+				</ExtendedData>
+				<Point>
+					<coordinates>0.8051883999999999,51.1950242,0</coordinates>
+				</Point>
+			</Placemark>
+		</Folder>
+		<Folder id="results">
+			<name>cricketers inn, bagshot, uk</name>
+			<Placemark id="1.2.1">
+				<name>Beefeater Cricketers</name>
+				<address>1 London Rd, Bagshot GU19 5HR, United Kingdom</address>
+				<phoneNumber>+44 1276 473196</phoneNumber>
+				<snippet>1 London Rd, Bagshot GU19 5HR, United Kingdom</snippet>
+				<description><![CDATA[<!DOCTYPE html><html><head></head><body><script type="text/javascript">window.location.href="https://www.google.com/earth/rpc/entity?lat=51.369231199999994&lng=-0.6885667999999999&fid=0x48767f139bb5afd7:0x6a930d94771fc692&hl=en&gl=us&client=earth-client&cv=7.3.2.5776&useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)";</script></body></html>
+
+Reference photo of Harry William Manchester (Art-1246b.jpg) November 1940.]]></description>
+				<styleUrl>#listing_A1</styleUrl>
+				<ExtendedData>
+					<Data name="placepageUri">
+						<value>https://www.google.com/earth/rpc/entity?lat=51.369231199999994&amp;lng=-0.6885667999999999&amp;fid=0x48767f139bb5afd7:0x6a930d94771fc692&amp;hl=en&amp;gl=us&amp;client=earth-client&amp;cv=7.3.2.5776&amp;useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)</value>
+					</Data>
+				</ExtendedData>
+				<MultiGeometry>
+					<Point>
+						<coordinates>-0.6885667999999999,51.36923119999999,0</coordinates>
+					</Point>
+					<LinearRing>
+						<coordinates>
+							-0.6912983443101554,51.36718254176738,0 -0.6912983443101554,51.37127985823261,0 -0.6858352556898445,51.37127985823261,0 -0.6858352556898445,51.36718254176738,0 -0.6912983443101554,51.36718254176738,0 
+						</coordinates>
+					</LinearRing>
+				</MultiGeometry>
+			</Placemark>
+		</Folder>
+	</Folder>
+</Document>
+</kml>

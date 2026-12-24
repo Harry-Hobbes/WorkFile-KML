@@ -1,0 +1,193 @@
+<Style id="style">
+	<IconStyle>
+		<scale>0.5</scale>
+		<Icon>
+			<href>https://mw1.google.com/mw-earth-vectordb/gps_photos/gps_photos_small_2x.png</href>
+		</Icon>
+	</IconStyle>
+	<BalloonStyle>
+		<text>
+		<![CDATA[...
+		
+		<html lang="en"> 
+		
+		<head>
+			<style>
+				@import url('https://fonts.googleapis.com/css?family=Roboto:400,500&subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese');
+				
+				@import url('https://fonts.googleapis.com/css?family=Product+Sans');
+				html{font-family:'Roboto','Noto',sans-serif;font-size:14px;font-weight:400;color:rgba(0,0,0,0.87)}
+				
+				html,body{margin:0;padding:0 8px 8px 8px}
+				
+				h1{font-size:16px;font-weight:500}
+				
+				h2{font-size:16px;font-weight:500}
+				
+				a{text-decoration:none;color:#2979FF;cursor:pointer}
+				button{border:none;outline:none;text-transform:uppercase;font-weight:500;color:#2979FF;background-color:transparent;margin:0;padding:10px 8px;border-radius:2px}
+				
+				button:hover{background-color:rgba(153,153,153,0.1)}
+				
+				button:active{background-color:rgba(153,153,153,0.2)}
+				
+				.skIXFc{margin-bottom:8px}
+				
+				.HaIiLe,
+				
+				.VVrlod{display:inline-block}
+				
+				.HaIiLe{width:74px;height:24px;background-image:url(https://www.gstatic.com/images/branding/googlelogo/1x/googlelogo_dark_color_74x24dp.png);opacity:0.54;background-size:74px 24px}
+				
+				.VVrlod{font-family:'Product Sans',Arial,Helvetica,sans-serif;font-size:22.1px;text-rendering:optimizeLegibility;position:relative;top:-6px;left:-5px;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+				
+				.uuco4b{opacity:0.54}
+				
+				@media (-webkit-min-device-pixel-ratio:1.5),
+				(min-resolution:144dpi){.HaIiLe{background-image:url(https://www.gstatic.com/images/branding/googlelogo/2x/googlelogo_dark_color_74x24dp.png)}.VVrlod{font-size:21.3px;left:-7px}}.image{display:table;position:relative;border-right:16px solid #FFF}
+				
+				.YLEF4c{width:32px;height:32px;border-radius:100%}
+				.lRgKib{position:absolute;box-sizing:border-box;width:100%;bottom:0;padding:8px;color:#FFF;background:linear-gradient(to bottom,rgba(0,0,0,0) 0%,rgba(0,0,0,0.3) 35%,rgba(0,0,0,0.6) 50%);font-size:12px}
+				
+				.giiMnc{text-decoration:none;color:#FFF}
+				
+				.giiMnc>*{vertical-align:middle}
+				
+				.UEEXwc{margin-top:8px}.UEEXwc a{color:#82B1FF}
+				
+				.F3jWbb{float:right}
+				
+				.explanation>h2,
+				.explanation>p
+					{margin:16px}
+				
+				.explanation>button{float:right;margin:8px}
+				
+				#GLOBAL__earthkmlballoon_explanationTrigger{float:right}
+				#GLOBAL__earthkmlballoon_expando>.explanation{height:0;overflow:hidden;box-sizing:border-box;background-color:#F5F5F5}
+				
+				#GLOBAL__earthkmlballoon_expando.GLOBAL__earthkmlballoon_expanded>
+				
+				#GLOBAL__earthkmlballoon_explanationTrigger{display:none}
+				
+				#GLOBAL__earthkmlballoon_expando.GLOBAL__earthkmlballoon_expanded>
+				.explanation{height:auto}#GLOBAL__earthkmlballoon_resizeFrame{display:none}
+				
+			</style>
+		
+		<meta content="width=device-width, initial-scale=1" name="viewport"> 
+		
+		</head>
+
+		<body>
+			<div class="skIXFc"> 
+				<span class="HaIiLe"></span> 
+				<span class="VVrlod"> 
+					<span class="uuco4b">&nbsp;Earth</span>
+				</span>
+			</div>
+
+			<div class="image"> 
+				<a href="$[sourceUri]" target="_blank"> 
+					<img src="$[uri]" height="360" alt="$[title]" width="$[width]">
+				</a> 
+			
+				<div class="lRgKib">
+					<a class="giiMnc" href="$[accountUri]">
+						<img class="YLEF4c" src="$[accountThumbnailUri]" alt="$[accountName]">
+						<span>$[accountName]</span>
+					</a> 
+					<div class="UEEXwc">
+						<span>$[copyrightText]</span>
+						<a class="F3jWbb" href="$[takedownUri]">
+							<span>Report a Problem</span>
+						</a>
+					</div>
+				</div> 
+				
+			</div>
+		
+		<h1>$[title]</h1> 
+		<div id="GLOBAL__earthkmlballoon_expando"> 
+			<a href="https://www.panoramio.com" id="GLOBAL__earthkmlballoon_explanationTrigger"> Where's the old Photos layer? </a> 
+
+			<div class="explanation" style="width:0"> 
+
+				<h2>Where's the old Photos layer?</h2>
+
+				<p> The previous Photos layer was powered by Panoramio, which is no longer available as of November 2017. This new layer will feature images sourced from Google Maps. </p>
+				
+				<p> We're grateful for the amazing images the Panoramio users shared over the years, and many have migrated their photos to the new system. We encourage you to help make the new layer great by clicking
+				<a href="$[takedownUri]">Report a Problem</a>
+				for any misplaced or low quality photos.</p>
+				
+				<p> If you use Chrome, iOS, or Android, you can also try an enhanced Photos experience in the 
+				<a href="https://earth.google.com/web" target="_blank">new Google Earth.</a></p>
+
+				<button id="GLOBAL__earthkmlballoon_gotItButton"> Got it </button>
+				<button id="GLOBAL__earthkmlballoon_tryEarthButton"> Try New Earth </button>
+
+		</div>
+		</div>
+
+		<iframe src="about:blank" id="GLOBAL__earthkmlballoon_resizeFrame"></iframe>
+		<script nonce="kIReXTsK9C8vutySTF2fjw==">
+			function toggleExpando(){document.getElementById('earthkmlballoon_expando').classList.toggle('earthkmlballoon_expanded');document.getElementById('earthkmlballoon_resizeFrame').contentDocument.location.reload();}
+			
+			function tryNewEarth(){window.open('https://earth.google.com/web','_blank');}
+			document.getElementById('earthkmlballoon_explanationTrigger').addEventListener('click',toggleExpando);document.getElementById('earthkmlballoon_gotItButton').addEventListener('click',toggleExpando);document.getElementById('earthkmlballoon_tryEarthButton').addEventListener('click',tryNewEarth);
+		</script> 
+
+		</body>
+		</html>
+		]]>
+		</text>
+	</BalloonStyle>
+</Style>
+
+
+
+<html>
+ <body>
+  <img style="display:none" src="$[tracking_href_2]" />
+  <div id="content" name="cid=417361036261981371&q=Friedhof+am+Wolfsanger&ui=earth&view=teaser">
+
+   <script type="text/javascript" language="JavaScript" src="http://mw2.google.com/mw-earth-vectordb/scripts/business_listings/placepage_loader.js">
+   </script>
+
+   <table>
+		<tr>
+			 <td>
+				<div>
+					  <table width="350">
+						<tr>
+							<td colspan="2">
+								<font size="+1">
+								  <b><a style="text-decoration: none" href="http://maps.google.com/maps/place?cid=417361036261981371">Friedhof am Wolfsanger</a></b>
+								</font>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								Wolfsgraben 23
+								34125 Kassel, Deutschland
+							</td>
+						</tr>
+						<tr>
+							<td>+49 561 873016</td>
+						</tr>
+						<tr>
+							<td>
+								<a style="color: #008000" href="http://www.friedhofsverwaltung-kassel.de/">http://www.friedhofsverwaltung-kassel.de/</a>
+							</td>
+						</tr>
+					</table>
+				</div>
+			 </td>
+		</tr>
+   </table>
+  </div>
+ </body>
+</html>
+
+

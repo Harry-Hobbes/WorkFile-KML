@@ -1,0 +1,5786 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="ExpertGPS 9.06 using Garmin GPSMAP 66sr" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:wptx1="http://www.garmin.com/xmlschemas/WaypointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v2" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 https://www.topografix.com/GPX/1/1/gpx.xsd http://www.topografix.com/GPX/gpx_style/0/2 https://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd http://www.topografix.com/GPX/gpx_overlay/0/5 https://www.topografix.com/GPX/gpx_overlay/0/5/gpx_overlay.xsd http://www.topografix.com/GPX/gpx_modified/0/1 https://www.topografix.com/GPX/gpx_modified/0/1/gpx_modified.xsd http://www.topografix.com/GPX/Private/TopoGrafix/0/5 https://www.topografix.com/GPX/Private/TopoGrafix/0/5/topografix.xsd http://www.garmin.com/xmlschemas/WaypointExtension/v1 https://www8.garmin.com/xmlschemas/WaypointExtensionv1.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 https://www8.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v2 http://www.garmin.com/xmlschemas/TrackPointExtensionv2.xsd">
+<metadata>
+<bounds minlat="27.50816103" minlon="-113.56841640" maxlat="55.93825000" maxlon="18.62318000"/>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2025-01-18T20:17:07.644Z</time>
+</extensions>
+</metadata>
+<wpt lat="50.36312056" lon="18.32354269">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>(Blechhammer) POW Camp - WK &amp; BAB 21</name>
+<cmt>Reference: 
+https://en.wikipedia.org/wiki/Blechha</cmt>
+<desc>Reference: 
+https://en.wikipedia.org/wiki/Blechhammer</desc>
+<type> My Places German POW Camps sn_ylw-pushpin10</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>(Blechhammer) POW Camp - WK &amp; BAB 21</label_text>
+</label>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2025-01-18T20:14:17.856Z</time>
+</extensions>
+</wpt>
+<wpt lat="42.35402427" lon="-83.17756874">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Apartment Buildings Managed by the Ellis Family</name>
+<cmt>? and Olive Ellis
+Children: Jon and Janet.</cmt>
+<desc>? and Olive Ellis
+Children: Jon and Janet.</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Apartment Buildings Managed by the Ellis Family</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="50.35942654" lon="18.32104130">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Blechhammer North Camp</name>
+<cmt>Refernce: https://en.wikipedia.org/wiki/Blechhamme</cmt>
+<desc>Refernce: https://en.wikipedia.org/wiki/Blechhammer
+
+50°21′N 18°18′E</desc>
+<type> My Places German POW Camps sn_pink-pushpin</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Blechhammer North Camp</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="50.30000000" lon="18.25000000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Blechhammer South Camp</name>
+<cmt>50°18′N 18°15′E
+
+Reference: https://en.wikipedia</cmt>
+<desc>50°18′N 18°15′E
+
+Reference: https://en.wikipedia.org/wiki/Blechhammer</desc>
+<type> My Places German POW Camps sn_pink-pushpin</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Blechhammer South Camp</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33697989" lon="-111.60337299">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>BRGC 100 Meter Berm</name>
+<cmt>BRGC 109 Yard Berm</cmt>
+<desc>BRGC 109 Yard Berm</desc>
+<type> My Places Montana Locations Broadwater Rod and Gun Club sn_blu-diamond</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>BRGC 100 Meter Berm</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33790886" lon="-111.60347435">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>BRGC 200 Meter Berm</name>
+<cmt>BRGC 220 Yard Berm</cmt>
+<desc>BRGC 220 Yard Berm</desc>
+<type> My Places Montana Locations Broadwater Rod and Gun Club sn_blu-diamond</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>BRGC 200 Meter Berm</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33938437" lon="-111.60443518">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>BRGC 383 Meter Berm</name>
+<cmt>BRGC 420 Yard Berm</cmt>
+<desc>BRGC 420 Yard Berm</desc>
+<type> My Places Montana Locations Broadwater Rod and Gun Club sn_blu-diamond</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>BRGC 383 Meter Berm</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33889315" lon="-111.60332296">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>BRGC 387 Meter Berm</name>
+<cmt>BRGC 337 Yard Berm</cmt>
+<desc>BRGC 337 Yard Berm</desc>
+<type> My Places Montana Locations Broadwater Rod and Gun Club sn_blu-diamond</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>BRGC 387 Meter Berm</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33641038" lon="-111.60336914">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>BRGC 40 Meter Berm</name>
+<cmt>BRGC 43 Yard Berm</cmt>
+<desc>BRGC 43 Yard Berm</desc>
+<type> My Places Montana Locations Broadwater Rod and Gun Club sn_blu-diamond</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>BRGC 40 Meter Berm</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33651773" lon="-111.60334222">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>BRGC 50 Meter Berm</name>
+<cmt>BRGC 55 Yard Berm</cmt>
+<desc>BRGC 55 Yard Berm</desc>
+<type> My Places Montana Locations Broadwater Rod and Gun Club sn_blu-diamond</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>BRGC 50 Meter Berm</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.34065863" lon="-111.60397019">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>BRGC 510 Meter Berm</name>
+<cmt>BRGC 560 Yard Berm</cmt>
+<desc>BRGC 560 Yard Berm</desc>
+<type> My Places Montana Locations Broadwater Rod and Gun Club sn_blu-diamond</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>BRGC 510 Meter Berm</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33663670" lon="-111.60323549">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>BRGC 60 Meter Berm</name>
+<cmt>BRGC 65 Yard Berm</cmt>
+<desc>BRGC 65 Yard Berm</desc>
+<type> My Places Montana Locations Broadwater Rod and Gun Club sn_blu-diamond</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>BRGC 60 Meter Berm</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.34215329" lon="-111.60493197">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>BRGC 688  Meter Target</name>
+<cmt>BRGC 753 Yard Target</cmt>
+<desc>BRGC 753 Yard Target</desc>
+<type> My Places Montana Locations Broadwater Rod and Gun Club sn_blu-diamond</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>BRGC 688  Meter Target</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33677179" lon="-111.60319970">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>BRGC 75 Meter Berm</name>
+<cmt>BRGC 82 Yard Berm</cmt>
+<desc>BRGC 82 Yard Berm</desc>
+<type> My Places Montana Locations Broadwater Rod and Gun Club sn_blu-diamond</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>BRGC 75 Meter Berm</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.34274300" lon="-111.60600495">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>BRGC 775 Meter Target</name>
+<cmt>BRGC 850 Yard Target</cmt>
+<desc>BRGC 850 Yard Target</desc>
+<type> My Places Montana Locations Broadwater Rod and Gun Club sn_blu-diamond</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>BRGC 775 Meter Target</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.34402464" lon="-111.60657059">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>BRGC 920 Meter Berm</name>
+<cmt>BRGC 1007 Yard Berm</cmt>
+<desc>BRGC 1007 Yard Berm</desc>
+<type> My Places Montana Locations Broadwater Rod and Gun Club sn_blu-diamond</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>BRGC 920 Meter Berm</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33605335" lon="-111.60312728">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>BRGC Covered Pistol/Rifle Bench</name>
+<type> My Places Montana Locations Broadwater Rod and Gun Club sn_square</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>BRGC Covered Pistol/Rifle Bench</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33635752" lon="-111.59930507">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>BRGC Trap Range</name>
+<type> My Places Montana Locations Broadwater Rod and Gun Club sn_square</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>BRGC Trap Range</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33771109" lon="-111.50338338">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>Broadwater Rod and Gun Club House</name>
+<type> My Places Montana Locations Broadwater Rod and Gun Club sn_ylw-pushpin</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Broadwater Rod and Gun Club House</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.91194873" lon="-111.63136142">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.981Z</time>
+<name>Broken Barn Stock Pens</name>
+<type> My Places Montana Locations Sarah Faith Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Broken Barn Stock Pens</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.91407465" lon="-111.63908154">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.981Z</time>
+<name>Broken Barn West Gate</name>
+<type> My Places Montana Locations Sarah Faith Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Broken Barn West Gate</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="55.02261667" lon="-3.15153333">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Bruce's Cave</name>
+<cmt>55° 1.357'N   3° 9.092'W</cmt>
+<desc>55° 1.357'N   3° 9.092'W</desc>
+<type> My Places Historical Places s_ylw-pushpin0</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Bruce's Cave</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.42234565" lon="-83.01942614">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Burial Place of Harry William Manchester</name>
+<cmt>Mount Olivet Cemetery</cmt>
+<desc>Mount Olivet Cemetery</desc>
+<type> My Places Manchester Family Places sn_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Burial Place of Harry William Manchester</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.30432497" lon="-111.26836204">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>Calfing Shed 1</name>
+<type> My Places Montana Locations Santi Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Calfing Shed 1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.30526952" lon="-111.26847581">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>Calfing Shed 2</name>
+<type> My Places Montana Locations Santi Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Calfing Shed 2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="44.27036938" lon="-79.90659422">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.988Z</time>
+<name>Camp Borden, Ontario</name>
+<type> My Places WWII Sites failed2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Camp Borden, Ontario</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="44.62421518" lon="-84.79132596">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Camp Grayling - Michigan National Guard</name>
+<type> My Places Manchester Family Places sn_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Camp Grayling - Michigan National Guard</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.37391780" lon="-111.26439732">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>Cattle Guard 1</name>
+<type> My Places Montana Locations Santi Forest Service Lease sn_ylw-pushpin00</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Cattle Guard 1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39232997" lon="-111.25741276">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>Cattle Guard 2</name>
+<type> My Places Montana Locations Santi Forest Service Lease s_ylw-pushpin020</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Cattle Guard 2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41100357" lon="-111.26305764">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>Cattle Guard 3</name>
+<type> My Places Montana Locations Santi Forest Service Lease sn_ylw-pushpin00</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Cattle Guard 3</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41311097" lon="-111.26749542">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>Cattle Guard 4</name>
+<type> My Places Montana Locations Santi Forest Service Lease sn_ylw-pushpin00</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Cattle Guard 4</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="50.54628552" lon="17.57027036">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Central Museum of Prisoners of War</name>
+<type> My Places German POW Camps sn_ylw-pushpin1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Central Museum of Prisoners of War</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39888300" lon="-111.64131700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AA</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AA</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39905000" lon="-111.62025000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AB</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AB</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40613300" lon="-111.64120000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AC</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AC</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40985000" lon="-111.64115000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AD</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AD</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41696700" lon="-111.61975000">
+<ele>1269.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AF</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AF</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41603300" lon="-111.64058300">
+<ele>1378.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AG</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AG</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41631700" lon="-111.64181700">
+<ele>1387.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AH</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AH</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41853300" lon="-111.64931700">
+<ele>1458.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AI</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AI</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40976700" lon="-111.62380000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AJ</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AJ</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41520000" lon="-111.62828300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AK</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AK</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41993300" lon="-111.65276700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AL</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AL</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40698300" lon="-111.62148300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AM</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AM</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41251700" lon="-111.64128300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AN</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AN</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40921700" lon="-111.61311700">
+<ele>1255.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AO</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AO</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42330000" lon="-111.27686700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AP</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AP</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41373300" lon="-111.60980000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AQ</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AQ</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41383300" lon="-111.57733300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AR</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AR</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41943300" lon="-111.65413300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AS</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AS</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42498300" lon="-111.57261700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AT</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AT</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41821700" lon="-111.57183300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AU</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AU</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42841700" lon="-111.57821700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AV</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AV</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40236700" lon="-111.57100000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>CKPT-AW</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AW</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42261700" lon="-111.60715000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPT-AX</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AX</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41346700" lon="-111.59861700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPT-AY</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AY</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41350000" lon="-111.59818300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPT-AZ</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-AZ</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42065000" lon="-111.28461700">
+<ele>1849.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>CKPT-BB</name>
+<cmt>Fence line crossing Black Canyon Creek.</cmt>
+<desc>Fence line crossing Black Canyon Creek.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-BB</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41655000" lon="-111.63583300">
+<ele>1346.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPT-BC</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-BC</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40266700" lon="-111.64125000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPT-BD</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-BD</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39910000" lon="-111.58445000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>CKPT-BE</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-BE</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41366700" lon="-111.59816700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPT-BF</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-BF</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40510000" lon="-111.59006700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPT-BG</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-BG</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39903300" lon="-111.59978300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPT-BH</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-BH</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40583300" lon="-111.60411700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPT-BI</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-BI</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41350000" lon="-111.60461700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPT-BJ</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-BJ</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41175000" lon="-111.60960000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPT-BK</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-BK</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42828300" lon="-111.61186700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPT-BL</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-BL</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42276700" lon="-111.60658300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPT-BM</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-BM</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40405000" lon="-111.60646700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPT-BN</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-BN</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.43829962" lon="-111.62141808">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPT-BO</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity sn_flag0</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPT-BO</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42380000" lon="-111.62465000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPTBlS2</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTBlS2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.45680000" lon="-111.64133300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPTBlS3</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTBlS3</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41568300" lon="-111.27721700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>CKPTBone</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTBone</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.47625000" lon="-111.64670000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPTCom1</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTCom1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.34186700" lon="-111.53791700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPTCom2</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTCom2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.31791700" lon="-111.43121700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>CKPTCom3</name>
+<type> My Places Montana Locations Broadwater County Waypoints waypoint_n0</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTCom3</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.27855000" lon="-111.55543300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>CKPTCom4</name>
+<type> My Places Montana Locations Broadwater County Waypoints waypoint_n0</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTCom4</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.27750000" lon="-111.55165000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>CKPTCom5</name>
+<type> My Places Montana Locations Broadwater County Waypoints waypoint_n0</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTCom5</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.27750000" lon="-111.55103300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>CKPTCom6</name>
+<type> My Places Montana Locations Broadwater County Waypoints waypoint_n0</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTCom6</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.53240551" lon="-111.70144745">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>CKPTCom7</name>
+<type> My Places Montana Locations Broadwater County Waypoints sn_flag2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTCom7</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.53125611" lon="-111.70282322">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>CKPTCom8</name>
+<type> My Places Montana Locations Broadwater County Waypoints sn_flag2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTCom8</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39561700" lon="-111.27476700">
+<ele>1725.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>CKPTDeCo</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTDeCo</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42013300" lon="-111.28501700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>CKPTFeE1</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTFeE1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41846700" lon="-111.28306700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>CKPTFeE2</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTFeE2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39366700" lon="-111.27456700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>CKPTLanE</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTLanE</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41186700" lon="-111.60466700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPTMaBo</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTMaBo</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.30686700" lon="-111.27923300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>CKPTNWCo</name>
+<type> My Places Montana Locations Santi Ranch waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTNWCo</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39931700" lon="-111.61543300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPTPip1</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTPip1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41716700" lon="-111.62986700">
+<ele>1310.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>CKPTPip5</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTPip5</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.29968300" lon="-111.27410000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>CKPTSECo</name>
+<type> My Places Montana Locations Santi Ranch waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTSECo</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42220000" lon="-111.27781700">
+<ele>1910.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>CKPTSpr1</name>
+<cmt>Spring source of Black Canyon Creek.</cmt>
+<desc>Spring source of Black Canyon Creek.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTSpr1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42146700" lon="-111.27976700">
+<ele>1904.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>CKPTSpr2</name>
+<cmt>Spring West.</cmt>
+<desc>Spring West.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTSpr2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.29950000" lon="-111.27898300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>CKPTSWCo</name>
+<type> My Places Montana Locations Santi Ranch waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTSWCo</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.28195000" lon="-111.56271700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>CKPTTowH</name>
+<type> My Places Montana Locations Broadwater County Waypoints waypoint_n0</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTTowH</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41281700" lon="-111.26661700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>CKPTWatB</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>CKPTWatB</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="49.91786357" lon="1.03069633">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.988Z</time>
+<name>Dieppe Raid - GREEN Beach</name>
+<type> My Places WWII Sites failed9</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Dieppe Raid - GREEN Beach</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="49.91784053" lon="0.99491888">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.988Z</time>
+<name>Dieppe Raid - ORANGE Beach</name>
+<type> My Places WWII Sites failed15</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Dieppe Raid - ORANGE Beach</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="49.93182492" lon="1.07989558">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.988Z</time>
+<name>Dieppe Raid - RED Beach</name>
+<type> My Places WWII Sites failed7</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Dieppe Raid - RED Beach</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="49.92814381" lon="1.07255430">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.988Z</time>
+<name>Dieppe Raid - WHITE Beach</name>
+<type> My Places WWII Sites failed1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Dieppe Raid - WHITE Beach</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="49.97328614" lon="1.20017923">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.988Z</time>
+<name>Dieppe Raid - YELLOW Beach</name>
+<type> My Places WWII Sites failed18</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Dieppe Raid - YELLOW Beach</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="52.00373141" lon="8.50070553">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Doren, Germany</name>
+<type> My Places Historical Battle Sites s_ylw-pushpin1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Doren, Germany</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="55.93825000" lon="-4.57518333">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Dumbarton Park</name>
+<cmt>55° 56.295'N   4° 34.511'W</cmt>
+<desc>55° 56.295'N   4° 34.511'W</desc>
+<type> My Places Historical Places s_ylw-pushpin0</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Dumbarton Park</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.93607191" lon="-111.80259759">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.981Z</time>
+<name>Eagle Ridge</name>
+<type> My Places Montana Locations Sarah Faith Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Eagle Ridge</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.32433015" lon="-111.37628278">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>Elk Herd Pens</name>
+<type> My Places Montana Locations Broadwater County Waypoints s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Elk Herd Pens</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.37574548" lon="-111.26239134">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>Forest Service Gate 1</name>
+<type> My Places Montana Locations Santi Forest Service Lease s_ylw-pushpin020</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Forest Service Gate 1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41363117" lon="-111.27107793">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Forest Service Gate 2</name>
+<type> My Places Montana Locations Santi Forest Service Lease s_ylw-pushpin020</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Forest Service Gate 2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42468450" lon="-111.27716020">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Forest Service Gate 3</name>
+<type> My Places Montana Locations Santi Forest Service Lease s_ylw-pushpin020</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Forest Service Gate 3</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41296700" lon="-111.26751700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-AA</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-AA</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41371700" lon="-111.27001700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-AB</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-AB</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42461700" lon="-111.27708300">
+<ele>1994.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-AC</name>
+<cmt>Gate- to east half of Section 30.</cmt>
+<desc>Gate- to east half of Section 30.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-AC</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42530000" lon="-111.28376700">
+<ele>1882.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-AD</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-AD</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42415000" lon="-111.28396700">
+<ele>1887.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-AE</name>
+<cmt>Gate- is locked.</cmt>
+<desc>Gate- is locked.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-AE</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42188300" lon="-111.28393300">
+<ele>1865.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-AF</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-AF</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41743300" lon="-111.28383300">
+<ele>1850.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-AG</name>
+<cmt>West Gate Section 30.</cmt>
+<desc>West Gate Section 30.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-AG</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41106700" lon="-111.28400000">
+<ele>1810.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-AH</name>
+<cmt>Southwest corner gates Section 30.</cmt>
+<desc>Southwest corner gates Section 30.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-AH</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41106700" lon="-111.27408300">
+<ele>1883.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-AI</name>
+<cmt>Cattle gate between Sections 30 and 31.</cmt>
+<desc>Cattle gate between Sections 30 and 31.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-AI</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40108300" lon="-111.26363300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-AJ</name>
+<cmt>East Gate Section 31.</cmt>
+<desc>East Gate Section 31.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-AJ</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39695000" lon="-111.26436700">
+<ele>1740.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-AK</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-AK</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39638300" lon="-111.27463300">
+<ele>1738.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-AL</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-AL</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41138300" lon="-111.26318300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-AM</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-AM</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40581700" lon="-111.27448300">
+<ele>1824.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-AN</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-AN</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39931700" lon="-111.27461700">
+<ele>1756.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-AO</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-AO</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41073300" lon="-111.26365000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-AP</name>
+<cmt>Gate- is locked.</cmt>
+<desc>Gate- is locked.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-AP</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40360000" lon="-111.60758300">
+<ele>1248.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>Gate-BA</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-BA</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41380000" lon="-111.60463300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>Gate-BB</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-BB</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41846700" lon="-111.61918300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>Gate-BC</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-BC</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41161700" lon="-111.61533300">
+<ele>1264.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>Gate-BD</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-BD</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40170000" lon="-111.60673300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>Gate-BG</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-BG</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.37571700" lon="-111.26241700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-CA</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-CA</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42536700" lon="-111.28141700">
+<ele>1921.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>Gate-CB</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Gate-CB</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.37386700" lon="-111.26436700">
+<ele>1670.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>GRD-1</name>
+<cmt>First cattle guard from Hwy 12.</cmt>
+<desc>First cattle guard from Hwy 12.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>GRD-1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39231700" lon="-111.25740000">
+<ele>1880.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>GRD-2</name>
+<cmt>Second cattle guard from Hwy 12.</cmt>
+<desc>Second cattle guard from Hwy 12.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>GRD-2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41103300" lon="-111.26303300">
+<ele>1891.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>GRD-3</name>
+<cmt>Cattle Guard between sections 30 and 31.</cmt>
+<desc>Cattle Guard between sections 30 and 31.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>GRD-3</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41305000" lon="-111.26746700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>GRD-4</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>GRD-4</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41811700" lon="-111.62070000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>GRD-5</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>GRD-5</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41631700" lon="-111.64180000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>GRD-6</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>GRD-6</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.67576470" lon="-112.05514474">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Green Meadow Stables</name>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Green Meadow Stables</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.11340567" lon="-111.50540407">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>Haystack South of Toston</name>
+<type> My Places Montana Locations Broadwater County Waypoints sn_flag1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Haystack South of Toston</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.77327050" lon="-111.12426280">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.975Z</time>
+<name>Holiday Horse Care &amp; Boarding Stables</name>
+<cmt>&lt;html&gt;
+ &lt;body&gt;
+  &lt;img style="display:none" src="</cmt>
+<desc>&lt;html&gt;
+ &lt;body&gt;
+  &lt;img style="display:none" src="$[tracking_href_2]" /&gt;
+  &lt;div id="content" name="cid=16986990925641879732&amp;q=Holiday+Horse+Care+%26+Boarding+Stables&amp;ui=earth&amp;view=teaser"&gt;
+   &lt;script type="text/javascript" language="JavaScript" src="http://mw2.google.com/mw-earth-vectordb/scripts/business_listings/placepage_loader.js"&gt;
+   &lt;/script&gt;
+   &lt;table&gt;
+    &lt;tr&gt;
+     &lt;td&gt;
+      &lt;div&gt;&lt;table width="350"&gt;
+&lt;tr&gt;
+  &lt;td colspan="2"&gt;
+    &lt;font size="+1"&gt;
+      &lt;b&gt;&lt;a style="text-decoration: none" href="http://maps.google.com/maps/place?cid=16986990925641879732"&gt;Holiday Horse Care &amp; Boarding Stables&lt;/a&gt;&lt;/b&gt;
+    &lt;/font&gt;
+  &lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+  &lt;td&gt;2287 Airport Rd
+Belgrade, MT 59714, United States&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+  &lt;td&gt;(406) 581-8371&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+  &lt;td&gt;&lt;a style="color: #008000" href="http://www.holidayhorsecare.com/"&gt;http://www.holidayhorsecare.com/&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+
+
+
+&lt;/table&gt;&lt;/div&gt;
+     &lt;/td&gt;
+    &lt;/tr&gt;
+   &lt;/table&gt;
+  &lt;/div&gt;
+ &lt;/body&gt;
+&lt;/html&gt;</desc>
+<type> My Places Montana Locations</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Holiday Horse Care &amp; Boarding Stables</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.35714157" lon="-83.33398970">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Home of Denise Lebert</name>
+<cmt>9041 Fremont
+Livonia, Michigan 48150
+United Stat</cmt>
+<desc>9041 Fremont
+Livonia, Michigan 48150
+United States of America</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Home of Denise Lebert</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.39678451" lon="-83.35436694">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Home of John &amp; DeAnna Hawley</name>
+<cmt>15223 Merriman Road
+Livonia, Michigan 48154-3569
+</cmt>
+<desc>15223 Merriman Road
+Livonia, Michigan 48154-3569
+United States of America</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Home of John &amp; DeAnna Hawley</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.39269307" lon="-83.46383210">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Home of Lisa Ann Peterson</name>
+<cmt>42546 Schoolcraft
+Plymouth, Michigan 48170
+Unite</cmt>
+<desc>42546 Schoolcraft
+Plymouth, Michigan 48170
+United States of America</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Home of Lisa Ann Peterson</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.67694502" lon="-83.41751792">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Home of Maureen Bates</name>
+<cmt>2685 Lansdowne
+Drayton Plains, Mi 48329
+United S</cmt>
+<desc>2685 Lansdowne
+Drayton Plains, Mi 48329
+United States of America</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Home of Maureen Bates</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.04398467" lon="-82.73764335">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Home of Mr. &amp; Mrs. Ross &amp; Marion Reive</name>
+<cmt>The actual residence may be on to the west.</cmt>
+<desc>The actual residence may be on to the west.</desc>
+<type> My Places Canadian Places s_ylw-pushpin031</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Home of Mr. &amp; Mrs. Ross &amp; Marion Reive</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.07600412" lon="-82.71474121">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.179Z</time>
+<name>Home Site of Mr. &amp; Mrs. Lawrence &amp; Ida Reive</name>
+<cmt>From early 1900's to 1960's.
+
+Rebuilt by new pro</cmt>
+<desc>From early 1900's to 1960's.
+
+Rebuilt by new property owners.</desc>
+<type> My Places Canadian Places s_ylw-pushpin031</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Home Site of Mr. &amp; Mrs. Lawrence &amp; Ida Reive</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33588371" lon="-111.60231185">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.978Z</time>
+<name>Indian Creek Gun Range</name>
+<type> My Places Montana Locations Broadwater Rod and Gun Club s_ylw-pushpin00</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Indian Creek Gun Range</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40943300" lon="-111.26755000">
+<ele>1891.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>INTRCre1</name>
+<cmt>Creek crossing.</cmt>
+<desc>Creek crossing.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>INTRCre1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40375000" lon="-111.26826700">
+<ele>1815.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>INTRCre2</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>INTRCre2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41075000" lon="-111.26721700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>INTRCre3</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>INTRCre3</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42313300" lon="-111.28393300">
+<ele>1872.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>INTRElHw</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>INTRElHw</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41846700" lon="-111.61918300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>INTRKimb</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>INTRKimb</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.06597893" lon="-82.75106282">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Jack Miner's Bird Sanctuary</name>
+<type> My Places Canadian Places s_ylw-pushpin031</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Jack Miner's Bird Sanctuary</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41641700" lon="-111.63588300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.976Z</time>
+<name>JNC-AA</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>JNC-AA</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40280000" lon="-111.69420000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>JNC-AB</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>JNC-AB</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39635000" lon="-111.70005000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>JNC-AC</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>JNC-AC</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41670000" lon="-111.27600000">
+<ele>1932.000</ele>
+<time>2018-06-01T18:39:32.979Z</time>
+<name>JNC-AD</name>
+<cmt>Two-track junction Section 30.</cmt>
+<desc>Two-track junction Section 30.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>JNC-AD</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39730000" lon="-111.26701700">
+<ele>1794.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>JNC-AE</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>JNC-AE</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39421700" lon="-111.26928300">
+<ele>1693.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>JNCFenc1</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>JNCFenc1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.77796534" lon="-111.09885938">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Larry Manchester Belgrade Home</name>
+<cmt>October 1995 to 2 June 2005:
+3161 East Hollyhock </cmt>
+<desc>October 1995 to 2 June 2005:
+3161 East Hollyhock Drive
+Belgrade, Montana 59714
+406-388-7074</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin03</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Larry Manchester Belgrade Home</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.68595790" lon="-112.05398966">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Larry Manchester Rental House - Green Meadow</name>
+<cmt>Former Residence or mailing addresses:
+2 Apr 2005</cmt>
+<desc>Former Residence or mailing addresses:
+2 Apr 2005 to 31 March 2006: 
+7020 Green Meadow
+Helena, Montana 59602-9382
+(406) 458-6183</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Larry Manchester Rental House - Green Meadow</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.42114972" lon="-83.46526875">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Larry Manchester Rented Apartment</name>
+<cmt>18565 Innsbrook 
+Northville, Michigan 48167
+Mid </cmt>
+<desc>18565 Innsbrook 
+Northville, Michigan 48167
+Mid 1970's - September 1981</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Larry Manchester Rented Apartment</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="29.73184810" lon="-95.56905580">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Larry Manchester Rented Apartment</name>
+<cmt>10901 Meadowglen Lane
+Apt. 87
+(Meadowglen Apartm</cmt>
+<desc>10901 Meadowglen Lane
+Apt. 87
+(Meadowglen Apartments)
+Houston, Texas
+
+September 1981 - February 1985</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Larry Manchester Rented Apartment</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.65292625" lon="-83.35400774">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Larry Manchester Rented Apartment</name>
+<cmt>Village Green Apartments
+890 Village Lane
+Pontia</cmt>
+<desc>Village Green Apartments
+890 Village Lane
+Pontiac, Michigan
+
+February, 1985 - Spring 1986</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Larry Manchester Rented Apartment</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.36762057" lon="-83.22417756">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Larry Manchester Rented Apartment - Brace Street</name>
+<cmt>Brace street
+Detroit, Michigan
+1972; 1973</cmt>
+<desc>Brace street
+Detroit, Michigan
+1972; 1973</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Larry Manchester Rented Apartment - Brace Street</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.34990714" lon="-83.43523338">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Larry Manchester Rented Apartment - Deer Creek</name>
+<cmt>Deer Creek Apartments
+Canton, Michigan
+
+1973-5</cmt>
+<desc>Deer Creek Apartments
+Canton, Michigan
+
+1973-5</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Larry Manchester Rented Apartment - Deer Creek</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.64952872" lon="-83.36843752">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Larry Manchester Woodstock Home</name>
+<cmt>4080 Woodstock Road
+Waterford, Michigan 48054
+
+</cmt>
+<desc>4080 Woodstock Road
+Waterford, Michigan 48054
+
+1986-1995</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Larry Manchester Woodstock Home</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41153859" lon="-111.26849063">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>Lease Water Tank</name>
+<type> My Places Montana Locations Santi Forest Service Lease s_ylw-pushpin01</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Lease Water Tank</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.35981506" lon="-83.17345164">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>MacFarlane Elementary School</name>
+<cmt>Elementary school for the Manchester children.</cmt>
+<desc>Elementary school for the Manchester children.</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>MacFarlane Elementary School</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.35207695" lon="-83.17818063">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Manchester Family Home</name>
+<cmt>8076 Carlin, Detroit, Michigan
+1958-1965
+Locatio</cmt>
+<desc>8076 Carlin, Detroit, Michigan
+1958-1965
+Location may be off a house or two to the north.</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Manchester Family Home</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.44679544" lon="-83.06037959">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Michigan Light Guard Armory - Michigan National Guard</name>
+<type> My Places Manchester Family Places sn_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Michigan Light Guard Armory - Michigan National Guard</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.15686543" lon="-82.79056590">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.179Z</time>
+<name>Northridge Cemetary, Essex County, Ontario, Canada</name>
+<type> My Places Canadian Places s_ylw-pushpin031</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Northridge Cemetary, Essex County, Ontario, Canada</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.37866979" lon="-83.22592090">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Oak Railroad Switch Yard</name>
+<type> My Places Manchester Family Places sn_flag</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Oak Railroad Switch Yard</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.94587231" lon="-111.81798894">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.981Z</time>
+<name>Old Line Shack</name>
+<type> My Places Montana Locations Sarah Faith Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Old Line Shack</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.92054414" lon="-111.82839436">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>Old Woman Mountain Water Tank</name>
+<type> My Places Montana Locations Sarah Faith Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Old Woman Mountain Water Tank</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.14056277" lon="-82.73286118">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.173Z</time>
+<name>Original Home of Mr. &amp; Mrs. Elton &amp; Francis Newman</name>
+<cmt>Circa 1960-70's
+
+Since rebuilt by new property o</cmt>
+<desc>Circa 1960-70's
+
+Since rebuilt by new property owners.</desc>
+<type> My Places Canadian Places s_ylw-pushpin031</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Original Home of Mr. &amp; Mrs. Elton &amp; Francis Newman</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.41919111" lon="-83.11173494">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Original Location of Apartments the Manchesters Managed</name>
+<cmt>725 Whitmore Road, Detroit, Michigan
+1965-1971</cmt>
+<desc>725 Whitmore Road, Detroit, Michigan
+1965-1971</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Original Location of Apartments the Manchesters Managed</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.36296221" lon="-83.15856107">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Original Location of David MacKenzie High School</name>
+<cmt>Jana and Larry Manchester attended 1960s.</cmt>
+<desc>Jana and Larry Manchester attended 1960s.</desc>
+<type> My Places Manchester Family Places sn_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Original Location of David MacKenzie High School</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.07642364" lon="-82.73636555">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Original Location of Duchanne's Store</name>
+<cmt>Small gas station and convenience store circa 1950</cmt>
+<desc>Small gas station and convenience store circa 1950-60's</desc>
+<type> My Places Canadian Places s_ylw-pushpin031</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Original Location of Duchanne's Store</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.35158395" lon="-83.17686009">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Original Location of Food Fair Supermarket</name>
+<cmt>First employment of Larry Manchester (as a stock b</cmt>
+<desc>First employment of Larry Manchester (as a stock boy), 1964.</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Original Location of Food Fair Supermarket</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.35143117" lon="-83.17853451">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Original Location of Truman's Candies</name>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Original Location of Truman's Candies</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.37653062" lon="-83.01968997">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Original Manchester Family Home</name>
+<cmt>Rental apartment 1950-1958.</cmt>
+<desc>Rental apartment 1950-1958.</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Original Manchester Family Home</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.30346687" lon="-111.26778250">
+<ele>1581.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>PB-Barn</name>
+<cmt>Santi Ranch Barn.</cmt>
+<desc>Santi Ranch Barn.</desc>
+<type> My Places Montana Locations Santi Ranch sn_icon61</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PB-Barn</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.30341700" lon="-111.26465000">
+<ele>1611.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>PB-Jug</name>
+<cmt>Santi ranch jug.</cmt>
+<desc>Santi ranch jug.</desc>
+<type> My Places Montana Locations Santi Ranch waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PB-Jug</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.30363300" lon="-111.26566700">
+<ele>1585.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>PB-Santi</name>
+<cmt>Santi ranch house.</cmt>
+<desc>Santi ranch house.</desc>
+<type> My Places Montana Locations Santi Ranch waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PB-Santi</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41718300" lon="-111.59668300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>PB-Silos</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PB-Silos</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40970000" lon="-111.60966700">
+<ele>1252.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>PB87Bush</name>
+<cmt>12TVS53143975</cmt>
+<desc>MGRS (WGS 84) 12TVS53143975
+USNG (WGS 84) 12T VS 5314 3975
+46.4097
+111.60967</desc>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PB87Bush</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42085000" lon="-111.61480000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>PBGrain1</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PBGrain1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41790000" lon="-111.63986700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>PBGrain2</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PBGrain2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39988300" lon="-111.26726700">
+<ele>1811.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>PBHillt1</name>
+<cmt>Hilltop Section 31.</cmt>
+<desc>Hilltop Section 31.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PBHillt1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39630000" lon="-111.27210000">
+<ele>1742.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>PBIceHou</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PBIceHou</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.44231700" lon="-111.47266700">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>PBMcNeil</name>
+<type> My Places Montana Locations Broadwater County Waypoints waypoint_n0</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PBMcNeil</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41625000" lon="-111.27326700">
+<ele>1957.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>PBPulpi1</name>
+<cmt>Prominent overlook.</cmt>
+<desc>Prominent overlook.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PBPulpi1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41305000" lon="-111.26795000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>PBRayCre</name>
+<cmt>Ray Creek crossing.</cmt>
+<desc>Ray Creek crossing.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PBRayCre</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41025000" lon="-111.60955000">
+<ele>1248.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>PNT-A</name>
+<cmt>Bushbuck property perimeter.</cmt>
+<desc>Bushbuck property perimeter.</desc>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PNT-A</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41010000" lon="-111.61061700">
+<ele>1252.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>PNT-B</name>
+<cmt>Bushbuck property perimeter.</cmt>
+<desc>Bushbuck property perimeter.</desc>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PNT-B</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40995000" lon="-111.61195000">
+<ele>1254.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>PNT-C</name>
+<cmt>Bushbuck property perimeter.</cmt>
+<desc>Bushbuck property perimeter.</desc>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PNT-C</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40890000" lon="-111.61095000">
+<ele>1251.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>PNT-D</name>
+<cmt>Bushbuck property perimeter.</cmt>
+<desc>Bushbuck property perimeter.</desc>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PNT-D</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40911700" lon="-111.61030000">
+<ele>1248.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>PNT-E</name>
+<cmt>Bushbuck property perimeter.</cmt>
+<desc>Bushbuck property perimeter.</desc>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PNT-E</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40950000" lon="-111.60915000">
+<ele>1244.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>PNT-F</name>
+<cmt>Bushbuck property perimeter.</cmt>
+<desc>Bushbuck property perimeter.</desc>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PNT-F</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40986700" lon="-111.60936700">
+<ele>1243.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>PNT-G</name>
+<cmt>Bushbuck property perimeter.</cmt>
+<desc>Bushbuck property perimeter.</desc>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>PNT-G</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.95262553" lon="-82.45270287">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Port Huron Armory - Michigan National Guard</name>
+<type> My Places Manchester Family Places sn_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Port Huron Armory - Michigan National Guard</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="51.24959778" lon="-0.76877152">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.988Z</time>
+<name>Possible Location of Warburg Barracks, Aldershot</name>
+<cmt>Barracks demolished 1959.</cmt>
+<desc>Barracks demolished 1959.</desc>
+<type> My Places WWII Sites failed14</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Possible Location of Warburg Barracks, Aldershot</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="50.57017329" lon="17.55917051">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>POW Camp - Stalag 344</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_VI</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_VIII-B
+
+50.53884°N 17.55872°E</desc>
+<type> My Places German POW Camps s_ylw-pushpin02</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>POW Camp - Stalag 344</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="53.32619560" lon="14.98550076">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>POW Camp - Stalag II D???</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_II</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_II-D</desc>
+<type> My Places German POW Camps s_ylw-pushpin02</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>POW Camp - Stalag II D???</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="50.56863587" lon="17.55944585">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>POW Camp - Stalag VIII B</name>
+<cmt>Referenc: https://en.wikipedia.org/wiki/Stalag_VII</cmt>
+<desc>Referenc: https://en.wikipedia.org/wiki/Stalag_VIII-B</desc>
+<type> My Places German POW Camps s_ylw-pushpin02</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>POW Camp - Stalag VIII B</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="50.55778321" lon="17.59692682">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Prisoners' Cemetary</name>
+<type> My Places German POW Camps sn_ylw-pushpin1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Prisoners' Cemetary</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.35366352" lon="-83.18200972">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Railroad Spur Where the Kids Played</name>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Railroad Spur Where the Kids Played</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="53.19136436" lon="13.16295634">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.988Z</time>
+<name>Ravensbruck Concentration Camp</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Ravensbr%</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Ravensbr%C3%BCck_concentration_camp</desc>
+<type> My Places WWII Sites s_ylw-pushpin021</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Ravensbruck Concentration Camp</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.03656880" lon="-82.74704253">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Reive Family Burial Plots</name>
+<type> My Places Canadian Places s_ylw-pushpin031</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Reive Family Burial Plots</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="27.81930245" lon="-82.74610773">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Residence of Mr. &amp; Mrs. John &amp; Onnellee Edwards</name>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Residence of Mr. &amp; Mrs. John &amp; Onnellee Edwards</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="27.50816103" lon="-82.50685728">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Residence of Mr. &amp; Mrs. Keith &amp; Tina Williams</name>
+<cmt>513 Mast Drive
+Bradenton, Florida 34208
+USA</cmt>
+<desc>513 Mast Drive
+Bradenton, Florida 34208
+USA</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Residence of Mr. &amp; Mrs. Keith &amp; Tina Williams</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.03703640" lon="-82.60527930">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Residence of Mr. &amp; Mrs. Richard &amp; Catherine Anne Henze (Nee Newman)</name>
+<cmt>300 Sherk Street
+Apt. 1001
+Leamington, Ontario N</cmt>
+<desc>300 Sherk Street
+Apt. 1001
+Leamington, Ontario N8H4N7
+Canada</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Residence of Mr. &amp; Mrs. Richard &amp; Catherine Anne Henze (Nee Newman)</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.28371417" lon="-83.38488194">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Residence of Mr. Harry Michael Manchester</name>
+<cmt>35200 Sims St.
+Apt. 903
+Wayne, Michigan 48184
+U</cmt>
+<desc>35200 Sims St.
+Apt. 903
+Wayne, Michigan 48184
+USA</desc>
+<type> My Places Manchester Family Places s_ylw-pushpin0310</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Residence of Mr. Harry Michael Manchester</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="42.30718817" lon="-83.15206851">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.182Z</time>
+<name>Roughmere Railroad Switch Yard</name>
+<type> My Places Manchester Family Places sn_flag</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Roughmere Railroad Switch Yard</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40036700" lon="-111.26560000">
+<ele>1821.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>RP-Auto</name>
+<cmt>Old rusted-out automobile chassis.</cmt>
+<desc>Old rusted-out automobile chassis.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>RP-Auto</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40781700" lon="-111.26540000">
+<ele>1880.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>RPMeado1</name>
+<cmt>Open Meadow Section 31.</cmt>
+<desc>Open Meadow Section 31.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>RPMeado1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40355000" lon="-111.27035000">
+<ele>1835.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>RPMeado2</name>
+<cmt>RP Open Meadow Section 31.</cmt>
+<desc>RP Open Meadow Section 31.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>RPMeado2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40283300" lon="-111.26715000">
+<ele>1821.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>RPShack1</name>
+<cmt>Old homestead buildings Section 31.</cmt>
+<desc>Old homestead buildings Section 31.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>RPShack1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39603300" lon="-111.27253300">
+<ele>1768.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>RPShack2</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>RPShack2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41156700" lon="-111.26851700">
+<ele>1917.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>RPWateTa</name>
+<cmt>Section 30 water tank.</cmt>
+<desc>Section 30 water tank.</desc>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>RPWateTa</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40013300" lon="-111.63653300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>RPWatTa2</name>
+<type> My Places Montana Locations Antelope Flats &amp; Vicinity waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>RPWatTa2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.30362093" lon="-111.26569444">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>Santi Ranch House</name>
+<type> My Places Montana Locations Santi Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Santi Ranch House</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.30630568" lon="-111.27078739">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>Santi Ranch Water Tank</name>
+<type> My Places Montana Locations Santi Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Santi Ranch Water Tank</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.84767828" lon="-111.62148519">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.981Z</time>
+<name>Sarah Faith Barn</name>
+<type> My Places Montana Locations Sarah Faith Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Sarah Faith Barn</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.85838541" lon="-111.61183959">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.981Z</time>
+<name>Sarah Faith Ranch House</name>
+<type> My Places Montana Locations Sarah Faith Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Sarah Faith Ranch House</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.84782545" lon="-111.62067117">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.981Z</time>
+<name>Sarah Faith Stock Pens</name>
+<type> My Places Montana Locations Sarah Faith Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Sarah Faith Stock Pens</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="37.09652780" lon="-113.56841640">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>St George</name>
+<cmt>&lt;!DOCTYPE html&gt;&lt;html lang="en"&gt; &lt;head&gt; &lt;style&gt;body</cmt>
+<desc>&lt;!DOCTYPE html&gt;&lt;html lang="en"&gt; &lt;head&gt; &lt;style&gt;body{font-family:Roboto,Arial,sans-serif}._qNc{background-color:#fafafa;border-radius:2px;bottom:2px;left:2px;position:absolute;right:2px;top:2px}._yNc{font-size:18px;font-weight:bold;line-height:25px;margin-bottom:5px}._pNc{font-size:14px;font-weight:300;line-height:18px;margin-bottom:5px}._vNc{font-size:16px;line-height:normal;color:#e7711b;margin-right:5px}.review-count{font-size:12px;line-height:normal}._wNc,._N8b,._M8b{display:inline-block;background-image:url('//maps.gstatic.com/tactile/omnibox/star-20130618.png');width:13px;height:13px;background-size:36px 12px}._N8b{background-position:-13px 0}._M8b{background-position:-25px 0}._rNc{font-size:12px;margin-bottom:2px}._tNc{font-size:14px;margin-bottom:2px}._CVi{font-size:14px;margin-bottom:2px;margin-top:5px}._DVi{font-size:14px;margin-bottom:2px;margin-top:5px}._xNc{font-size:14px;margin-bottom:2px;margin-top:5px}._i8c{font-size:14px;margin-bottom:2px}._mtd{font-size:14px;padding:6px 15px 2px;margin-bottom:5px}._uNc{overflow:hidden;display:inline-block;vertical-align:top;position:relative}._IGc{font-size:10px;font-style:italic}._EVi{font-weight:600}&lt;/style&gt; &lt;meta content="width=device-width, initial-scale=1" name="viewport"&gt; &lt;/head&gt; &lt;body&gt; &lt;div class="_qNc"&gt; &lt;div class="_ltd"&gt; &lt;div class="_uNc"&gt; &lt;img alt="St George" src="http://lh3.googleusercontent.com/proxy/g26oslnBVH_SDj837E6fS5I5psspRbpyZ-Xhe2QZtyymdLoWxSlpt_jle1NrRrZ-vCngog7fb6cJepREAHkdXJIyV_WkDA=w408-h306-k-no" width="100%"&gt; &lt;/div&gt; &lt;/div&gt; &lt;br&gt; &lt;div&gt; &lt;span class="_yNc"&gt;St George&lt;/span&gt;  &lt;span class="_rNc"&gt;&lt;/span&gt; &lt;/div&gt; &lt;div class="_pNc"&gt; &lt;div&gt; Utah &lt;/div&gt; &lt;/div&gt; &lt;div class="_CVi"&gt; &lt;div&gt; &lt;span&gt;St. George is a city in and the county seat of Washington County, Utah, United States. Located in the southwestern part of the state on the Arizona border, near the tri-state junction of Utah, Arizona ...&lt;/span&gt; &lt;/div&gt;&lt;div&gt; &lt;span&gt;&lt;/span&gt; &lt;/div&gt; &lt;span class="_bUi"&gt; &lt;a href="/url?q=https://en.wikipedia.org/wiki/St._George,_Utah&amp;amp;sa=U&amp;amp;ved=0ahUKEwiHu5u49bDUAhUWzWMKHYZGBWcQ4lkIDygAMAA&amp;amp;usg=AFQjCNEX0S2vVu6e_5P-no-JY9aIt4hgMQ" target="_blank"&gt; Wikipedia &lt;/a&gt; &lt;/span&gt; &lt;/div&gt; &lt;div class="_DVi"&gt; &lt;span class="_EVi"&gt;Elevation&lt;/span&gt;: &lt;span class="_uWi"&gt;2,860′&lt;/span&gt; &lt;/div&gt;&lt;div class="_DVi"&gt; &lt;span class="_EVi"&gt;Population&lt;/span&gt;: &lt;span class="_uWi"&gt;78,505 (2014)&lt;/span&gt; &lt;/div&gt;&lt;div class="_DVi"&gt; &lt;span class="_EVi"&gt;Area code&lt;/span&gt;: &lt;span class="_uWi"&gt;435&lt;/span&gt; &lt;/div&gt; &lt;div class="_xNc"&gt;&lt;/div&gt; &lt;br&gt;  &lt;div class="_i8c"&gt;&lt;/div&gt; &lt;div class="_DWd"&gt; &lt;a href="#" target="_blank"&gt;  &lt;/a&gt; &lt;/div&gt; &lt;br&gt;  &lt;span class="reviews"&gt; &lt;a href="#" target="_blank"&gt; &lt;span class="review-count"&gt;&lt;/span&gt;&lt;/a&gt; &lt;/span&gt; &lt;div class="_bpd"&gt;  &lt;/div&gt; &lt;/div&gt; &lt;/body&gt; &lt;/html&gt;</desc>
+<type> My Places st. george utah</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>St George</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="52.86139000" lon="9.72868176">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Stalag 321 Monuments</name>
+<type> My Places German POW Camps sn_ylw-pushpin10</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag 321 Monuments</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="53.52490649" lon="13.29310216">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Stalag II A</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Camp_F%C3</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Camp_F%C3%BCnfeichen</desc>
+<type> My Places German POW Camps sn_ylw-pushpin10</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag II A</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="53.68530405" lon="16.90960574">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Stalag II B</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_II</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_II-B</desc>
+<type> My Places German POW Camps sn_ylw-pushpin1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag II B</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="52.05830000" lon="13.11470000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Stalag III A</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_II</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_III-A</desc>
+<type> My Places German POW Camps default0</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag III A</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="52.62540000" lon="14.60280000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Stalag III C</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_II</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_III-C</desc>
+<type> My Places German POW Camps default0</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag III C</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="52.41060000" lon="13.32100000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Stalag III D</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_II</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_III-D</desc>
+<type> My Places German POW Camps default0</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag III D</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="51.45190314" lon="14.19960021">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Stalag IV A</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_IV</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_IV-A</desc>
+<type> My Places German POW Camps default0</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag IV A</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="51.44598000" lon="13.28300000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Stalag IV B</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_IV</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_IV-B</desc>
+<type> My Places German POW Camps default0</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag IV B</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="50.68156305" lon="13.78811670">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Stalag IV C</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_IV</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_IV-C</desc>
+<type> My Places German POW Camps default1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag IV C</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="51.56030000" lon="12.98980000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Stalag IV D</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_IV</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_IV-D</desc>
+<type> My Places German POW Camps default1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag IV D</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="50.87170000" lon="12.83620000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Stalag IV F</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_IV</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_IV-F</desc>
+<type> My Places German POW Camps default1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag IV F</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="51.30139800" lon="13.10859200">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Stalag IV G</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_IV</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_IV-G</desc>
+<type> My Places German POW Camps default1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag IV G</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="51.59768254" lon="15.30686686">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Stalag Luft III</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_Lu</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_Luft_III</desc>
+<type> My Places German POW Camps s_ylw-pushpin05</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag Luft III</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="48.48870000" lon="11.94350000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Stalag VII A</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_VI</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_VII-A</desc>
+<type> My Places German POW Camps sn_ylw-pushpin1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag VII A</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="51.12412302" lon="15.01002966">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Stalag VIII A</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_VI</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_VIII-A</desc>
+<type> My Places German POW Camps sn_ylw-pushpin1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag VIII A</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="51.59760000" lon="15.29440000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Stalag VIII C</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_VI</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_VIII-C</desc>
+<type> My Places German POW Camps sn_ylw-pushpin1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag VIII C</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="49.74876000" lon="18.62318000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Stalag VIII D???</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_VI</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_VIII-D</desc>
+<type> My Places German POW Camps sn_ylw-pushpin1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag VIII D???</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="51.47600000" lon="15.40420000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Stalag VIII E</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_VI</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_VIII-E</desc>
+<type> My Places German POW Camps sn_ylw-pushpin1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag VIII E</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="50.53884000" lon="17.55872000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Stalag VIII F</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_VI</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_VIII-F</desc>
+<type> My Places German POW Camps sn_ylw-pushpin1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag VIII F</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="52.85704807" lon="9.72054098">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Stalag XI B</name>
+<cmt>Reference:&lt;a href="https://en.wikipedia.org/wiki/S</cmt>
+<desc>Reference:&lt;a href="https://en.wikipedia.org/wiki/Stalag_XI-B"&gt; https://en.wikipedia.org/wiki/Stalag_XI-B&lt;/a&gt;</desc>
+<type> My Places German POW Camps sn_ylw-pushpin0</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag XI B</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="52.85615187" lon="9.71654964">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.181Z</time>
+<name>Stalag XI B Reconstructed Gates</name>
+<type> My Places German POW Camps sn_ylw-pushpin10</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalag XI B Reconstructed Gates</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="50.98000000" lon="12.44000000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Stalage IV E</name>
+<cmt>Reference: https://en.wikipedia.org/wiki/Stalag_IV</cmt>
+<desc>Reference: https://en.wikipedia.org/wiki/Stalag_IV-E</desc>
+<type> My Places German POW Camps default1</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Stalage IV E</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.58320270" lon="-112.02169820">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.183Z</time>
+<name>Susan's House</name>
+<cmt>1100 Highland St.
+Helena, Montana</cmt>
+<desc>1100 Highland St.
+Helena, Montana</desc>
+<type> My Places Montana Locations s_ylw-pushpin04</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Susan's House</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39903300" lon="-111.64640000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>Temp-1</name>
+<type> My Places Montana Locations Broadwater County Waypoints waypoint_n0</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Temp-1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33876900" lon="-111.51399709">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.977Z</time>
+<name>Town Cemetery</name>
+<type> My Places Montana Locations Broadwater County Waypoints s_ylw-pushpin</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Town Cemetery</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33699000" lon="-111.60337500">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-100M</name>
+<cmt>BRGC 100-Meter Berm
+100 meters to the target stan</cmt>
+<desc>BRGC 100-Meter Berm
+100 meters to the target stanchions.</desc>
+<type> My Places Target Reference Points</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-100M</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33791500" lon="-111.60346600">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-204M</name>
+<cmt>BRGC 200-Meter Berm
+204 meters to the target stan</cmt>
+<desc>BRGC 200-Meter Berm
+204 meters to the target stanchions.</desc>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-204M</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33889200" lon="-111.60342100">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-310M</name>
+<cmt>BRGC 300-Yard Berm
+310 meters to the target stanc</cmt>
+<desc>BRGC 300-Yard Berm
+310 meters to the target stanchions.</desc>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-310M</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33944200" lon="-111.60426600">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-385M</name>
+<cmt>BRGC 400-Yard Berm
+385 meters to the target stanc</cmt>
+<desc>BRGC 400-Yard Berm
+385 meters to the target stanchions.</desc>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-385M</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33640831" lon="-111.60336526">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-40M</name>
+<cmt>BRGC 40-Meter Target Stanchions.</cmt>
+<desc>BRGC 40-Meter Target Stanchions.</desc>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-40M</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33651400" lon="-111.60333200">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-50M</name>
+<cmt>BRGC 
+51 meters to the target stanchions.</cmt>
+<desc>BRGC 
+51 meters to the target stanchions.</desc>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-50M</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.34065900" lon="-111.60397100">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-510M</name>
+<cmt>BRGC 560-Yard Berm
+510 meters to the target stanc</cmt>
+<desc>BRGC 560-Yard Berm
+510 meters to the target stanchions.</desc>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-510M</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33662854" lon="-111.60324718">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-60M</name>
+<cmt>BRGC 60-Meter Target Stanchions.</cmt>
+<desc>BRGC 60-Meter Target Stanchions.</desc>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-60M</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33676723" lon="-111.60325566">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-77M</name>
+<cmt>BRGC 77 Meter Target Stanchions.</cmt>
+<desc>BRGC 77 Meter Target Stanchions.</desc>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-77M</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.34399500" lon="-111.60660500">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-922M</name>
+<cmt>BRGC 1000-Yard Berm
+922 meters to the target stan</cmt>
+<desc>BRGC 1000-Yard Berm
+922 meters to the target stanchions.</desc>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-922M</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41005548" lon="-111.60909281">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-ElectPole1</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectPole1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41286980" lon="-111.60451670">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-ElectPole10</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectPole10</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41373082" lon="-111.60452236">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-ElectPole11</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectPole11</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41373725" lon="-111.60352906">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-ElectPole12</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectPole12</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41115462" lon="-111.60200149">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-ElectPole13</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectPole13</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41196370" lon="-111.60076232">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-ElectPole14</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectPole14</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41189091" lon="-111.60201457">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-ElectPole15</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectPole15</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41195522" lon="-111.60191230">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-ElectPole16</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectPole16</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41049923" lon="-111.60742139">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-ElectPole2</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectPole2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41027954" lon="-111.60824773">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.986Z</time>
+<name>TRP-ElectPole2</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectPole2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41072968" lon="-111.60653800">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-ElectPole4</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectPole4</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41073530" lon="-111.60606814">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-ElectPole5</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectPole5</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41073821" lon="-111.60550720">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-ElectPole6</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectPole6</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41074316" lon="-111.60447721">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-ElectPole7</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectPole7</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41102738" lon="-111.60445672">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-ElectPole8</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectPole8</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41194902" lon="-111.60448839">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-ElectPole9</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectPole9</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40901349" lon="-111.61031708">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-ElectricPoles1</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectricPoles1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40994007" lon="-111.61138926">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-ElectricPoles2</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-ElectricPoles2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41792591" lon="-111.63986894">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-Grain2</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-Grain2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41248952" lon="-111.59982588">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-GreenBarn</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-GreenBarn</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41634836" lon="-111.64182853">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-Guard6</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-Guard6</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40924430" lon="-111.61064893">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-Junipers1</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-Junipers1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41997043" lon="-111.65278424">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-Knoll1</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-Knoll1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41425417" lon="-111.58052184">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-KOA</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-KOA</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40986223" lon="-111.61081117">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-LoafingShed</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-LoafingShed</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33617095" lon="-111.60250750">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-LongRange</name>
+<cmt>BRGC Long Range Firing Line</cmt>
+<desc>BRGC Long Range Firing Line</desc>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-LongRange</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41188380" lon="-111.60467395">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-MailBox</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-MailBox</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41131552" lon="-111.61046193">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-Neighbor11</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-Neighbor11</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41190571" lon="-111.61237952">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-Neighbor12</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-Neighbor12</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41332543" lon="-111.61189632">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-Neighbor13</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-Neighbor13</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40898088" lon="-111.60917081">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-Neighbor14</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-Neighbor14</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40817763" lon="-111.60967708">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-NeighborBarn</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-NeighborBarn</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41406076" lon="-111.59006630">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-SelfStore1</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-SelfStore1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41454543" lon="-111.58397320">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-SelfStore2</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-SelfStore2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41720294" lon="-111.59674686">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-Silos</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-Silos</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40960946" lon="-111.61046061">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-StonePillars</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-StonePillars</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.33607600" lon="-111.60312300">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP-Zero</name>
+<cmt>BRGC Short Range Firing Line</cmt>
+<desc>BRGC Short Range Firing Line</desc>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP-Zero</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41011596" lon="-111.60615294">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP_Neighbor1</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP_Neighbor1</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41068327" lon="-111.60154129">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP_Neighbor10</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP_Neighbor10</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41150723" lon="-111.60420673">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.987Z</time>
+<name>TRP_Neighbor2</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP_Neighbor2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40899493" lon="-111.60386112">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.988Z</time>
+<name>TRP_Neighbor3</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP_Neighbor3</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40733793" lon="-111.60561427">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.988Z</time>
+<name>TRP_Neighbor4</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP_Neighbor4</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40647684" lon="-111.60528868">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.988Z</time>
+<name>TRP_Neighbor5</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP_Neighbor5</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40597474" lon="-111.60050339">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.988Z</time>
+<name>TRP_Neighbor6</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP_Neighbor6</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40949770" lon="-111.60128914">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.988Z</time>
+<name>TRP_Neighbor7</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP_Neighbor7</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41416422" lon="-111.60420610">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.988Z</time>
+<name>TRP_Neighbor8</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP_Neighbor8</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41221731" lon="-111.60812459">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.988Z</time>
+<name>TRP_Neighbor9</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP_Neighbor9</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41428161" lon="-111.59783428">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.988Z</time>
+<name>TRP_SilosInn</name>
+<type> My Places Target Reference Points sn_target</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>TRP_SilosInn</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.92856852" lon="-111.83421528">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.981Z</time>
+<name>West End Stock Pens</name>
+<type> My Places Montana Locations Sarah Faith Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>West End Stock Pens</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.92836410" lon="-111.83482468">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>West End Stock Pens Water Tank</name>
+<type> My Places Montana Locations Sarah Faith Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>West End Stock Pens Water Tank</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.94379747" lon="-111.82115716">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.981Z</time>
+<name>West End Water Tank 2</name>
+<type> My Places Montana Locations Sarah Faith Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>West End Water Tank 2</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.96180715" lon="-111.80429685">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.981Z</time>
+<name>West End Water Tank 3</name>
+<type> My Places Montana Locations Sarah Faith Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>West End Water Tank 3</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.97788181" lon="-111.80299049">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.981Z</time>
+<name>West End Water Tank 4</name>
+<type> My Places Montana Locations Sarah Faith Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>West End Water Tank 4</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.94441736" lon="-111.83308429">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>West End Water Tank 5</name>
+<type> My Places Montana Locations Sarah Faith Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>West End Water Tank 5</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="45.95338366" lon="-111.84355044">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>West End Water Tank 6</name>
+<type> My Places Montana Locations Sarah Faith Ranch s_ylw-pushpin2</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>West End Water Tank 6</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="53.32000000" lon="14.98000000">
+<ele>0.000</ele>
+<time>2018-06-01T18:39:32.180Z</time>
+<name>Wikipedia Location for Stalag II D</name>
+<type> My Places German POW Camps failed12</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Wikipedia Location for Stalag II D</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41421700" lon="-111.27990000">
+<ele>1865.000</ele>
+<time>2018-06-01T18:39:32.980Z</time>
+<name>WPT001</name>
+<type> My Places Montana Locations Santi Forest Service Lease waypoint_n</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>WPT001</label_text>
+</label>
+</extensions>
+</wpt>
+<trk>
+<name>Current Activity: 13 JAN 2025 11:26</name>
+<type>GPS Tracklog</type>
+<extensions>
+<override_color xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/5">00ffff</override_color>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Current Activity: 13 JAN 2025 11:26</label_text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>ff6820</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Solid</pattern>
+</line>
+</extensions>
+<trkseg>
+<trkpt lat="46.40971676" lon="-111.60968883">
+<ele>1240.560</ele>
+<time>2025-01-13T18:26:25Z</time>
+</trkpt>
+<trkpt lat="46.40971600" lon="-111.60968539">
+<ele>1240.530</ele>
+<time>2025-01-13T18:26:26Z</time>
+</trkpt>
+<trkpt lat="46.40974333" lon="-111.60977315">
+<ele>1240.500</ele>
+<time>2025-01-13T18:26:50Z</time>
+</trkpt>
+<trkpt lat="46.40975523" lon="-111.60974859">
+<ele>1240.470</ele>
+<time>2025-01-13T18:27:14Z</time>
+</trkpt>
+<trkpt lat="46.40973520" lon="-111.60974122">
+<ele>1240.440</ele>
+<time>2025-01-13T18:27:40Z</time>
+</trkpt>
+<trkpt lat="46.40971902" lon="-111.60973426">
+<ele>1239.970</ele>
+<time>2025-01-13T18:27:58Z</time>
+</trkpt>
+<trkpt lat="46.40967208" lon="-111.60970987">
+<ele>1240.170</ele>
+<time>2025-01-13T18:28:31Z</time>
+</trkpt>
+<trkpt lat="46.40967250" lon="-111.60970593">
+<ele>1240.330</ele>
+<time>2025-01-13T18:28:51Z</time>
+</trkpt>
+<trkpt lat="46.40968423" lon="-111.60967047">
+<ele>1240.500</ele>
+<time>2025-01-13T18:29:18Z</time>
+</trkpt>
+<trkpt lat="46.40968298" lon="-111.60971045">
+<ele>1240.730</ele>
+<time>2025-01-13T18:29:44Z</time>
+</trkpt>
+<trkpt lat="46.40970049" lon="-111.60975077">
+<ele>1240.840</ele>
+<time>2025-01-13T18:30:11Z</time>
+</trkpt>
+<trkpt lat="46.40968985" lon="-111.60972940">
+<ele>1240.170</ele>
+<time>2025-01-13T18:30:27Z</time>
+</trkpt>
+<trkpt lat="46.40970888" lon="-111.60973543">
+<ele>1241.640</ele>
+<time>2025-01-13T18:30:44Z</time>
+</trkpt>
+<trkpt lat="46.40969245" lon="-111.60976133">
+<ele>1240.800</ele>
+<time>2025-01-13T18:31:13Z</time>
+</trkpt>
+<trkpt lat="46.40966688" lon="-111.60975169">
+<ele>1241.010</ele>
+<time>2025-01-13T18:31:39Z</time>
+</trkpt>
+<trkpt lat="46.40970628" lon="-111.60977399">
+<ele>1241.070</ele>
+<time>2025-01-13T18:32:14Z</time>
+</trkpt>
+<trkpt lat="46.40970477" lon="-111.60978078">
+<ele>1241.140</ele>
+<time>2025-01-13T18:32:42Z</time>
+</trkpt>
+<trkpt lat="46.40968348" lon="-111.60976360">
+<ele>1241.090</ele>
+<time>2025-01-13T18:33:17Z</time>
+</trkpt>
+<trkpt lat="46.40966789" lon="-111.60975287">
+<ele>1241.230</ele>
+<time>2025-01-13T18:33:46Z</time>
+</trkpt>
+<trkpt lat="46.40966806" lon="-111.60970568">
+<ele>1241.280</ele>
+<time>2025-01-13T18:34:10Z</time>
+</trkpt>
+<trkpt lat="46.40966018" lon="-111.60969235">
+<ele>1241.340</ele>
+<time>2025-01-13T18:34:34Z</time>
+</trkpt>
+<trkpt lat="46.40967233" lon="-111.60966754">
+<ele>1241.310</ele>
+<time>2025-01-13T18:34:57Z</time>
+</trkpt>
+<trkpt lat="46.40966227" lon="-111.60970249">
+<ele>1241.270</ele>
+<time>2025-01-13T18:35:23Z</time>
+</trkpt>
+<trkpt lat="46.40966822" lon="-111.60971012">
+<ele>1241.210</ele>
+<time>2025-01-13T18:35:51Z</time>
+</trkpt>
+<trkpt lat="46.40970083" lon="-111.60975438">
+<ele>1241.230</ele>
+<time>2025-01-13T18:36:16Z</time>
+</trkpt>
+<trkpt lat="46.40968708" lon="-111.60978648">
+<ele>1241.040</ele>
+<time>2025-01-13T18:36:48Z</time>
+</trkpt>
+<trkpt lat="46.40969220" lon="-111.60983903">
+<ele>1240.920</ele>
+<time>2025-01-13T18:37:07Z</time>
+</trkpt>
+<trkpt lat="46.40967007" lon="-111.60973367">
+<ele>1240.900</ele>
+<time>2025-01-13T18:37:37Z</time>
+</trkpt>
+<trkpt lat="46.40966085" lon="-111.60972135">
+<ele>1240.740</ele>
+<time>2025-01-13T18:38:02Z</time>
+</trkpt>
+<trkpt lat="46.40966655" lon="-111.60966469">
+<ele>1240.700</ele>
+<time>2025-01-13T18:38:24Z</time>
+</trkpt>
+<trkpt lat="46.40967795" lon="-111.60969922">
+<ele>1240.570</ele>
+<time>2025-01-13T18:38:49Z</time>
+</trkpt>
+<trkpt lat="46.40969605" lon="-111.60967215">
+<ele>1240.540</ele>
+<time>2025-01-13T18:39:14Z</time>
+</trkpt>
+<trkpt lat="46.40969194" lon="-111.60966209">
+<ele>1240.490</ele>
+<time>2025-01-13T18:39:41Z</time>
+</trkpt>
+<trkpt lat="46.40968264" lon="-111.60961163">
+<ele>1240.390</ele>
+<time>2025-01-13T18:40:00Z</time>
+</trkpt>
+<trkpt lat="46.40969153" lon="-111.60956243">
+<ele>1240.240</ele>
+<time>2025-01-13T18:40:18Z</time>
+</trkpt>
+<trkpt lat="46.40969454" lon="-111.60956109">
+<ele>1240.350</ele>
+<time>2025-01-13T18:40:43Z</time>
+</trkpt>
+<trkpt lat="46.40968398" lon="-111.60954718">
+<ele>1240.220</ele>
+<time>2025-01-13T18:41:03Z</time>
+</trkpt>
+<trkpt lat="46.40970284" lon="-111.60957936">
+<ele>1240.430</ele>
+<time>2025-01-13T18:41:26Z</time>
+</trkpt>
+<trkpt lat="46.40969773" lon="-111.60960685">
+<ele>1240.350</ele>
+<time>2025-01-13T18:41:47Z</time>
+</trkpt>
+<trkpt lat="46.40968868" lon="-111.60963007">
+<ele>1240.440</ele>
+<time>2025-01-13T18:42:13Z</time>
+</trkpt>
+<trkpt lat="46.40968080" lon="-111.60963443">
+<ele>1240.480</ele>
+<time>2025-01-13T18:42:34Z</time>
+</trkpt>
+<trkpt lat="46.40969203" lon="-111.60966142">
+<ele>1240.530</ele>
+<time>2025-01-13T18:42:54Z</time>
+</trkpt>
+<trkpt lat="46.40969823" lon="-111.60971967">
+<ele>1240.640</ele>
+<time>2025-01-13T18:43:18Z</time>
+</trkpt>
+<trkpt lat="46.40971038" lon="-111.60969964">
+<ele>1240.820</ele>
+<time>2025-01-13T18:43:36Z</time>
+</trkpt>
+<trkpt lat="46.40969169" lon="-111.60973309">
+<ele>1240.940</ele>
+<time>2025-01-13T18:44:07Z</time>
+</trkpt>
+<trkpt lat="46.40971298" lon="-111.60975957">
+<ele>1240.910</ele>
+<time>2025-01-13T18:44:34Z</time>
+</trkpt>
+<trkpt lat="46.40972279" lon="-111.60975588">
+<ele>1240.970</ele>
+<time>2025-01-13T18:45:03Z</time>
+</trkpt>
+<trkpt lat="46.40973310" lon="-111.60976318">
+<ele>1241.040</ele>
+<time>2025-01-13T18:45:29Z</time>
+</trkpt>
+<trkpt lat="46.40973268" lon="-111.60977072">
+<ele>1241.020</ele>
+<time>2025-01-13T18:45:57Z</time>
+</trkpt>
+<trkpt lat="46.40971558" lon="-111.60976997">
+<ele>1241.130</ele>
+<time>2025-01-13T18:46:26Z</time>
+</trkpt>
+<trkpt lat="46.40971793" lon="-111.60978799">
+<ele>1240.980</ele>
+<time>2025-01-13T18:47:01Z</time>
+</trkpt>
+<trkpt lat="46.40970670" lon="-111.60977969">
+<ele>1241.060</ele>
+<time>2025-01-13T18:47:27Z</time>
+</trkpt>
+<trkpt lat="46.40971206" lon="-111.60976938">
+<ele>1241.080</ele>
+<time>2025-01-13T18:48:00Z</time>
+</trkpt>
+<trkpt lat="46.40971223" lon="-111.60977189">
+<ele>1241.320</ele>
+<time>2025-01-13T18:48:30Z</time>
+</trkpt>
+<trkpt lat="46.40971743" lon="-111.60977894">
+<ele>1241.450</ele>
+<time>2025-01-13T18:48:52Z</time>
+</trkpt>
+<trkpt lat="46.40971365" lon="-111.60974734">
+<ele>1241.560</ele>
+<time>2025-01-13T18:49:15Z</time>
+</trkpt>
+<trkpt lat="46.40971047" lon="-111.60968045">
+<ele>1241.610</ele>
+<time>2025-01-13T18:49:38Z</time>
+</trkpt>
+<trkpt lat="46.40970267" lon="-111.60968087">
+<ele>1241.250</ele>
+<time>2025-01-13T18:49:42Z</time>
+</trkpt>
+</trkseg>
+</trk>
+<trk>
+<name>Current Activity: 13 JAN 2025 11:26: 1/13/2025 2:20 PM</name>
+<type>GPS Tracklog</type>
+<extensions>
+<override_color xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/5">00ffff</override_color>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Current Activity: 13 JAN 2025 11:26: 1/13/2025 2:20 PM</label_text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>ff6820</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Solid</pattern>
+</line>
+</extensions>
+<trkseg>
+<trkpt lat="46.40977082" lon="-111.60988497">
+<ele>1241.160</ele>
+<time>2025-01-13T21:20:55Z</time>
+</trkpt>
+<trkpt lat="46.40976160" lon="-111.60989737">
+<ele>1241.060</ele>
+<time>2025-01-13T21:20:56Z</time>
+</trkpt>
+<trkpt lat="46.40977736" lon="-111.60967634">
+<ele>1241.100</ele>
+<time>2025-01-13T21:21:13Z</time>
+</trkpt>
+<trkpt lat="46.40981826" lon="-111.60972395">
+<ele>1241.170</ele>
+<time>2025-01-13T21:21:30Z</time>
+</trkpt>
+<trkpt lat="46.40981658" lon="-111.60974558">
+<ele>1239.730</ele>
+<time>2025-01-13T21:21:35Z</time>
+</trkpt>
+<trkpt lat="46.40981072" lon="-111.60976192">
+<ele>1242.890</ele>
+<time>2025-01-13T21:21:38Z</time>
+</trkpt>
+<trkpt lat="46.40979940" lon="-111.60977885">
+<ele>1241.440</ele>
+<time>2025-01-13T21:21:56Z</time>
+</trkpt>
+<trkpt lat="46.40978574" lon="-111.60967944">
+<ele>1241.420</ele>
+<time>2025-01-13T21:22:34Z</time>
+</trkpt>
+<trkpt lat="46.40977342" lon="-111.60974340">
+<ele>1240.940</ele>
+<time>2025-01-13T21:22:54Z</time>
+</trkpt>
+<trkpt lat="46.40983553" lon="-111.60971859">
+<ele>1241.370</ele>
+<time>2025-01-13T21:23:14Z</time>
+</trkpt>
+<trkpt lat="46.40982119" lon="-111.60973283">
+<ele>1241.320</ele>
+<time>2025-01-13T21:23:38Z</time>
+</trkpt>
+<trkpt lat="46.40984240" lon="-111.60971766">
+<ele>1242.020</ele>
+<time>2025-01-13T21:23:52Z</time>
+</trkpt>
+<trkpt lat="46.40984927" lon="-111.60975555">
+<ele>1241.890</ele>
+<time>2025-01-13T21:24:06Z</time>
+</trkpt>
+<trkpt lat="46.40977870" lon="-111.60964156">
+<ele>1241.480</ele>
+<time>2025-01-13T21:26:28Z</time>
+</trkpt>
+<trkpt lat="46.40986025" lon="-111.60959914">
+<ele>1241.420</ele>
+<time>2025-01-13T21:26:42Z</time>
+</trkpt>
+<trkpt lat="46.40988506" lon="-111.60934442">
+<ele>1240.250</ele>
+<time>2025-01-13T21:26:51Z</time>
+</trkpt>
+<trkpt lat="46.40965305" lon="-111.60911978">
+<ele>1239.660</ele>
+<time>2025-01-13T21:27:06Z</time>
+</trkpt>
+<trkpt lat="46.40928014" lon="-111.60914275">
+<ele>1239.770</ele>
+<time>2025-01-13T21:27:26Z</time>
+</trkpt>
+<trkpt lat="46.40902567" lon="-111.60937107">
+<ele>1241.010</ele>
+<time>2025-01-13T21:27:43Z</time>
+</trkpt>
+<trkpt lat="46.40902240" lon="-111.60937878">
+<ele>1241.730</ele>
+<time>2025-01-13T21:28:17Z</time>
+</trkpt>
+<trkpt lat="46.40902097" lon="-111.60937945">
+<ele>1241.840</ele>
+<time>2025-01-13T21:29:08Z</time>
+</trkpt>
+<trkpt lat="46.40902533" lon="-111.60941684">
+<ele>1241.840</ele>
+<time>2025-01-13T21:29:58Z</time>
+</trkpt>
+<trkpt lat="46.40930168" lon="-111.60910956">
+<ele>1240.900</ele>
+<time>2025-01-13T21:30:16Z</time>
+</trkpt>
+<trkpt lat="46.40957200" lon="-111.60908835">
+<ele>1239.800</ele>
+<time>2025-01-13T21:30:30Z</time>
+</trkpt>
+<trkpt lat="46.41014163" lon="-111.60942656">
+<ele>1239.850</ele>
+<time>2025-01-13T21:30:59Z</time>
+</trkpt>
+<trkpt lat="46.41082317" lon="-111.60977047">
+<ele>1239.900</ele>
+<time>2025-01-13T21:31:33Z</time>
+</trkpt>
+<trkpt lat="46.41144393" lon="-111.60987273">
+<ele>1238.730</ele>
+<time>2025-01-13T21:32:02Z</time>
+</trkpt>
+<trkpt lat="46.41186772" lon="-111.60975748">
+<ele>1238.020</ele>
+<time>2025-01-13T21:32:23Z</time>
+</trkpt>
+<trkpt lat="46.41188197" lon="-111.60912858">
+<ele>1236.170</ele>
+<time>2025-01-13T21:32:43Z</time>
+</trkpt>
+<trkpt lat="46.41189312" lon="-111.60830540">
+<ele>1233.150</ele>
+<time>2025-01-13T21:33:09Z</time>
+</trkpt>
+<trkpt lat="46.41191097" lon="-111.60732388">
+<ele>1230.100</ele>
+<time>2025-01-13T21:33:40Z</time>
+</trkpt>
+<trkpt lat="46.41191969" lon="-111.60643363">
+<ele>1227.030</ele>
+<time>2025-01-13T21:34:08Z</time>
+</trkpt>
+<trkpt lat="46.41192648" lon="-111.60560114">
+<ele>1224.000</ele>
+<time>2025-01-13T21:34:34Z</time>
+</trkpt>
+<trkpt lat="46.41192664" lon="-111.60471945">
+<ele>1221.200</ele>
+<time>2025-01-13T21:35:02Z</time>
+</trkpt>
+<trkpt lat="46.41192170" lon="-111.60469146">
+<ele>1221.180</ele>
+<time>2025-01-13T21:35:03Z</time>
+</trkpt>
+<trkpt lat="46.41191315" lon="-111.60466949">
+<ele>1221.090</ele>
+<time>2025-01-13T21:35:04Z</time>
+</trkpt>
+<trkpt lat="46.41190259" lon="-111.60465634">
+<ele>1221.050</ele>
+<time>2025-01-13T21:35:05Z</time>
+</trkpt>
+<trkpt lat="46.41189236" lon="-111.60465064">
+<ele>1221.020</ele>
+<time>2025-01-13T21:35:06Z</time>
+</trkpt>
+<trkpt lat="46.41188608" lon="-111.60464829">
+<ele>1220.970</ele>
+<time>2025-01-13T21:35:07Z</time>
+</trkpt>
+<trkpt lat="46.41188876" lon="-111.60461535">
+<ele>1220.240</ele>
+<time>2025-01-13T21:35:27Z</time>
+</trkpt>
+<trkpt lat="46.41190133" lon="-111.60462524">
+<ele>1220.230</ele>
+<time>2025-01-13T21:35:28Z</time>
+</trkpt>
+<trkpt lat="46.41191248" lon="-111.60464737">
+<ele>1220.180</ele>
+<time>2025-01-13T21:35:29Z</time>
+</trkpt>
+<trkpt lat="46.41192078" lon="-111.60467570">
+<ele>1220.110</ele>
+<time>2025-01-13T21:35:30Z</time>
+</trkpt>
+<trkpt lat="46.41192723" lon="-111.60470579">
+<ele>1220.010</ele>
+<time>2025-01-13T21:35:31Z</time>
+</trkpt>
+<trkpt lat="46.41195347" lon="-111.60547684">
+<ele>1221.620</ele>
+<time>2025-01-13T21:35:56Z</time>
+</trkpt>
+<trkpt lat="46.41194006" lon="-111.60645383">
+<ele>1224.450</ele>
+<time>2025-01-13T21:36:28Z</time>
+</trkpt>
+<trkpt lat="46.41191499" lon="-111.60734190">
+<ele>1227.340</ele>
+<time>2025-01-13T21:36:57Z</time>
+</trkpt>
+<trkpt lat="46.41190267" lon="-111.60813524">
+<ele>1229.850</ele>
+<time>2025-01-13T21:37:23Z</time>
+</trkpt>
+<trkpt lat="46.41189982" lon="-111.60902574">
+<ele>1232.550</ele>
+<time>2025-01-13T21:37:52Z</time>
+</trkpt>
+<trkpt lat="46.41188918" lon="-111.60975396">
+<ele>1235.020</ele>
+<time>2025-01-13T21:38:16Z</time>
+</trkpt>
+<trkpt lat="46.41188415" lon="-111.60977282">
+<ele>1235.210</ele>
+<time>2025-01-13T21:38:17Z</time>
+</trkpt>
+<trkpt lat="46.41187434" lon="-111.60977877">
+<ele>1235.490</ele>
+<time>2025-01-13T21:38:18Z</time>
+</trkpt>
+<trkpt lat="46.41186277" lon="-111.60977424">
+<ele>1235.750</ele>
+<time>2025-01-13T21:38:19Z</time>
+</trkpt>
+<trkpt lat="46.41185674" lon="-111.60975798">
+<ele>1235.890</ele>
+<time>2025-01-13T21:38:20Z</time>
+</trkpt>
+<trkpt lat="46.41185666" lon="-111.60973468">
+<ele>1235.970</ele>
+<time>2025-01-13T21:38:21Z</time>
+</trkpt>
+<trkpt lat="46.41186244" lon="-111.60970492">
+<ele>1235.990</ele>
+<time>2025-01-13T21:38:22Z</time>
+</trkpt>
+<trkpt lat="46.41187233" lon="-111.60941633">
+<ele>1235.280</ele>
+<time>2025-01-13T21:38:32Z</time>
+</trkpt>
+<trkpt lat="46.41187903" lon="-111.60940225">
+<ele>1235.280</ele>
+<time>2025-01-13T21:38:33Z</time>
+</trkpt>
+<trkpt lat="46.41190024" lon="-111.60940535">
+<ele>1235.270</ele>
+<time>2025-01-13T21:38:35Z</time>
+</trkpt>
+<trkpt lat="46.41190552" lon="-111.60942019">
+<ele>1235.270</ele>
+<time>2025-01-13T21:38:36Z</time>
+</trkpt>
+<trkpt lat="46.41190594" lon="-111.60943997">
+<ele>1235.270</ele>
+<time>2025-01-13T21:38:37Z</time>
+</trkpt>
+<trkpt lat="46.41173914" lon="-111.60986854">
+<ele>1236.290</ele>
+<time>2025-01-13T21:38:56Z</time>
+</trkpt>
+<trkpt lat="46.41117822" lon="-111.60983685">
+<ele>1237.730</ele>
+<time>2025-01-13T21:39:22Z</time>
+</trkpt>
+<trkpt lat="46.41060943" lon="-111.60966427">
+<ele>1238.310</ele>
+<time>2025-01-13T21:39:49Z</time>
+</trkpt>
+<trkpt lat="46.40999939" lon="-111.60933486">
+<ele>1238.840</ele>
+<time>2025-01-13T21:40:19Z</time>
+</trkpt>
+<trkpt lat="46.40983938" lon="-111.60956084">
+<ele>1239.300</ele>
+<time>2025-01-13T21:40:31Z</time>
+</trkpt>
+<trkpt lat="46.40982438" lon="-111.60967584">
+<ele>1239.550</ele>
+<time>2025-01-13T21:40:35Z</time>
+</trkpt>
+<trkpt lat="46.40984575" lon="-111.60980274">
+<ele>1240.840</ele>
+<time>2025-01-13T21:40:49Z</time>
+</trkpt>
+<trkpt lat="46.40984089" lon="-111.60982344">
+<ele>1241.140</ele>
+<time>2025-01-13T21:41:02Z</time>
+</trkpt>
+<trkpt lat="46.40989487" lon="-111.60978036">
+<ele>1240.960</ele>
+<time>2025-01-13T21:41:18Z</time>
+</trkpt>
+<trkpt lat="46.40991566" lon="-111.60973979">
+<ele>1240.940</ele>
+<time>2025-01-13T21:41:49Z</time>
+</trkpt>
+<trkpt lat="46.40981876" lon="-111.60965036">
+<ele>1241.230</ele>
+<time>2025-01-13T21:45:07Z</time>
+</trkpt>
+<trkpt lat="46.40975506" lon="-111.60977139">
+<ele>1240.890</ele>
+<time>2025-01-13T21:45:25Z</time>
+</trkpt>
+<trkpt lat="46.40968792" lon="-111.60979805">
+<ele>1241.200</ele>
+<time>2025-01-13T21:45:40Z</time>
+</trkpt>
+<trkpt lat="46.40955565" lon="-111.60974516">
+<ele>1241.190</ele>
+<time>2025-01-13T21:46:00Z</time>
+</trkpt>
+<trkpt lat="46.40948743" lon="-111.60967743">
+<ele>1241.860</ele>
+<time>2025-01-13T21:46:16Z</time>
+</trkpt>
+<trkpt lat="46.40952565" lon="-111.60970232">
+<ele>1241.080</ele>
+<time>2025-01-13T21:46:39Z</time>
+</trkpt>
+<trkpt lat="46.40954853" lon="-111.60966477">
+<ele>1241.120</ele>
+<time>2025-01-13T21:47:01Z</time>
+</trkpt>
+<trkpt lat="46.40957418" lon="-111.60965614">
+<ele>1240.730</ele>
+<time>2025-01-13T21:47:44Z</time>
+</trkpt>
+<trkpt lat="46.40954928" lon="-111.60970283">
+<ele>1240.890</ele>
+<time>2025-01-13T21:48:17Z</time>
+</trkpt>
+<trkpt lat="46.40949899" lon="-111.60967684">
+<ele>1240.740</ele>
+<time>2025-01-13T21:48:33Z</time>
+</trkpt>
+<trkpt lat="46.40950545" lon="-111.60959495">
+<ele>1240.200</ele>
+<time>2025-01-13T21:48:50Z</time>
+</trkpt>
+<trkpt lat="46.40954627" lon="-111.60960887">
+<ele>1240.670</ele>
+<time>2025-01-13T21:49:06Z</time>
+</trkpt>
+<trkpt lat="46.40953889" lon="-111.60961524">
+<ele>1240.970</ele>
+<time>2025-01-13T21:49:30Z</time>
+</trkpt>
+<trkpt lat="46.40953386" lon="-111.60961255">
+<ele>1240.310</ele>
+<time>2025-01-13T21:49:55Z</time>
+</trkpt>
+<trkpt lat="46.40952456" lon="-111.60959822">
+<ele>1240.840</ele>
+<time>2025-01-13T21:50:26Z</time>
+</trkpt>
+<trkpt lat="46.40951475" lon="-111.60959546">
+<ele>1240.050</ele>
+<time>2025-01-13T21:50:44Z</time>
+</trkpt>
+<trkpt lat="46.40948826" lon="-111.60967483">
+<ele>1241.100</ele>
+<time>2025-01-13T21:51:01Z</time>
+</trkpt>
+<trkpt lat="46.40951333" lon="-111.60969160">
+<ele>1240.590</ele>
+<time>2025-01-13T21:51:20Z</time>
+</trkpt>
+<trkpt lat="46.40955515" lon="-111.60967626">
+<ele>1241.260</ele>
+<time>2025-01-13T21:51:38Z</time>
+</trkpt>
+<trkpt lat="46.40955666" lon="-111.60967064">
+<ele>1241.130</ele>
+<time>2025-01-13T21:52:06Z</time>
+</trkpt>
+<trkpt lat="46.40955247" lon="-111.60966972">
+<ele>1240.830</ele>
+<time>2025-01-13T21:52:35Z</time>
+</trkpt>
+<trkpt lat="46.40951014" lon="-111.60968028">
+<ele>1241.370</ele>
+<time>2025-01-13T21:53:01Z</time>
+</trkpt>
+<trkpt lat="46.40951928" lon="-111.60959772">
+<ele>1241.420</ele>
+<time>2025-01-13T21:53:17Z</time>
+</trkpt>
+<trkpt lat="46.40951257" lon="-111.60959252">
+<ele>1241.010</ele>
+<time>2025-01-13T21:53:44Z</time>
+</trkpt>
+<trkpt lat="46.40948818" lon="-111.60967777">
+<ele>1241.450</ele>
+<time>2025-01-13T21:53:58Z</time>
+</trkpt>
+<trkpt lat="46.40952028" lon="-111.60969545">
+<ele>1241.610</ele>
+<time>2025-01-13T21:54:24Z</time>
+</trkpt>
+<trkpt lat="46.40954937" lon="-111.60967726">
+<ele>1241.650</ele>
+<time>2025-01-13T21:54:45Z</time>
+</trkpt>
+<trkpt lat="46.40955155" lon="-111.60973233">
+<ele>1241.630</ele>
+<time>2025-01-13T21:55:07Z</time>
+</trkpt>
+<trkpt lat="46.40962640" lon="-111.60978933">
+<ele>1241.430</ele>
+<time>2025-01-13T21:55:26Z</time>
+</trkpt>
+<trkpt lat="46.40960779" lon="-111.60971859">
+<ele>1241.660</ele>
+<time>2025-01-13T21:55:41Z</time>
+</trkpt>
+<trkpt lat="46.40965356" lon="-111.60973325">
+<ele>1240.940</ele>
+<time>2025-01-13T21:55:58Z</time>
+</trkpt>
+<trkpt lat="46.40962237" lon="-111.60971230">
+<ele>1241.950</ele>
+<time>2025-01-13T21:56:11Z</time>
+</trkpt>
+<trkpt lat="46.40960159" lon="-111.60971389">
+<ele>1240.120</ele>
+<time>2025-01-13T21:56:41Z</time>
+</trkpt>
+<trkpt lat="46.40958340" lon="-111.60969822">
+<ele>1240.200</ele>
+<time>2025-01-13T21:57:00Z</time>
+</trkpt>
+<trkpt lat="46.40960452" lon="-111.60966645">
+<ele>1240.480</ele>
+<time>2025-01-13T21:57:17Z</time>
+</trkpt>
+<trkpt lat="46.40962313" lon="-111.60967642">
+<ele>1240.320</ele>
+<time>2025-01-13T21:57:33Z</time>
+</trkpt>
+<trkpt lat="46.40961374" lon="-111.60967425">
+<ele>1240.530</ele>
+<time>2025-01-13T21:57:50Z</time>
+</trkpt>
+<trkpt lat="46.40957426" lon="-111.60971833">
+<ele>1240.570</ele>
+<time>2025-01-13T21:58:05Z</time>
+</trkpt>
+<trkpt lat="46.40961257" lon="-111.60972403">
+<ele>1240.490</ele>
+<time>2025-01-13T21:58:22Z</time>
+</trkpt>
+<trkpt lat="46.40957099" lon="-111.60970090">
+<ele>1240.570</ele>
+<time>2025-01-13T21:58:41Z</time>
+</trkpt>
+<trkpt lat="46.40959388" lon="-111.60963669">
+<ele>1240.210</ele>
+<time>2025-01-13T21:59:01Z</time>
+</trkpt>
+<trkpt lat="46.40958885" lon="-111.60965488">
+<ele>1239.880</ele>
+<time>2025-01-13T21:59:22Z</time>
+</trkpt>
+<trkpt lat="46.40959036" lon="-111.60971942">
+<ele>1240.900</ele>
+<time>2025-01-13T21:59:40Z</time>
+</trkpt>
+<trkpt lat="46.40958767" lon="-111.60971942">
+<ele>1240.080</ele>
+<time>2025-01-13T22:00:04Z</time>
+</trkpt>
+<trkpt lat="46.40962313" lon="-111.60973979">
+<ele>1240.000</ele>
+<time>2025-01-13T22:00:19Z</time>
+</trkpt>
+<trkpt lat="46.40966093" lon="-111.60975454">
+<ele>1239.760</ele>
+<time>2025-01-13T22:00:36Z</time>
+</trkpt>
+<trkpt lat="46.40968926" lon="-111.60980115">
+<ele>1240.220</ele>
+<time>2025-01-13T22:00:52Z</time>
+</trkpt>
+<trkpt lat="46.40973318" lon="-111.60979394">
+<ele>1240.350</ele>
+<time>2025-01-13T22:01:12Z</time>
+</trkpt>
+<trkpt lat="46.40971525" lon="-111.60975454">
+<ele>1240.580</ele>
+<time>2025-01-13T22:01:29Z</time>
+</trkpt>
+<trkpt lat="46.40972447" lon="-111.60973988">
+<ele>1239.400</ele>
+<time>2025-01-13T22:01:57Z</time>
+</trkpt>
+<trkpt lat="46.40973209" lon="-111.60973116">
+<ele>1240.660</ele>
+<time>2025-01-13T22:02:23Z</time>
+</trkpt>
+<trkpt lat="46.40973126" lon="-111.60969285">
+<ele>1241.000</ele>
+<time>2025-01-13T22:02:46Z</time>
+</trkpt>
+<trkpt lat="46.40971667" lon="-111.60970509">
+<ele>1241.430</ele>
+<time>2025-01-13T22:03:21Z</time>
+</trkpt>
+<trkpt lat="46.40972665" lon="-111.60972177">
+<ele>1241.370</ele>
+<time>2025-01-13T22:03:41Z</time>
+</trkpt>
+</trkseg>
+</trk>
+<trk>
+<name>Current Activity: 13 JAN 2025 11:26: 1/13/2025 2:20 PM: 1/15/2025 3:08 PM</name>
+<type>GPS Tracklog</type>
+<extensions>
+<override_color xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/5">00ffff</override_color>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Current Activity: 13 JAN 2025 11:26: 1/13/2025 2:20 PM: 1/15/2025 3:08 PM</label_text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>ff6820</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Solid</pattern>
+</line>
+</extensions>
+<trkseg>
+<trkpt lat="46.41014834" lon="-111.60946294">
+<ele>1240.290</ele>
+<time>2025-01-15T22:08:25Z</time>
+</trkpt>
+</trkseg>
+</trk>
+<trk>
+<name>Current Activity: 13 JAN 2025 11:26: 1/13/2025 2:20 PM: 1/15/2025 3:08 PM: 2/14/2032 5:00 PM</name>
+<type>GPS Tracklog</type>
+<extensions>
+<override_color xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/5">00ffff</override_color>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Current Activity: 13 JAN 2025 11:26: 1/13/2025 2:20 PM: 1/15/2025 3:08 PM: 2/14/2032 5:00 PM</label_text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>ff6820</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Solid</pattern>
+</line>
+</extensions>
+<trkseg>
+<trkpt lat="46.41017558" lon="-111.60948171">
+<ele>1240.070</ele>
+<time>2032-02-15T00:00:01Z</time>
+</trkpt>
+<trkpt lat="46.41019327" lon="-111.60949387">
+<ele>1240.080</ele>
+<time>2032-02-15T00:00:02Z</time>
+</trkpt>
+<trkpt lat="46.41021045" lon="-111.60950569">
+<ele>1239.960</ele>
+<time>2032-02-15T00:00:03Z</time>
+</trkpt>
+<trkpt lat="46.41022755" lon="-111.60951742">
+<ele>1239.910</ele>
+<time>2032-02-15T00:00:04Z</time>
+</trkpt>
+<trkpt lat="46.41024473" lon="-111.60952915">
+<ele>1240.000</ele>
+<time>2032-02-15T00:00:05Z</time>
+</trkpt>
+<trkpt lat="46.41026183" lon="-111.60954097">
+<ele>1240.020</ele>
+<time>2032-02-15T00:00:06Z</time>
+</trkpt>
+<trkpt lat="46.41027868" lon="-111.60955254">
+<ele>1240.070</ele>
+<time>2032-02-15T00:00:07Z</time>
+</trkpt>
+<trkpt lat="46.41029553" lon="-111.60956411">
+<ele>1240.140</ele>
+<time>2032-02-15T00:00:08Z</time>
+</trkpt>
+<trkpt lat="46.41031254" lon="-111.60957576">
+<ele>1240.170</ele>
+<time>2032-02-15T00:00:09Z</time>
+</trkpt>
+<trkpt lat="46.41032939" lon="-111.60958732">
+<ele>1240.180</ele>
+<time>2032-02-15T00:00:10Z</time>
+</trkpt>
+<trkpt lat="46.41034624" lon="-111.60959889">
+<ele>1240.190</ele>
+<time>2032-02-15T00:00:11Z</time>
+</trkpt>
+<trkpt lat="46.41036283" lon="-111.60961029">
+<ele>1240.200</ele>
+<time>2032-02-15T00:00:12Z</time>
+</trkpt>
+<trkpt lat="46.41037976" lon="-111.60962194">
+<ele>1240.230</ele>
+<time>2032-02-15T00:00:13Z</time>
+</trkpt>
+<trkpt lat="46.41039653" lon="-111.60963343">
+<ele>1240.200</ele>
+<time>2032-02-15T00:00:14Z</time>
+</trkpt>
+<trkpt lat="46.41041338" lon="-111.60964499">
+<ele>1240.170</ele>
+<time>2032-02-15T00:00:15Z</time>
+</trkpt>
+<trkpt lat="46.41043014" lon="-111.60965656">
+<ele>1240.170</ele>
+<time>2032-02-15T00:00:16Z</time>
+</trkpt>
+<trkpt lat="46.41046367" lon="-111.60967953">
+<ele>1240.190</ele>
+<time>2032-02-15T00:00:18Z</time>
+</trkpt>
+<trkpt lat="46.41048043" lon="-111.60969109">
+<ele>1240.190</ele>
+<time>2032-02-15T00:00:19Z</time>
+</trkpt>
+<trkpt lat="46.41085083" lon="-111.60976728">
+<ele>1240.280</ele>
+<time>2025-01-15T22:09:01Z</time>
+</trkpt>
+<trkpt lat="46.41090313" lon="-111.60976427">
+<ele>1240.220</ele>
+<time>2025-01-15T22:09:05Z</time>
+</trkpt>
+<trkpt lat="46.41129297" lon="-111.60982428">
+<ele>1239.930</ele>
+<time>2025-01-15T22:09:24Z</time>
+</trkpt>
+<trkpt lat="46.41186588" lon="-111.60978522">
+<ele>1238.760</ele>
+<time>2025-01-15T22:09:52Z</time>
+</trkpt>
+<trkpt lat="46.41190049" lon="-111.60930594">
+<ele>1237.360</ele>
+<time>2025-01-15T22:10:08Z</time>
+</trkpt>
+<trkpt lat="46.41189907" lon="-111.60862584">
+<ele>1234.780</ele>
+<time>2025-01-15T22:10:30Z</time>
+</trkpt>
+<trkpt lat="46.41191399" lon="-111.60763929">
+<ele>1231.710</ele>
+<time>2025-01-15T22:11:02Z</time>
+</trkpt>
+<trkpt lat="46.41192338" lon="-111.60677168">
+<ele>1229.740</ele>
+<time>2025-01-15T22:11:30Z</time>
+</trkpt>
+<trkpt lat="46.41193109" lon="-111.60611873">
+<ele>1226.710</ele>
+<time>2025-01-15T22:11:51Z</time>
+</trkpt>
+<trkpt lat="46.41194022" lon="-111.60521465">
+<ele>1223.690</ele>
+<time>2025-01-15T22:12:20Z</time>
+</trkpt>
+<trkpt lat="46.41190326" lon="-111.60464795">
+<ele>1221.640</ele>
+<time>2025-01-15T22:12:43Z</time>
+</trkpt>
+<trkpt lat="46.41190024" lon="-111.60465156">
+<ele>1220.870</ele>
+<time>2025-01-15T22:13:26Z</time>
+</trkpt>
+<trkpt lat="46.41190737" lon="-111.60462867">
+<ele>1221.550</ele>
+<time>2025-01-15T22:13:40Z</time>
+</trkpt>
+<trkpt lat="46.41191952" lon="-111.60463915">
+<ele>1221.430</ele>
+<time>2025-01-15T22:13:41Z</time>
+</trkpt>
+<trkpt lat="46.41193000" lon="-111.60465868">
+<ele>1221.430</ele>
+<time>2025-01-15T22:13:42Z</time>
+</trkpt>
+<trkpt lat="46.41193779" lon="-111.60468324">
+<ele>1221.090</ele>
+<time>2025-01-15T22:13:43Z</time>
+</trkpt>
+<trkpt lat="46.41194299" lon="-111.60471073">
+<ele>1220.980</ele>
+<time>2025-01-15T22:13:44Z</time>
+</trkpt>
+<trkpt lat="46.41194475" lon="-111.60473965">
+<ele>1220.860</ele>
+<time>2025-01-15T22:13:45Z</time>
+</trkpt>
+<trkpt lat="46.41194458" lon="-111.60477008">
+<ele>1220.790</ele>
+<time>2025-01-15T22:13:46Z</time>
+</trkpt>
+<trkpt lat="46.41192279" lon="-111.60575889">
+<ele>1223.860</ele>
+<time>2025-01-15T22:14:18Z</time>
+</trkpt>
+<trkpt lat="46.41191457" lon="-111.60661024">
+<ele>1226.880</ele>
+<time>2025-01-15T22:14:46Z</time>
+</trkpt>
+<trkpt lat="46.41190125" lon="-111.60755429">
+<ele>1229.890</ele>
+<time>2025-01-15T22:15:17Z</time>
+</trkpt>
+<trkpt lat="46.41188339" lon="-111.60834102">
+<ele>1232.920</ele>
+<time>2025-01-15T22:15:47Z</time>
+</trkpt>
+<trkpt lat="46.41188222" lon="-111.60832853">
+<ele>1233.360</ele>
+<time>2025-01-15T22:16:22Z</time>
+</trkpt>
+<trkpt lat="46.41188130" lon="-111.60838125">
+<ele>1233.420</ele>
+<time>2025-01-15T22:16:27Z</time>
+</trkpt>
+<trkpt lat="46.41188172" lon="-111.60843649">
+<ele>1233.310</ele>
+<time>2025-01-15T22:16:29Z</time>
+</trkpt>
+<trkpt lat="46.41187887" lon="-111.60936118">
+<ele>1235.730</ele>
+<time>2025-01-15T22:17:00Z</time>
+</trkpt>
+<trkpt lat="46.41174777" lon="-111.60985412">
+<ele>1237.980</ele>
+<time>2025-01-15T22:17:20Z</time>
+</trkpt>
+<trkpt lat="46.41111754" lon="-111.60981523">
+<ele>1239.650</ele>
+<time>2025-01-15T22:17:50Z</time>
+</trkpt>
+<trkpt lat="46.41050256" lon="-111.60958707">
+<ele>1240.680</ele>
+<time>2025-01-15T22:18:20Z</time>
+</trkpt>
+<trkpt lat="46.40994986" lon="-111.60932296">
+<ele>1240.710</ele>
+<time>2025-01-15T22:18:47Z</time>
+</trkpt>
+<trkpt lat="46.40982614" lon="-111.60963628">
+<ele>1241.660</ele>
+<time>2025-01-15T22:19:00Z</time>
+</trkpt>
+<trkpt lat="46.40982815" lon="-111.60974205">
+<ele>1242.510</ele>
+<time>2025-01-15T22:19:05Z</time>
+</trkpt>
+<trkpt lat="46.40987115" lon="-111.60979469">
+<ele>1242.550</ele>
+<time>2025-01-15T22:19:26Z</time>
+</trkpt>
+<trkpt lat="46.40996117" lon="-111.60978111">
+<ele>1243.280</ele>
+<time>2025-01-15T22:19:46Z</time>
+</trkpt>
+<trkpt lat="46.40983779" lon="-111.60953008">
+<ele>1243.590</ele>
+<time>2025-01-15T22:21:02Z</time>
+</trkpt>
+<trkpt lat="46.40981625" lon="-111.60969906">
+<ele>1243.270</ele>
+<time>2025-01-15T22:21:21Z</time>
+</trkpt>
+<trkpt lat="46.40979663" lon="-111.60974273">
+<ele>1243.080</ele>
+<time>2025-01-15T22:21:41Z</time>
+</trkpt>
+<trkpt lat="46.40976252" lon="-111.60975278">
+<ele>1243.370</ele>
+<time>2025-01-15T22:22:01Z</time>
+</trkpt>
+<trkpt lat="46.40978222" lon="-111.60973535">
+<ele>1242.480</ele>
+<time>2025-01-15T22:22:22Z</time>
+</trkpt>
+<trkpt lat="46.40979462" lon="-111.60969109">
+<ele>1243.190</ele>
+<time>2025-01-15T22:22:43Z</time>
+</trkpt>
+<trkpt lat="46.40979286" lon="-111.60974809">
+<ele>1242.870</ele>
+<time>2025-01-15T22:23:01Z</time>
+</trkpt>
+<trkpt lat="46.40982337" lon="-111.60978162">
+<ele>1242.710</ele>
+<time>2025-01-15T22:23:22Z</time>
+</trkpt>
+<trkpt lat="46.40982606" lon="-111.60979603">
+<ele>1243.190</ele>
+<time>2025-01-15T22:23:46Z</time>
+</trkpt>
+<trkpt lat="46.40985749" lon="-111.60978857">
+<ele>1242.820</ele>
+<time>2025-01-15T22:24:04Z</time>
+</trkpt>
+<trkpt lat="46.40995639" lon="-111.60985999">
+<ele>1242.710</ele>
+<time>2025-01-15T22:24:20Z</time>
+</trkpt>
+<trkpt lat="46.40989680" lon="-111.60978547">
+<ele>1243.000</ele>
+<time>2025-01-15T22:24:39Z</time>
+</trkpt>
+<trkpt lat="46.40986679" lon="-111.60979168">
+<ele>1242.730</ele>
+<time>2025-01-15T22:25:17Z</time>
+</trkpt>
+<trkpt lat="46.40984944" lon="-111.60978874">
+<ele>1242.570</ele>
+<time>2025-01-15T22:25:37Z</time>
+</trkpt>
+<trkpt lat="46.40985128" lon="-111.60975907">
+<ele>1242.170</ele>
+<time>2025-01-15T22:26:07Z</time>
+</trkpt>
+<trkpt lat="46.40978708" lon="-111.60962119">
+<ele>1242.430</ele>
+<time>2025-01-15T22:26:24Z</time>
+</trkpt>
+<trkpt lat="46.40974123" lon="-111.60962563">
+<ele>1243.240</ele>
+<time>2025-01-15T22:26:39Z</time>
+</trkpt>
+<trkpt lat="46.40976193" lon="-111.60964265">
+<ele>1243.160</ele>
+<time>2025-01-15T22:26:57Z</time>
+</trkpt>
+<trkpt lat="46.40978012" lon="-111.60967047">
+<ele>1242.870</ele>
+<time>2025-01-15T22:27:12Z</time>
+</trkpt>
+<trkpt lat="46.40976344" lon="-111.60964164">
+<ele>1241.530</ele>
+<time>2025-01-15T22:27:37Z</time>
+</trkpt>
+<trkpt lat="46.40972782" lon="-111.60961968">
+<ele>1243.100</ele>
+<time>2025-01-15T22:27:52Z</time>
+</trkpt>
+<trkpt lat="46.40970477" lon="-111.60960166">
+<ele>1242.750</ele>
+<time>2025-01-15T22:28:17Z</time>
+</trkpt>
+<trkpt lat="46.40974668" lon="-111.60960543">
+<ele>1243.110</ele>
+<time>2025-01-15T22:28:43Z</time>
+</trkpt>
+<trkpt lat="46.40978708" lon="-111.60966058">
+<ele>1242.680</ele>
+<time>2025-01-15T22:28:59Z</time>
+</trkpt>
+<trkpt lat="46.40976864" lon="-111.60965119">
+<ele>1242.540</ele>
+<time>2025-01-15T22:29:27Z</time>
+</trkpt>
+<trkpt lat="46.40973486" lon="-111.60961348">
+<ele>1243.100</ele>
+<time>2025-01-15T22:29:41Z</time>
+</trkpt>
+<trkpt lat="46.40972866" lon="-111.60962152">
+<ele>1243.540</ele>
+<time>2025-01-15T22:30:05Z</time>
+</trkpt>
+<trkpt lat="46.40975095" lon="-111.60964407">
+<ele>1243.620</ele>
+<time>2025-01-15T22:30:35Z</time>
+</trkpt>
+<trkpt lat="46.40976856" lon="-111.60966218">
+<ele>1243.490</ele>
+<time>2025-01-15T22:30:52Z</time>
+</trkpt>
+<trkpt lat="46.40975146" lon="-111.60965463">
+<ele>1243.330</ele>
+<time>2025-01-15T22:31:12Z</time>
+</trkpt>
+<trkpt lat="46.40975959" lon="-111.60962094">
+<ele>1243.550</ele>
+<time>2025-01-15T22:31:30Z</time>
+</trkpt>
+<trkpt lat="46.40972380" lon="-111.60960576">
+<ele>1244.450</ele>
+<time>2025-01-15T22:31:48Z</time>
+</trkpt>
+<trkpt lat="46.40971290" lon="-111.60961859">
+<ele>1242.950</ele>
+<time>2025-01-15T22:32:19Z</time>
+</trkpt>
+<trkpt lat="46.40978783" lon="-111.60965052">
+<ele>1243.660</ele>
+<time>2025-01-15T22:32:36Z</time>
+</trkpt>
+<trkpt lat="46.40980535" lon="-111.60964633">
+<ele>1242.760</ele>
+<time>2025-01-15T22:33:00Z</time>
+</trkpt>
+<trkpt lat="46.40978205" lon="-111.60966335">
+<ele>1243.340</ele>
+<time>2025-01-15T22:33:21Z</time>
+</trkpt>
+<trkpt lat="46.40974835" lon="-111.60960426">
+<ele>1243.240</ele>
+<time>2025-01-15T22:33:36Z</time>
+</trkpt>
+<trkpt lat="46.40972807" lon="-111.60961725">
+<ele>1243.540</ele>
+<time>2025-01-15T22:34:02Z</time>
+</trkpt>
+<trkpt lat="46.40974869" lon="-111.60961566">
+<ele>1243.040</ele>
+<time>2025-01-15T22:34:28Z</time>
+</trkpt>
+<trkpt lat="46.40979102" lon="-111.60966268">
+<ele>1243.230</ele>
+<time>2025-01-15T22:34:45Z</time>
+</trkpt>
+<trkpt lat="46.40980049" lon="-111.60964382">
+<ele>1243.110</ele>
+<time>2025-01-15T22:35:11Z</time>
+</trkpt>
+<trkpt lat="46.40976897" lon="-111.60960426">
+<ele>1243.070</ele>
+<time>2025-01-15T22:35:25Z</time>
+</trkpt>
+<trkpt lat="46.40974098" lon="-111.60963762">
+<ele>1244.250</ele>
+<time>2025-01-15T22:35:46Z</time>
+</trkpt>
+<trkpt lat="46.40973913" lon="-111.60962194">
+<ele>1242.580</ele>
+<time>2025-01-15T22:36:14Z</time>
+</trkpt>
+<trkpt lat="46.40979756" lon="-111.60965002">
+<ele>1243.350</ele>
+<time>2025-01-15T22:36:30Z</time>
+</trkpt>
+<trkpt lat="46.40980468" lon="-111.60964658">
+<ele>1242.700</ele>
+<time>2025-01-15T22:36:51Z</time>
+</trkpt>
+<trkpt lat="46.40980627" lon="-111.60963862">
+<ele>1242.560</ele>
+<time>2025-01-15T22:37:22Z</time>
+</trkpt>
+<trkpt lat="46.40981197" lon="-111.60962085">
+<ele>1242.590</ele>
+<time>2025-01-15T22:37:52Z</time>
+</trkpt>
+<trkpt lat="46.40980124" lon="-111.60959009">
+<ele>1243.290</ele>
+<time>2025-01-15T22:38:12Z</time>
+</trkpt>
+<trkpt lat="46.40978725" lon="-111.60958967">
+<ele>1243.070</ele>
+<time>2025-01-15T22:38:13Z</time>
+</trkpt>
+<trkpt lat="46.40973687" lon="-111.60960283">
+<ele>1243.770</ele>
+<time>2025-01-15T22:38:34Z</time>
+</trkpt>
+<trkpt lat="46.40973520" lon="-111.60958992">
+<ele>1243.250</ele>
+<time>2025-01-15T22:39:01Z</time>
+</trkpt>
+<trkpt lat="46.40975079" lon="-111.60961842">
+<ele>1243.040</ele>
+<time>2025-01-15T22:39:20Z</time>
+</trkpt>
+<trkpt lat="46.40979747" lon="-111.60964558">
+<ele>1243.230</ele>
+<time>2025-01-15T22:39:39Z</time>
+</trkpt>
+<trkpt lat="46.40979270" lon="-111.60964550">
+<ele>1242.700</ele>
+<time>2025-01-15T22:39:58Z</time>
+</trkpt>
+<trkpt lat="46.40979244" lon="-111.60963175">
+<ele>1242.020</ele>
+<time>2025-01-15T22:40:27Z</time>
+</trkpt>
+<trkpt lat="46.40971592" lon="-111.60959772">
+<ele>1242.700</ele>
+<time>2025-01-15T22:40:40Z</time>
+</trkpt>
+<trkpt lat="46.40971156" lon="-111.60965212">
+<ele>1242.820</ele>
+<time>2025-01-15T22:41:09Z</time>
+</trkpt>
+<trkpt lat="46.40977199" lon="-111.60961398">
+<ele>1242.260</ele>
+<time>2025-01-15T22:41:27Z</time>
+</trkpt>
+<trkpt lat="46.40977794" lon="-111.60967232">
+<ele>1243.190</ele>
+<time>2025-01-15T22:41:42Z</time>
+</trkpt>
+<trkpt lat="46.40979043" lon="-111.60965874">
+<ele>1242.520</ele>
+<time>2025-01-15T22:42:07Z</time>
+</trkpt>
+<trkpt lat="46.40980217" lon="-111.60964415">
+<ele>1242.230</ele>
+<time>2025-01-15T22:42:26Z</time>
+</trkpt>
+<trkpt lat="46.40974835" lon="-111.60961063">
+<ele>1243.290</ele>
+<time>2025-01-15T22:42:42Z</time>
+</trkpt>
+<trkpt lat="46.40974157" lon="-111.60962529">
+<ele>1243.420</ele>
+<time>2025-01-15T22:43:09Z</time>
+</trkpt>
+<trkpt lat="46.40970008" lon="-111.60964290">
+<ele>1243.780</ele>
+<time>2025-01-15T22:43:30Z</time>
+</trkpt>
+<trkpt lat="46.40970862" lon="-111.60963778">
+<ele>1243.070</ele>
+<time>2025-01-15T22:43:48Z</time>
+</trkpt>
+<trkpt lat="46.40977954" lon="-111.60967047">
+<ele>1243.650</ele>
+<time>2025-01-15T22:44:05Z</time>
+</trkpt>
+<trkpt lat="46.40978959" lon="-111.60966218">
+<ele>1243.120</ele>
+<time>2025-01-15T22:44:29Z</time>
+</trkpt>
+<trkpt lat="46.40981575" lon="-111.60964063">
+<ele>1242.870</ele>
+<time>2025-01-15T22:44:50Z</time>
+</trkpt>
+<trkpt lat="46.40974349" lon="-111.60962177">
+<ele>1244.030</ele>
+<time>2025-01-15T22:45:05Z</time>
+</trkpt>
+<trkpt lat="46.40974509" lon="-111.60961146">
+<ele>1243.870</ele>
+<time>2025-01-15T22:45:26Z</time>
+</trkpt>
+<trkpt lat="46.40981139" lon="-111.60966536">
+<ele>1243.650</ele>
+<time>2025-01-15T22:45:38Z</time>
+</trkpt>
+<trkpt lat="46.40978943" lon="-111.60961884">
+<ele>1243.630</ele>
+<time>2025-01-15T22:45:55Z</time>
+</trkpt>
+<trkpt lat="46.40974643" lon="-111.60962068">
+<ele>1244.490</ele>
+<time>2025-01-15T22:46:12Z</time>
+</trkpt>
+<trkpt lat="46.40971877" lon="-111.60962337">
+<ele>1244.170</ele>
+<time>2025-01-15T22:46:29Z</time>
+</trkpt>
+<trkpt lat="46.40974517" lon="-111.60962412">
+<ele>1244.330</ele>
+<time>2025-01-15T22:46:41Z</time>
+</trkpt>
+<trkpt lat="46.40979404" lon="-111.60965119">
+<ele>1243.760</ele>
+<time>2025-01-15T22:47:00Z</time>
+</trkpt>
+<trkpt lat="46.40982857" lon="-111.60971942">
+<ele>1243.460</ele>
+<time>2025-01-15T22:47:18Z</time>
+</trkpt>
+<trkpt lat="46.40977702" lon="-111.60978614">
+<ele>1243.720</ele>
+<time>2025-01-15T22:47:37Z</time>
+</trkpt>
+<trkpt lat="46.40973888" lon="-111.60978413">
+<ele>1243.370</ele>
+<time>2025-01-15T22:47:50Z</time>
+</trkpt>
+<trkpt lat="46.40976378" lon="-111.60974398">
+<ele>1243.390</ele>
+<time>2025-01-15T22:48:07Z</time>
+</trkpt>
+<trkpt lat="46.40973276" lon="-111.60977617">
+<ele>1243.270</ele>
+<time>2025-01-15T22:48:22Z</time>
+</trkpt>
+<trkpt lat="46.40975162" lon="-111.60973124">
+<ele>1244.460</ele>
+<time>2025-01-15T22:48:47Z</time>
+</trkpt>
+<trkpt lat="46.40975498" lon="-111.60971473">
+<ele>1242.830</ele>
+<time>2025-01-15T22:49:04Z</time>
+</trkpt>
+<trkpt lat="46.40973779" lon="-111.60973594">
+<ele>1243.890</ele>
+<time>2025-01-15T22:49:16Z</time>
+</trkpt>
+<trkpt lat="46.40972279" lon="-111.60973434">
+<ele>1243.600</ele>
+<time>2025-01-15T22:49:40Z</time>
+</trkpt>
+<trkpt lat="46.40973193" lon="-111.60973225">
+<ele>1243.530</ele>
+<time>2025-01-15T22:49:55Z</time>
+</trkpt>
+<trkpt lat="46.40973209" lon="-111.60975153">
+<ele>1244.660</ele>
+<time>2025-01-15T22:50:12Z</time>
+</trkpt>
+<trkpt lat="46.40972665" lon="-111.60972739">
+<ele>1243.290</ele>
+<time>2025-01-15T22:50:33Z</time>
+</trkpt>
+<trkpt lat="46.40970552" lon="-111.60973602">
+<ele>1243.580</ele>
+<time>2025-01-15T22:50:52Z</time>
+</trkpt>
+<trkpt lat="46.40970552" lon="-111.60975253">
+<ele>1243.320</ele>
+<time>2025-01-15T22:51:14Z</time>
+</trkpt>
+<trkpt lat="46.40970628" lon="-111.60974407">
+<ele>1243.820</ele>
+<time>2025-01-15T22:51:33Z</time>
+</trkpt>
+<trkpt lat="46.40971349" lon="-111.60972563">
+<ele>1243.680</ele>
+<time>2025-01-15T22:51:47Z</time>
+</trkpt>
+<trkpt lat="46.40971072" lon="-111.60969587">
+<ele>1243.510</ele>
+<time>2025-01-15T22:52:11Z</time>
+</trkpt>
+<trkpt lat="46.40972866" lon="-111.60974046">
+<ele>1243.170</ele>
+<time>2025-01-15T22:52:29Z</time>
+</trkpt>
+<trkpt lat="46.40973167" lon="-111.60974574">
+<ele>1243.700</ele>
+<time>2025-01-15T22:52:49Z</time>
+</trkpt>
+<trkpt lat="46.40972296" lon="-111.60973409">
+<ele>1243.630</ele>
+<time>2025-01-15T22:53:07Z</time>
+</trkpt>
+<trkpt lat="46.40971860" lon="-111.60976024">
+<ele>1243.540</ele>
+<time>2025-01-15T22:53:26Z</time>
+</trkpt>
+<trkpt lat="46.40972472" lon="-111.60974683">
+<ele>1243.480</ele>
+<time>2025-01-15T22:53:44Z</time>
+</trkpt>
+<trkpt lat="46.40969639" lon="-111.60973434">
+<ele>1243.700</ele>
+<time>2025-01-15T22:54:03Z</time>
+</trkpt>
+<trkpt lat="46.40970477" lon="-111.60973133">
+<ele>1243.680</ele>
+<time>2025-01-15T22:54:32Z</time>
+</trkpt>
+<trkpt lat="46.40971248" lon="-111.60972713">
+<ele>1243.110</ele>
+<time>2025-01-15T22:54:53Z</time>
+</trkpt>
+<trkpt lat="46.40971022" lon="-111.60973426">
+<ele>1243.300</ele>
+<time>2025-01-15T22:55:10Z</time>
+</trkpt>
+<trkpt lat="46.40970837" lon="-111.60972579">
+<ele>1241.590</ele>
+<time>2025-01-15T22:55:18Z</time>
+</trkpt>
+<trkpt lat="46.40970628" lon="-111.60973677">
+<ele>1244.760</ele>
+<time>2025-01-15T22:55:25Z</time>
+</trkpt>
+<trkpt lat="46.40970586" lon="-111.60973392">
+<ele>1244.970</ele>
+<time>2025-01-15T22:55:26Z</time>
+</trkpt>
+<trkpt lat="46.40969748" lon="-111.60972378">
+<ele>1243.430</ele>
+<time>2025-01-15T22:55:51Z</time>
+</trkpt>
+<trkpt lat="46.40970125" lon="-111.60974340">
+<ele>1243.350</ele>
+<time>2025-01-15T22:56:20Z</time>
+</trkpt>
+<trkpt lat="46.40970100" lon="-111.60974943">
+<ele>1243.360</ele>
+<time>2025-01-15T22:56:49Z</time>
+</trkpt>
+<trkpt lat="46.40971022" lon="-111.60977055">
+<ele>1243.360</ele>
+<time>2025-01-15T22:57:11Z</time>
+</trkpt>
+<trkpt lat="46.40970636" lon="-111.60978162">
+<ele>1239.580</ele>
+<time>2025-01-15T22:57:26Z</time>
+</trkpt>
+<trkpt lat="46.40970552" lon="-111.60978178">
+<ele>1236.320</ele>
+<time>2025-01-15T22:57:28Z</time>
+</trkpt>
+<trkpt lat="46.40970686" lon="-111.60977055">
+<ele>1241.820</ele>
+<time>2025-01-15T22:57:32Z</time>
+</trkpt>
+<trkpt lat="46.40969454" lon="-111.60974398">
+<ele>1243.240</ele>
+<time>2025-01-15T22:57:45Z</time>
+</trkpt>
+<trkpt lat="46.40970536" lon="-111.60973233">
+<ele>1243.180</ele>
+<time>2025-01-15T22:57:59Z</time>
+</trkpt>
+<trkpt lat="46.40971273" lon="-111.60970786">
+<ele>1243.020</ele>
+<time>2025-01-15T22:58:27Z</time>
+</trkpt>
+<trkpt lat="46.40971500" lon="-111.60970467">
+<ele>1242.540</ele>
+<time>2025-01-15T22:58:44Z</time>
+</trkpt>
+<trkpt lat="46.40975045" lon="-111.60975907">
+<ele>1242.370</ele>
+<time>2025-01-15T22:58:59Z</time>
+</trkpt>
+<trkpt lat="46.40981105" lon="-111.60975044">
+<ele>1241.960</ele>
+<time>2025-01-15T22:59:15Z</time>
+</trkpt>
+<trkpt lat="46.40982069" lon="-111.60972177">
+<ele>1242.120</ele>
+<time>2025-01-15T22:59:49Z</time>
+</trkpt>
+<trkpt lat="46.40983452" lon="-111.60968355">
+<ele>1241.720</ele>
+<time>2025-01-15T23:00:32Z</time>
+</trkpt>
+<trkpt lat="46.40985983" lon="-111.60967299">
+<ele>1241.770</ele>
+<time>2025-01-15T23:01:08Z</time>
+</trkpt>
+<trkpt lat="46.40975540" lon="-111.60976795">
+<ele>1241.750</ele>
+<time>2025-01-15T23:01:27Z</time>
+</trkpt>
+<trkpt lat="46.40971726" lon="-111.60977810">
+<ele>1241.510</ele>
+<time>2025-01-15T23:01:46Z</time>
+</trkpt>
+<trkpt lat="46.40959664" lon="-111.60975228">
+<ele>1242.030</ele>
+<time>2025-01-15T23:02:05Z</time>
+</trkpt>
+<trkpt lat="46.40951509" lon="-111.60968187">
+<ele>1242.090</ele>
+<time>2025-01-15T23:02:23Z</time>
+</trkpt>
+<trkpt lat="46.40952406" lon="-111.60966528">
+<ele>1242.240</ele>
+<time>2025-01-15T23:02:47Z</time>
+</trkpt>
+<trkpt lat="46.40952137" lon="-111.60961113">
+<ele>1242.270</ele>
+<time>2025-01-15T23:03:09Z</time>
+</trkpt>
+<trkpt lat="46.40951668" lon="-111.60961264">
+<ele>1242.120</ele>
+<time>2025-01-15T23:03:33Z</time>
+</trkpt>
+<trkpt lat="46.40950042" lon="-111.60965430">
+<ele>1242.230</ele>
+<time>2025-01-15T23:03:50Z</time>
+</trkpt>
+<trkpt lat="46.40951375" lon="-111.60964969">
+<ele>1242.000</ele>
+<time>2025-01-15T23:04:11Z</time>
+</trkpt>
+<trkpt lat="46.40953545" lon="-111.60957894">
+<ele>1241.930</ele>
+<time>2025-01-15T23:04:28Z</time>
+</trkpt>
+<trkpt lat="46.40954828" lon="-111.60958615">
+<ele>1241.810</ele>
+<time>2025-01-15T23:04:42Z</time>
+</trkpt>
+<trkpt lat="46.40954040" lon="-111.60959747">
+<ele>1241.690</ele>
+<time>2025-01-15T23:05:11Z</time>
+</trkpt>
+<trkpt lat="46.40952263" lon="-111.60958322">
+<ele>1241.760</ele>
+<time>2025-01-15T23:05:31Z</time>
+</trkpt>
+<trkpt lat="46.40949648" lon="-111.60957165">
+<ele>1242.150</ele>
+<time>2025-01-15T23:06:08Z</time>
+</trkpt>
+<trkpt lat="46.40948265" lon="-111.60965966">
+<ele>1241.710</ele>
+<time>2025-01-15T23:06:28Z</time>
+</trkpt>
+<trkpt lat="46.40948768" lon="-111.60966679">
+<ele>1242.040</ele>
+<time>2025-01-15T23:06:51Z</time>
+</trkpt>
+<trkpt lat="46.40950729" lon="-111.60969042">
+<ele>1241.580</ele>
+<time>2025-01-15T23:07:16Z</time>
+</trkpt>
+<trkpt lat="46.40954828" lon="-111.60971582">
+<ele>1241.880</ele>
+<time>2025-01-15T23:07:32Z</time>
+</trkpt>
+<trkpt lat="46.40961274" lon="-111.60977365">
+<ele>1241.600</ele>
+<time>2025-01-15T23:07:49Z</time>
+</trkpt>
+<trkpt lat="46.40971877" lon="-111.60976804">
+<ele>1241.840</ele>
+<time>2025-01-15T23:08:09Z</time>
+</trkpt>
+<trkpt lat="46.40972338" lon="-111.60973267">
+<ele>1241.980</ele>
+<time>2025-01-15T23:08:27Z</time>
+</trkpt>
+<trkpt lat="46.40975188" lon="-111.60970534">
+<ele>1242.210</ele>
+<time>2025-01-15T23:08:46Z</time>
+</trkpt>
+<trkpt lat="46.40973494" lon="-111.60966989">
+<ele>1241.880</ele>
+<time>2025-01-15T23:09:05Z</time>
+</trkpt>
+<trkpt lat="46.40975489" lon="-111.60966310">
+<ele>1242.400</ele>
+<time>2025-01-15T23:09:32Z</time>
+</trkpt>
+<trkpt lat="46.40979010" lon="-111.60958816">
+<ele>1242.400</ele>
+<time>2025-01-15T23:09:45Z</time>
+</trkpt>
+</trkseg>
+</trk>
+<trk>
+<name>Current Activity: 13 JAN 2025 11:26: 1/13/2025 2:20 PM: 1/15/2025 3:08 PM: 2/14/2032 5:00 PM: 1/17/2025 2:18 PM</name>
+<type>GPS Tracklog</type>
+<extensions>
+<override_color xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/5">00ffff</override_color>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/5">
+<label_text>Current Activity: 13 JAN 2025 11:26: 1/13/2025 2:20 PM: 1/15/2025 3:08 PM: 2/14/2032 5:00 PM: 1/17/2025 2:18 PM</label_text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>ff6820</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Solid</pattern>
+</line>
+</extensions>
+<trkseg>
+<trkpt lat="46.41064698" lon="-111.60983610">
+<ele>1238.260</ele>
+<time>2025-01-17T21:18:47Z</time>
+</trkpt>
+<trkpt lat="46.41066710" lon="-111.60984222">
+<ele>1238.450</ele>
+<time>2025-01-17T21:18:48Z</time>
+</trkpt>
+<trkpt lat="46.41083540" lon="-111.60989259">
+<ele>1238.590</ele>
+<time>2025-01-17T21:18:56Z</time>
+</trkpt>
+<trkpt lat="46.41087731" lon="-111.60990517">
+<ele>1238.470</ele>
+<time>2025-01-17T21:18:58Z</time>
+</trkpt>
+<trkpt lat="46.41089852" lon="-111.60991154">
+<ele>1238.400</ele>
+<time>2025-01-17T21:18:59Z</time>
+</trkpt>
+<trkpt lat="46.41080364" lon="-111.60996694">
+<ele>1238.310</ele>
+<time>2025-01-17T21:19:02Z</time>
+</trkpt>
+<trkpt lat="46.41073155" lon="-111.61006149">
+<ele>1239.580</ele>
+<time>2025-01-17T21:19:09Z</time>
+</trkpt>
+<trkpt lat="46.41069786" lon="-111.61068133">
+<ele>1241.940</ele>
+<time>2025-01-17T21:19:29Z</time>
+</trkpt>
+<trkpt lat="46.41067506" lon="-111.61090018">
+<ele>1242.390</ele>
+<time>2025-01-17T21:19:37Z</time>
+</trkpt>
+<trkpt lat="46.41057355" lon="-111.61089205">
+<ele>1242.890</ele>
+<time>2025-01-17T21:19:43Z</time>
+</trkpt>
+<trkpt lat="46.41054648" lon="-111.61088979">
+<ele>1242.770</ele>
+<time>2025-01-17T21:20:03Z</time>
+</trkpt>
+<trkpt lat="46.41052653" lon="-111.61089314">
+<ele>1244.240</ele>
+<time>2025-01-17T21:20:30Z</time>
+</trkpt>
+<trkpt lat="46.41053265" lon="-111.61090362">
+<ele>1244.600</ele>
+<time>2025-01-17T21:20:48Z</time>
+</trkpt>
+<trkpt lat="46.41051622" lon="-111.61094938">
+<ele>1243.640</ele>
+<time>2025-01-17T21:21:05Z</time>
+</trkpt>
+<trkpt lat="46.41045906" lon="-111.61091108">
+<ele>1244.500</ele>
+<time>2025-01-17T21:21:21Z</time>
+</trkpt>
+<trkpt lat="46.41045587" lon="-111.61097839">
+<ele>1244.140</ele>
+<time>2025-01-17T21:21:38Z</time>
+</trkpt>
+<trkpt lat="46.41048085" lon="-111.61097336">
+<ele>1244.490</ele>
+<time>2025-01-17T21:22:07Z</time>
+</trkpt>
+<trkpt lat="46.41058168" lon="-111.61105349">
+<ele>1243.880</ele>
+<time>2025-01-17T21:22:24Z</time>
+</trkpt>
+<trkpt lat="46.41061999" lon="-111.61107134">
+<ele>1244.080</ele>
+<time>2025-01-17T21:22:41Z</time>
+</trkpt>
+<trkpt lat="46.41060289" lon="-111.61106430">
+<ele>1245.840</ele>
+<time>2025-01-17T21:22:49Z</time>
+</trkpt>
+<trkpt lat="46.41051404" lon="-111.61106380">
+<ele>1245.220</ele>
+<time>2025-01-17T21:23:08Z</time>
+</trkpt>
+<trkpt lat="46.41049929" lon="-111.61106438">
+<ele>1245.330</ele>
+<time>2025-01-17T21:23:33Z</time>
+</trkpt>
+<trkpt lat="46.41044539" lon="-111.61107947">
+<ele>1245.880</ele>
+<time>2025-01-17T21:24:05Z</time>
+</trkpt>
+<trkpt lat="46.41040399" lon="-111.61114854">
+<ele>1245.150</ele>
+<time>2025-01-17T21:24:19Z</time>
+</trkpt>
+<trkpt lat="46.41045403" lon="-111.61111736">
+<ele>1245.630</ele>
+<time>2025-01-17T21:24:52Z</time>
+</trkpt>
+<trkpt lat="46.41048169" lon="-111.61106975">
+<ele>1244.880</ele>
+<time>2025-01-17T21:25:12Z</time>
+</trkpt>
+<trkpt lat="46.41050876" lon="-111.61097227">
+<ele>1244.590</ele>
+<time>2025-01-17T21:25:29Z</time>
+</trkpt>
+<trkpt lat="46.41053768" lon="-111.61086355">
+<ele>1243.840</ele>
+<time>2025-01-17T21:25:42Z</time>
+</trkpt>
+<trkpt lat="46.41054606" lon="-111.61081519">
+<ele>1243.560</ele>
+<time>2025-01-17T21:26:08Z</time>
+</trkpt>
+<trkpt lat="46.41053877" lon="-111.61081678">
+<ele>1244.100</ele>
+<time>2025-01-17T21:26:31Z</time>
+</trkpt>
+<trkpt lat="46.41053835" lon="-111.61082433">
+<ele>1244.060</ele>
+<time>2025-01-17T21:26:52Z</time>
+</trkpt>
+<trkpt lat="46.41053315" lon="-111.61083103">
+<ele>1244.460</ele>
+<time>2025-01-17T21:27:24Z</time>
+</trkpt>
+<trkpt lat="46.41052603" lon="-111.61083933">
+<ele>1244.090</ele>
+<time>2025-01-17T21:27:54Z</time>
+</trkpt>
+<trkpt lat="46.41056752" lon="-111.61086665">
+<ele>1244.350</ele>
+<time>2025-01-17T21:28:30Z</time>
+</trkpt>
+<trkpt lat="46.41055075" lon="-111.61082902">
+<ele>1244.300</ele>
+<time>2025-01-17T21:28:46Z</time>
+</trkpt>
+<trkpt lat="46.41056098" lon="-111.61086045">
+<ele>1244.570</ele>
+<time>2025-01-17T21:29:03Z</time>
+</trkpt>
+<trkpt lat="46.41056727" lon="-111.61086347">
+<ele>1241.520</ele>
+<time>2025-01-17T21:29:12Z</time>
+</trkpt>
+<trkpt lat="46.41058319" lon="-111.61088183">
+<ele>1243.750</ele>
+<time>2025-01-17T21:29:23Z</time>
+</trkpt>
+<trkpt lat="46.41063198" lon="-111.61094394">
+<ele>1244.530</ele>
+<time>2025-01-17T21:29:27Z</time>
+</trkpt>
+<trkpt lat="46.41065997" lon="-111.61095844">
+<ele>1244.210</ele>
+<time>2025-01-17T21:29:31Z</time>
+</trkpt>
+<trkpt lat="46.41068763" lon="-111.61086649">
+<ele>1244.050</ele>
+<time>2025-01-17T21:29:35Z</time>
+</trkpt>
+<trkpt lat="46.41067866" lon="-111.61026022">
+<ele>1242.400</ele>
+<time>2025-01-17T21:29:55Z</time>
+</trkpt>
+<trkpt lat="46.41080816" lon="-111.60986912">
+<ele>1240.930</ele>
+<time>2025-01-17T21:30:09Z</time>
+</trkpt>
+<trkpt lat="46.41078955" lon="-111.60976435">
+<ele>1240.830</ele>
+<time>2025-01-17T21:30:13Z</time>
+</trkpt>
+<trkpt lat="46.41077153" lon="-111.60974792">
+<ele>1240.800</ele>
+<time>2025-01-17T21:30:14Z</time>
+</trkpt>
+<trkpt lat="46.41075158" lon="-111.60973459">
+<ele>1240.570</ele>
+<time>2025-01-17T21:30:15Z</time>
+</trkpt>
+<trkpt lat="46.41073063" lon="-111.60972378">
+<ele>1240.350</ele>
+<time>2025-01-17T21:30:16Z</time>
+</trkpt>
+<trkpt lat="46.41070984" lon="-111.60971423">
+<ele>1240.110</ele>
+<time>2025-01-17T21:30:17Z</time>
+</trkpt>
+<trkpt lat="46.41012755" lon="-111.60939789">
+<ele>1239.250</ele>
+<time>2025-01-17T21:30:46Z</time>
+</trkpt>
+<trkpt lat="46.40990728" lon="-111.60938549">
+<ele>1239.970</ele>
+<time>2025-01-17T21:30:57Z</time>
+</trkpt>
+<trkpt lat="46.40988976" lon="-111.60939898">
+<ele>1239.850</ele>
+<time>2025-01-17T21:30:58Z</time>
+</trkpt>
+<trkpt lat="46.40987517" lon="-111.60941776">
+<ele>1239.670</ele>
+<time>2025-01-17T21:30:59Z</time>
+</trkpt>
+<trkpt lat="46.40979705" lon="-111.60970107">
+<ele>1240.430</ele>
+<time>2025-01-17T21:31:12Z</time>
+</trkpt>
+<trkpt lat="46.40978867" lon="-111.60971674">
+<ele>1244.050</ele>
+<time>2025-01-17T21:31:20Z</time>
+</trkpt>
+<trkpt lat="46.40978842" lon="-111.60971758">
+<ele>1244.750</ele>
+<time>2025-01-17T21:31:22Z</time>
+</trkpt>
+<trkpt lat="46.40972187" lon="-111.60969947">
+<ele>1241.810</ele>
+<time>2025-01-17T21:31:45Z</time>
+</trkpt>
+<trkpt lat="46.40972396" lon="-111.60970408">
+<ele>1241.820</ele>
+<time>2025-01-17T21:32:08Z</time>
+</trkpt>
+<trkpt lat="46.40972614" lon="-111.60971926">
+<ele>1242.230</ele>
+<time>2025-01-17T21:32:31Z</time>
+</trkpt>
+<trkpt lat="46.40972396" lon="-111.60972009">
+<ele>1242.220</ele>
+<time>2025-01-17T21:33:13Z</time>
+</trkpt>
+</trkseg>
+</trk>
+<extensions>
+</extensions>
+</gpx>

@@ -1,0 +1,3770 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="ExpertGPS 4.57" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd http://www.topografix.com/GPX/gpx_overlay/0/3 http://www.topografix.com/GPX/gpx_overlay/0/3/gpx_overlay.xsd http://www.topografix.com/GPX/gpx_modified/0/1 http://www.topografix.com/GPX/gpx_modified/0/1/gpx_modified.xsd http://www.topografix.com/GPX/Private/TopoGrafix/0/4 http://www.topografix.com/GPX/Private/TopoGrafix/0/4/topografix.xsd">
+<metadata>
+<bounds minlat="46.25278374" minlon="-111.70005781" maxlat="46.44253720" maxlon="-111.16988427"/>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-24T16:50:31.362Z</time>
+<active_point xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/4" lat="46.41888227" lon="-111.28210510">
+</active_point>
+</extensions>
+</metadata>
+<wpt lat="46.40756667" lon="-111.61015000">
+<ele>1248.004</ele>
+<time>2010-02-07T17:28:51Z</time>
+<name>Gate-BD</name>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:37Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40559590" lon="-111.61227901"/>
+<label_text>Gate-BE</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40405815" lon="-111.60646437">
+<time>2011-12-27T03:43:02Z</time>
+<name>CKPT-BN</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:37Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-BN</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40360000" lon="-111.60758333">
+<ele>1248.004</ele>
+<time>2010-02-05T21:01:32Z</time>
+<name>Gate-BA</name>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:37Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>Gate-BA</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39888238" lon="-111.64132596">
+<time>2010-02-05T02:39:35Z</time>
+<name>CKPT-AA</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:37Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-AA</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40266885" lon="-111.64125108">
+<time>2010-02-13T20:20:01Z</time>
+<name>CKPT-BD</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:37Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-BD</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40612966" lon="-111.64119514">
+<time>2010-02-05T02:41:36Z</time>
+<name>CKPT-AC</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:37Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-AC</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40698259" lon="-111.62149162">
+<time>2010-02-05T21:16:09Z</time>
+<name>CKPT-AM</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:37Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40757949" lon="-111.62120127"/>
+<label_text>CKPT-AM</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40360000" lon="-111.60758333">
+<ele>1248.004</ele>
+<time>2010-02-05T21:01:32Z</time>
+<name>Gate-BA</name>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:37Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>Gate-BA</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39905455" lon="-111.62024465">
+<time>2010-02-05T02:40:27Z</time>
+<name>CKPT-AB</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:27Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-AB</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40976957" lon="-111.62380471">
+<time>2010-02-05T02:48:08Z</time>
+<name>CKPT-AJ</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:27Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41099629" lon="-111.62365816"/>
+<label_text>CKPT-AJ</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41161667" lon="-111.61533333">
+<ele>1264.006</ele>
+<time>2010-01-01T14:03:46Z</time>
+<name>Gate-BD</name>
+<desc>Section 32 and RR propety gate.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:27Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41042007" lon="-111.61600091"/>
+<label_text>Gate-BF</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40921667" lon="-111.61311667">
+<ele>1255.014</ele>
+<time>2010-02-05T21:01:32Z</time>
+<name>CKPT-AO</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:27Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40865314" lon="-111.61415120"/>
+<label_text>CKPT-AO</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40969839" lon="-111.60966379">
+<ele>1251.996</ele>
+<time>2009-08-27T22:23:03Z</time>
+<name>PB87Bush</name>
+<desc>87BSHBCK</desc>
+<sym>Box</sym>
+<type>Patrol Base</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:40Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41071835" lon="-111.60840497"/>
+<label_text>PB-87 Bushbuck</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41174426" lon="-111.60960599">
+<time>2012-01-04T00:58:43Z</time>
+<name>CKPT-BK</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:40Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-BK</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41186529" lon="-111.60466540">
+<time>2010-01-29T20:55:09Z</time>
+<name>CKPTMaBo</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-02T01:28:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-MailBox</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41350106" lon="-111.60462246">
+<time>2012-01-04T00:57:04Z</time>
+<name>CKPT-BJ</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:40Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-BJ</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41350624" lon="-111.59817790">
+<time>2010-02-07T02:22:54Z</time>
+<name>CKPT-AZ</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:40Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41265644" lon="-111.59546219"/>
+<label_text>CKPT-AZ</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40510748" lon="-111.59007465">
+<time>2012-01-04T00:53:59Z</time>
+<name>CKPT-BG</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:40Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-BG</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39910746" lon="-111.58445557">
+<time>2012-01-04T00:46:46Z</time>
+<name>CKPT-BE</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:40Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-BE</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39902813" lon="-111.59977637">
+<time>2012-01-04T00:55:04Z</time>
+<name>CKPT-BH</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:40Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-BH</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40583559" lon="-111.60411648">
+<time>2012-01-04T00:55:48Z</time>
+<name>CKPT-BI</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:40Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-BI</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41383520" lon="-111.57733290">
+<time>2010-02-06T02:50:16Z</time>
+<name>CKPT-AR</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:34Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40922235" lon="-111.58310018"/>
+<label_text>CKPT-AR</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40235954" lon="-111.57099609">
+<time>2010-02-06T23:23:02Z</time>
+<name>CKPT-AW</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-05-22T13:29:34Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40170143" lon="-111.57864177"/>
+<label_text>CKPT-AW</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39421667" lon="-111.26928333">
+<ele>1693.012</ele>
+<time>2009-08-19T23:37:40Z</time>
+<name>JNCFenc1</name>
+<sym>Exit Ramp</sym>
+<type>Junction</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-02T01:30:39Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.39385598" lon="-111.26810666"/>
+<label_text>JNC-Fence1</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41305215" lon="-111.26747472">
+<time>2009-08-28T14:46:50Z</time>
+<name>GRD-4</name>
+<desc>Fourth cattle guard from Highway 12.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:54:20Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41512460" lon="-111.26427615"/>
+<label_text>GRD-4</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42012686" lon="-111.28501737">
+<time>2009-08-27T22:49:38Z</time>
+<name>CKPTFeE1</name>
+<desc>End of fence at gorge precipice.</desc>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:02:41Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42042822" lon="-111.28644870"/>
+<label_text>CKPT-FenceEnd1</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41305092" lon="-111.26794761">
+<ele>0.000</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>PBRayCre</name>
+<cmt>Ray Creek crossing.</cmt>
+<desc>Ray Creek crossing.</desc>
+<sym>Box</sym>
+<type>Patrol Base</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:53:58Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41611894" lon="-111.26425469"/>
+<label_text>PB-RayCreek</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41025000" lon="-111.60955000">
+<ele>1248.004</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>PNT-A</name>
+<cmt>Bushbuck property perimeter.</cmt>
+<desc>Bushbuck property perimeter.</desc>
+<sym>Small City</sym>
+<type>Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:50:03Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41213787" lon="-111.60982679"/>
+<label_text>PNT-A</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41010000" lon="-111.61061667">
+<ele>1251.996</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>PNT-B</name>
+<cmt>Bushbuck property perimeter.</cmt>
+<desc>Bushbuck property perimeter.</desc>
+<sym>Small City</sym>
+<type>Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:50:03Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41336365" lon="-111.61160564"/>
+<label_text>PNT-B</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40995000" lon="-111.61195000">
+<ele>1254.008</ele>
+<time>2010-01-01T14:03:46Z</time>
+<name>PNT-C</name>
+<cmt>Bushbuck property perimeter.</cmt>
+<desc>Bushbuck property perimeter.</desc>
+<sym>Small City</sym>
+<type>Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:50:03Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40928844" lon="-111.61478296"/>
+<label_text>PNT-C</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40890000" lon="-111.61095000">
+<ele>1250.991</ele>
+<time>2010-01-01T14:03:46Z</time>
+<name>PNT-D</name>
+<cmt>Bushbuck property perimeter.</cmt>
+<desc>Bushbuck property perimeter.</desc>
+<sym>Small City</sym>
+<type>Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:50:03Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40788702" lon="-111.61291568"/>
+<label_text>PNT-D</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40911667" lon="-111.61030000">
+<ele>1248.004</ele>
+<time>2010-01-01T14:03:46Z</time>
+<name>PNT-E</name>
+<cmt>Bushbuck property perimeter.</cmt>
+<desc>Bushbuck property perimeter.</desc>
+<sym>Small City</sym>
+<type>Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:50:03Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40789693" lon="-111.60757002"/>
+<label_text>PNT-E</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40950000" lon="-111.60915000">
+<ele>1244.011</ele>
+<time>2010-01-01T14:03:46Z</time>
+<name>PNT-F</name>
+<cmt>Bushbuck property perimeter.</cmt>
+<desc>Bushbuck property perimeter.</desc>
+<sym>Small City</sym>
+<type>Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:50:03Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40866893" lon="-111.60687374"/>
+<label_text>PNT-F</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40986667" lon="-111.60936667">
+<ele>1243.005</ele>
+<time>2010-01-01T14:03:46Z</time>
+<name>PNT-G</name>
+<cmt>Bushbuck property perimeter.</cmt>
+<desc>Bushbuck property perimeter.</desc>
+<sym>Small City</sym>
+<type>Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:50:03Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40915148" lon="-111.60616593"/>
+<label_text>PNT-G</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40943333" lon="-111.26755000">
+<ele>1891.010</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>INTRCre1</name>
+<cmt>Creek crossing.</cmt>
+<desc>Creek crossing.</desc>
+<sym>Exit Ramp</sym>
+<type>Junction</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:32:13Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40896698" lon="-111.26284336"/>
+<label_text>INTR Creek1</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41156667" lon="-111.26851667">
+<ele>1917.009</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>RPWateTa</name>
+<cmt>Section 30 water tank.</cmt>
+<desc>Section 30 water tank.</desc>
+<sym>Medium City</sym>
+<type>Rally Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:01:55Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41216539" lon="-111.26449413"/>
+<label_text>RP-WaterTank</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.37386667" lon="-111.26436667">
+<ele>1669.999</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>GRD-1</name>
+<cmt>First cattle guard from Hwy 12.</cmt>
+<desc>First cattle guard from Hwy 12.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:46:05Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>GRD-1</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41103333" lon="-111.26303333">
+<ele>1891.010</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>GRD-3</name>
+<cmt>Cattle Guard between sections 30 and 31.</cmt>
+<desc>Cattle Guard between sections 30 and 31.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:02:08Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41087567" lon="-111.26178158"/>
+<label_text>GRD-3</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.30341667" lon="-111.26821667">
+<ele>1580.998</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>PB-Barn</name>
+<cmt>Santi Ranch Barn.</cmt>
+<desc>Santi Ranch Barn.</desc>
+<sym>Box</sym>
+<type>Patrol Base</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:54:53Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>PB-Barn</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41625000" lon="-111.27326667">
+<ele>1956.999</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>PBPulpi1</name>
+<cmt>Prominent overlook.</cmt>
+<desc>Prominent overlook.</desc>
+<sym>Box</sym>
+<type>Patrol Base</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:49:52Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41659000" lon="-111.27176142"/>
+<label_text>PB-Pulpit 1</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.30341667" lon="-111.26465000">
+<ele>1610.990</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>PB-Jug</name>
+<cmt>Santi ranch jug.</cmt>
+<desc>Santi ranch jug.</desc>
+<sym>Box</sym>
+<type>Patrol Base</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:54:59Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>PB-Jug</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40036667" lon="-111.26560000">
+<ele>1820.997</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>RP-Auto</name>
+<cmt>Old rusted-out automobile chassis.</cmt>
+<desc>Old rusted-out automobile chassis.</desc>
+<sym>Medium City</sym>
+<type>Rally Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:32:41Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40033828" lon="-111.26255410"/>
+<label_text>RP-Auto</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42229737" lon="-111.27770130">
+<ele>1909.999</ele>
+<time>2009-08-18T23:47:42Z</time>
+<name>CKPTSpr1</name>
+<cmt>Spring source of Black Canyon Creek.</cmt>
+<desc>Spring, source of Black Canyon Creek.</desc>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:56:55Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42235165" lon="-111.27412522"/>
+<label_text>CKPT-Spring1</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42161700" lon="-111.27985000">
+<ele>1903.994</ele>
+<time>2009-08-18T23:47:42Z</time>
+<name>CKPTSpr2</name>
+<cmt>Spring West.</cmt>
+<desc>Spring, West.</desc>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T18:10:51Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42081413" lon="-111.27421758"/>
+<label_text>CKPT-Spring2</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39988300" lon="-111.26726700">
+<ele>1811.000</ele>
+<time>2009-08-18T23:47:42Z</time>
+<name>PBHillt1</name>
+<cmt>Hilltop Section 31.</cmt>
+<desc>Hilltop, Section 31.</desc>
+<sym>Box</sym>
+<type>Patrol Base</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:32:53Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.39956650" lon="-111.26267431"/>
+<label_text>PB-Hilltop1</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40283300" lon="-111.26715000">
+<ele>1820.997</ele>
+<time>2009-08-18T23:47:42Z</time>
+<name>RPShack1</name>
+<cmt>Old homestead buildings Section 31.</cmt>
+<desc>Old homestead buildings, Section 31.</desc>
+<sym>Medium City</sym>
+<type>Rally Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:32:34Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40279458" lon="-111.26302023"/>
+<label_text>RP-Shacks1</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40781700" lon="-111.26540000">
+<ele>1880.006</ele>
+<time>2009-08-18T23:47:42Z</time>
+<name>RPMeado1</name>
+<cmt>Open Meadow Section 31.</cmt>
+<desc>Open Meadow, Section 31.</desc>
+<sym>Medium City</sym>
+<type>Rally Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:02:24Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40741720" lon="-111.26290994"/>
+<label_text>RP-Meadow1</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40355000" lon="-111.27035000">
+<ele>1834.987</ele>
+<time>2009-08-18T23:47:42Z</time>
+<name>RPMeado2</name>
+<cmt>RP Open Meadow Section 31.</cmt>
+<desc>RP Open Meadow, Section 31.</desc>
+<sym>Medium City</sym>
+<type>Rally Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:24:25Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40398114" lon="-111.27551145"/>
+<label_text>RP-Meadow2</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39561122" lon="-111.27476927">
+<ele>1724.985</ele>
+<time>2009-08-19T23:37:40Z</time>
+<name>CKPTDeCo</name>
+<desc>Cow carcass.</desc>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:24:13Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.39548363" lon="-111.27624913"/>
+<label_text>CKPT-DeadCow</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39603333" lon="-111.27253333">
+<ele>1767.992</ele>
+<time>2009-08-19T23:37:40Z</time>
+<name>RPShack2</name>
+<desc>Homestead buildings on Ray Creek.</desc>
+<sym>Medium City</sym>
+<type>Rally Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:57:35Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.39450665" lon="-111.26262391"/>
+<label_text>RP-Shacks2</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39630000" lon="-111.27210000">
+<ele>1741.993</ele>
+<time>2009-08-19T23:37:40Z</time>
+<name>PBIceHou</name>
+<desc>Ice house in Ray Creek.</desc>
+<sym>Box</sym>
+<type>Patrol Base</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:57:23Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.39527866" lon="-111.26262391"/>
+<label_text>PB-IceHouse</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41281853" lon="-111.26661563">
+<time>2009-08-28T15:19:44Z</time>
+<name>CKPTWatB</name>
+<desc>The water box in the creek bed, to collect water for the water tank.</desc>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:54:48Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41326946" lon="-111.26356804"/>
+<label_text>CKPT-WaterBox</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41846660" lon="-111.61918852">
+<time>2010-01-01T02:21:28Z</time>
+<name>INTRKimb</name>
+<sym>Exit Ramp</sym>
+<type>Junction</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:48:57Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41801880" lon="-111.61736924"/>
+<label_text>INTR-Kimber</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.29949444" lon="-111.27898298">
+<time>2011-06-08T03:36:09Z</time>
+<name>CKPTSWCo</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-02T01:29:44Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-SWCorner</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.30687597" lon="-111.27923361">
+<time>2011-06-08T03:37:18Z</time>
+<name>CKPTNWCo</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-02T01:28:43Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-NWCorner</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.29968453" lon="-111.27410810">
+<time>2011-06-08T03:38:37Z</time>
+<name>CKPTSECo</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-02T01:29:13Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-SECorner</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40985559" lon="-111.64115801">
+<time>2010-02-05T02:41:52Z</time>
+<name>CKPT-AD</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-AD</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41696667" lon="-111.61975000">
+<ele>1269.004</ele>
+<time>2010-01-01T14:03:46Z</time>
+<name>CKPT-AF</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41539631" lon="-111.62110570"/>
+<label_text>CKPT-AF</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41603333" lon="-111.64058333">
+<ele>1378.001</ele>
+<time>2010-01-01T14:03:46Z</time>
+<name>CKPT-AG</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41550549" lon="-111.64046918"/>
+<label_text>CKPT-AG</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41631667" lon="-111.64181667">
+<ele>1386.992</ele>
+<time>2010-01-01T14:03:46Z</time>
+<name>CKPT-AH</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41705159" lon="-111.64079958"/>
+<label_text>CKPT-AH</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41853333" lon="-111.64931667">
+<ele>1458.011</ele>
+<time>2010-01-01T14:03:46Z</time>
+<name>CKPT-AI</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41909596" lon="-111.64852731"/>
+<label_text>CKPT-AI</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41520323" lon="-111.62828386">
+<time>2010-02-05T02:48:32Z</time>
+<name>CKPT-AK</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41636155" lon="-111.62749027"/>
+<label_text>CKPT-AK</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41992815" lon="-111.65276920">
+<time>2010-02-05T02:50:26Z</time>
+<name>CKPT-AL</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42171952" lon="-111.65008706"/>
+<label_text>CKPT-AL</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41252180" lon="-111.64127862">
+<time>2010-02-05T21:35:50Z</time>
+<name>CKPT-AN</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41295006" lon="-111.64200089"/>
+<label_text>CKPT-AN</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42330000" lon="-111.27686667">
+<ele>0.000</ele>
+<time>2010-01-01T14:03:46Z</time>
+<name>CKPT-AP</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:56:49Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42359810" lon="-111.27446854"/>
+<label_text>CKPT-AP</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41372767" lon="-111.60979555">
+<time>2010-02-06T02:05:06Z</time>
+<name>CKPT-AQ</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41422538" lon="-111.60949369"/>
+<label_text>CKPT-AQ</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41943581" lon="-111.65413973">
+<time>2010-02-05T21:47:00Z</time>
+<name>CKPT-AS</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42295880" lon="-111.65324208"/>
+<label_text>CKPT-AS</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42497673" lon="-111.57261236">
+<time>2010-02-06T23:17:48Z</time>
+<name>CKPT-AT</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42523012" lon="-111.58186582"/>
+<label_text>CKPT-AT</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41821283" lon="-111.57183884">
+<time>2010-02-06T23:21:21Z</time>
+<name>CKPT-AU</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41803279" lon="-111.58121083"/>
+<label_text>CKPT-AU</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42842240" lon="-111.57821900">
+<time>2010-02-06T23:21:52Z</time>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.43012503" lon="-111.57610241"/>
+<label_text>CKPT-AV</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42262065" lon="-111.60715313">
+<time>2010-02-07T02:21:41Z</time>
+<name>CKPT-AX</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42453758" lon="-111.60545648"/>
+<label_text>CKPT-AX</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41411356" lon="-111.59906936">
+<time>2010-02-07T02:22:07Z</time>
+<name>CKPT-AY</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41543302" lon="-111.59731958"/>
+<label_text>CKPT-AY</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41722153" lon="-111.59676110">
+<time>2010-02-07T02:24:04Z</time>
+<name>CKPT-BA</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41952630" lon="-111.59934229"/>
+<label_text>CKPT-BA</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42065000" lon="-111.28461667">
+<ele>1849.008</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>CKPT-BB</name>
+<cmt>Fence line crossing Black Canyon Creek.</cmt>
+<desc>Fence line crossing Black Canyon Creek.</desc>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42110200" lon="-111.28577336"/>
+<label_text>CKPT-BB</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41655000" lon="-111.63583333">
+<ele>1345.997</ele>
+<time>2010-02-07T17:28:51Z</time>
+<name>CKPT-BC</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42076185" lon="-111.63588130"/>
+<label_text>CKPT-BC</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41846055" lon="-111.28306242">
+<time>2010-02-07T19:04:27Z</time>
+<name>CKPTFeE2</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:02:50Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41805429" lon="-111.28565550"/>
+<label_text>CKPT-FenceEnd2</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41296983" lon="-111.26752490">
+<time>2009-08-28T16:11:57Z</time>
+<name>Gate-AA</name>
+<desc>Access gate next to cattle guard 4.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:54:27Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41427866" lon="-111.26419032"/>
+<label_text>Gate-AA</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41371182" lon="-111.27001819">
+<time>2009-08-27T01:41:31Z</time>
+<name>Gate-AB</name>
+<desc>Gate- to East half of Section 30.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:56:00Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41766234" lon="-111.26434052"/>
+<label_text>Gate-AB</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42461179" lon="-111.27708835">
+<ele>1994.002</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>Gate-AC</name>
+<cmt>Gate- to east half of Section 30.</cmt>
+<desc>Gate- to east half of Section 30.  Broken gate post.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:46:05Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42483939" lon="-111.27605287"/>
+<label_text>Gate-AC</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42530000" lon="-111.28376667">
+<ele>1881.988</ele>
+<time>2009-08-27T22:23:03Z</time>
+<name>Gate-AD</name>
+<desc>Nortwest gate, Section 30.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T20:00:57Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42597223" lon="-111.28571236"/>
+<label_text>Gate-AD</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42415000" lon="-111.28396667">
+<ele>1886.986</ele>
+<time>2009-08-27T22:23:03Z</time>
+<name>Gate-AE</name>
+<cmt>Gate- is locked.</cmt>
+<desc>West gate, Section 30.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T18:08:27Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42404746" lon="-111.28591032"/>
+<label_text>Gate-AE</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42188333" lon="-111.28393333">
+<ele>1865.010</ele>
+<time>2009-08-27T22:23:03Z</time>
+<name>Gate-AF</name>
+<desc>West gate, Section 30.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T18:08:43Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42226568" lon="-111.28584895"/>
+<label_text>Gate-AF</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41743300" lon="-111.28383300">
+<ele>1850.014</ele>
+<time>2009-08-18T23:47:42Z</time>
+<name>Gate-AG</name>
+<cmt>West Gate Section 30.</cmt>
+<desc>West Gate, Section 30.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:24:49Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41695294" lon="-111.28520609"/>
+<label_text>Gate-AG</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41106100" lon="-111.28400800">
+<ele>1809.994</ele>
+<time>2009-08-18T23:47:42Z</time>
+<name>Gate-AH</name>
+<cmt>Southwest corner gates Section 30.</cmt>
+<desc>Southwest corner gates, Section 30.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:24:34Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41043803" lon="-111.28485987"/>
+<label_text>Gate-AH</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41106667" lon="-111.27408333">
+<ele>1882.993</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>Gate-AI</name>
+<cmt>Cattle gate between Sections 30 and 31.</cmt>
+<desc>Cattle gate between Sections 30 and 31.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:46:05Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41044081" lon="-111.27603401"/>
+<label_text>Gate-AI</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40109128" lon="-111.26363515">
+<time>2009-08-18T23:47:42Z</time>
+<name>Gate-AJ</name>
+<cmt>East Gate Section 31.</cmt>
+<desc>East Gate, Section 31.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:46:05Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40150635" lon="-111.26238250"/>
+<label_text>Gate-AJ</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39695000" lon="-111.26436667">
+<ele>1740.012</ele>
+<time>2009-08-19T23:37:40Z</time>
+<name>Gate-AK</name>
+<desc>Southeast gate, Section 31.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:59:29Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.39706020" lon="-111.26228058"/>
+<label_text>Gate-AK</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39638333" lon="-111.27463333">
+<ele>1738.000</ele>
+<time>2009-08-19T23:37:40Z</time>
+<name>Gate-AL</name>
+<desc>Southwest gate, Section 31.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:24:09Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.39649070" lon="-111.27661843"/>
+<label_text>Gate-AL</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41138962" lon="-111.26317900">
+<time>2009-08-29T03:46:09Z</time>
+<name>Gate-AM</name>
+<desc>Access gate to forest logging road.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:02:01Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41148788" lon="-111.26168042"/>
+<label_text>Gate-AM</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40581923" lon="-111.27448388">
+<ele>1824.015</ele>
+<time>2009-09-01T02:34:12Z</time>
+<name>Gate-AN</name>
+<desc>West gate, Section 31.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:23:44Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40559069" lon="-111.27609198"/>
+<label_text>Gate-AN</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39931667" lon="-111.27461667">
+<ele>1756.014</ele>
+<time>2009-09-01T02:34:12Z</time>
+<name>Gate-AO</name>
+<desc>West gate, Section 31.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:24:01Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.39929896" lon="-111.27647652"/>
+<label_text>Gate-AO</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41072996" lon="-111.26365556">
+<time>2009-08-18T23:47:42Z</time>
+<name>Gate-AP</name>
+<cmt>Gate- is locked.</cmt>
+<desc>Northeast Gate, Section 31.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:02:14Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41026394" lon="-111.26167456"/>
+<label_text>Gate-AP</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41380196" lon="-111.60463489">
+<time>2010-02-05T02:30:56Z</time>
+<name>Gate-BB</name>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:46:05Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41561002" lon="-111.60499070"/>
+<label_text>Gate-BB</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40786667" lon="-111.60990000">
+<ele>1246.998</ele>
+<time>2010-02-07T17:28:51Z</time>
+<name>Gate-BC</name>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:46:05Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40660323" lon="-111.60776291"/>
+<label_text>Gate-BC</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41846660" lon="-111.61918852">
+<time>2010-01-01T02:21:28Z</time>
+<name>Gate-BC</name>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:46:05Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42259298" lon="-111.61922405"/>
+<label_text>Gate-BD</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.37571673" lon="-111.26241652">
+<ele>0.000</ele>
+<time>2010-06-05T13:41:41Z</time>
+<name>Gate-CA</name>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:46:05Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>Gate-CA</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42085287" lon="-111.61480592">
+<ele>0.000</ele>
+<time>2010-06-05T13:24:23Z</time>
+<name>PBGrain1</name>
+<sym>Box</sym>
+<type>Patrol Base</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:49:52Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42242404" lon="-111.61383437"/>
+<label_text>PB-Grain1</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41790811" lon="-111.63987294">
+<ele>0.000</ele>
+<time>2010-06-05T13:30:34Z</time>
+<name>PBGrain2</name>
+<sym>Box</sym>
+<type>Patrol Base</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:49:52Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42120490" lon="-111.64256629"/>
+<label_text>PB-Grain2</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39231437" lon="-111.25740335">
+<ele>1880.006</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>GRD-2</name>
+<cmt>Second cattle guard from Hwy 12.</cmt>
+<desc>Second cattle guard from Hwy 12.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T02:31:21Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.39287506" lon="-111.25943706"/>
+<label_text>GRD-2</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41812279" lon="-111.62069442">
+<time>2010-02-05T02:49:16Z</time>
+<name>GRD-5</name>
+<desc>Cattle guard at Kimber Gulch and RR intersection.</desc>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:46:05Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41905771" lon="-111.62174153"/>
+<label_text>GRD-5</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41632469" lon="-111.64180745">
+<ele>0.000</ele>
+<time>2010-06-05T13:31:50Z</time>
+<name>GRD-6</name>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:46:05Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41564949" lon="-111.64664010"/>
+<label_text>GRD-6</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41641341" lon="-111.63588074">
+<time>2010-01-01T02:22:15Z</time>
+<name>JNC-AA</name>
+<sym>Exit Ramp</sym>
+<type>Junction</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:48:57Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41357973" lon="-111.63516595"/>
+<label_text>JNC-AA</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40279262" lon="-111.69420827">
+<time>2010-01-29T23:20:22Z</time>
+<name>JNC-AB</name>
+<sym>Exit Ramp</sym>
+<type>Junction</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:48:57Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>JNC-AB</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39635814" lon="-111.70005781">
+<time>2010-01-29T23:21:50Z</time>
+<name>JNC-AC</name>
+<sym>Exit Ramp</sym>
+<type>Junction</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:48:57Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>JNC-AC</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41670000" lon="-111.27600000">
+<ele>1932.005</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>JNC-AD</name>
+<cmt>Two-track junction Section 30.</cmt>
+<desc>Two-track junction, Section 30.</desc>
+<sym>Exit Ramp</sym>
+<type>Junction</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:58:55Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41873083" lon="-111.27060616"/>
+<label_text>JNC-AD</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.30363847" lon="-111.26566190">
+<ele>1584.990</ele>
+<time>2009-08-16T20:52:14Z</time>
+<name>PB-Santi</name>
+<cmt>Santi ranch house.</cmt>
+<desc>Santi ranch house.</desc>
+<sym>Box</sym>
+<type>Patrol Base</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:55:11Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.30136978" lon="-111.26625936"/>
+<label_text>PB-Santi</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39931598" lon="-111.61542797">
+<time>2010-01-01T02:18:50Z</time>
+<name>CKPTPip1</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-02T01:28:52Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.39996017" lon="-111.61733077"/>
+<label_text>CKPT-Pipeline1</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41716667" lon="-111.62986667">
+<ele>1310.000</ele>
+<time>2010-02-07T17:28:51Z</time>
+<name>CKPTPip5</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-02T01:29:02Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41873472" lon="-111.62929414"/>
+<label_text>CKPT-Pipeline5</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41718374" lon="-111.59669217">
+<ele>0.000</ele>
+<time>2010-06-05T13:33:47Z</time>
+<name>PB-Silos</name>
+<sym>Box</sym>
+<type>Patrol Base</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:51:26Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41831967" lon="-111.59285272"/>
+<label_text>PB-Silos</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40170234" lon="-111.60673877">
+<time>2010-01-01T02:18:50Z</time>
+<name>Gate-BG</name>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:46:05Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40223575" lon="-111.60859999"/>
+<label_text>Gate-BG</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41366248" lon="-111.59817249">
+<time>2012-01-04T00:51:58Z</time>
+<name>CKPT-BF</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-BF</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42827920" lon="-111.61186414">
+<time>2012-01-04T01:12:01Z</time>
+<name>CKPT-BL</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-BL</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42277109" lon="-111.60658830">
+<time>2012-01-04T01:13:11Z</time>
+<name>CKPT-BM</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-01-11T18:44:33Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>CKPT-BM</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40013333" lon="-111.63653333">
+<time>2012-05-22T13:01:08Z</time>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-02T01:32:23Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>RP-WaterTank2</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39903897" lon="-111.64639697">
+<time>2012-05-22T13:31:09Z</time>
+<name>Temp-1</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label_text>Temp-1</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41567604" lon="-111.27721472">
+<time>2012-09-02T01:13:24Z</time>
+<name>CKPTBone</name>
+<desc>Large amount of bones in the irrigation ditch.</desc>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:25:02Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41555018" lon="-111.28473034"/>
+<label_text>CKPT-Bones</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42313333" lon="-111.28393333">
+<ele>1871.990</ele>
+<time>2012-09-02T01:12:21Z</time>
+<name>INTRElHw</name>
+<desc>Major elk crossing.</desc>
+<sym>Exit Ramp</sym>
+<type>Junction</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T18:10:59Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42310819" lon="-111.28548869"/>
+<label_text>INTR-ElkHwy</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.42536667" lon="-111.28141667">
+<ele>1921.002</ele>
+<time>2012-09-02T01:12:21Z</time>
+<name>Gate-CB</name>
+<sym>Floating Buoy</sym>
+<type>Gate</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:52:06Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.42623931" lon="-111.28011191"/>
+<label_text>Gate-CB</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.40375000" lon="-111.26826667">
+<ele>1814.993</ele>
+<time>2012-09-02T01:12:21Z</time>
+<name>INTRCre2</name>
+<sym>Exit Ramp</sym>
+<type>Junction</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:32:28Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.40390933" lon="-111.26286037"/>
+<label_text>INTR-Creek2</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41336667" lon="-111.27800000">
+<ele>1882.000</ele>
+<time>2012-09-22T17:53:08Z</time>
+<name>WPT003</name>
+<desc>WPT003</desc>
+<sym>Default</sym>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:51:54Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41326946" lon="-111.28483260"/>
+<label_text>WPT003</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.41421667" lon="-111.27990000">
+<ele>1865.000</ele>
+<time>2012-09-22T17:53:08Z</time>
+<name>WPT001</name>
+<desc>WPT001</desc>
+<sym>Default</sym>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T19:51:49Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.41451612" lon="-111.28513300"/>
+<label_text>WPT001</label_text>
+</label>
+</extensions>
+</wpt>
+<wpt lat="46.39367524" lon="-111.27457046">
+<time>2012-09-22T20:02:13Z</time>
+<name>CKPTLanE</name>
+<sym>Default</sym>
+<type>Check Point</type>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-22T20:02:50Z</time>
+<label xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<point lat="46.39336345" lon="-111.27517664"/>
+<label_text>CKPT-LandsEnd</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+</extensions>
+</wpt>
+<extensions>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<desc>Two-Track 1</desc>
+<type>Road - 4WD</type>
+<label>
+<max_scale>50000</max_scale>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+<style>italic</style>
+<text-transform>uppercase</text-transform>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>cb0017</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Road - 4WD</pattern>
+<dasharray>
+<dash mark="3.571" space="1.429"/>
+</dasharray>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2011-07-24T13:59:31Z</time>
+</extensions>
+<points>
+<pt lat="46.40008137" lon="-111.26448243"/>
+<pt lat="46.40005587" lon="-111.26263231"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<desc>Deep gorge; no fence aroung the perimeter.</desc>
+<type>Area</type>
+<label>
+<label_text>Deep Gorge</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>800080</color>
+<opacity>1.00</opacity>
+<width>1.0000</width>
+<pattern>Solid</pattern>
+<extensions>
+<cased xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/4">true</cased>
+</extensions>
+</line>
+<fill xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>ff6820</color>
+<opacity>1.00</opacity>
+<pattern>Diagonal Cross</pattern>
+</fill>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2009-08-29T03:48:51Z</time>
+</extensions>
+<points>
+<pt lat="46.42019374" lon="-111.28573471"/>
+<pt lat="46.41999815" lon="-111.28477070"/>
+<pt lat="46.41972952" lon="-111.28422275"/>
+<pt lat="46.41947850" lon="-111.28383105"/>
+<pt lat="46.41928171" lon="-111.28334854"/>
+<pt lat="46.41923832" lon="-111.28269766"/>
+<pt lat="46.41923073" lon="-111.28212504"/>
+<pt lat="46.41913260" lon="-111.28177318"/>
+<pt lat="46.41893554" lon="-111.28139478"/>
+<pt lat="46.41875641" lon="-111.28104251"/>
+<pt lat="46.41853139" lon="-111.28105437"/>
+<pt lat="46.41845898" lon="-111.28122316"/>
+<pt lat="46.41840402" lon="-111.28161327"/>
+<pt lat="46.41850151" lon="-111.28222538"/>
+<pt lat="46.41851822" lon="-111.28274599"/>
+<pt lat="46.41856222" lon="-111.28314962"/>
+<pt lat="46.41863287" lon="-111.28369653"/>
+<pt lat="46.41872989" lon="-111.28449083"/>
+<pt lat="46.41925008" lon="-111.28520925"/>
+<pt lat="46.41957241" lon="-111.28587461"/>
+<pt lat="46.41973352" lon="-111.28622681"/>
+<pt lat="46.42019374" lon="-111.28573471"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<desc>Trail 4 - Major elk crossing</desc>
+<type>Trail</type>
+<label>
+<max_scale>50000</max_scale>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+<style>italic</style>
+<text-transform>uppercase</text-transform>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>000000</color>
+<opacity>1.00</opacity>
+<width>0.1750</width>
+<pattern>Trail</pattern>
+<dasharray>
+<dash mark="7.143" space="2.857"/>
+</dasharray>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-02T01:17:02Z</time>
+</extensions>
+<points>
+<pt lat="46.42283986" lon="-111.28439375"/>
+<pt lat="46.42286566" lon="-111.28357736"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<type>Border</type>
+<label>
+<label_text>87 Bushbuck</label_text>
+<max_scale>1500000</max_scale>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+<text-transform>uppercase</text-transform>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>000000</color>
+<opacity>1.00</opacity>
+<width>0.4000</width>
+<pattern>Boundary - National</pattern>
+<dasharray>
+<dash mark="12.500" space="1.875"/>
+<dash mark="4.375" space="1.875"/>
+<dash mark="4.375" space="1.875"/>
+</dasharray>
+</line>
+<fill xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>c9ea9d</color>
+<opacity>0.50</opacity>
+<pattern>Solid</pattern>
+</fill>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2010-01-01T16:54:55Z</time>
+</extensions>
+<points>
+<pt lat="46.41025000" lon="-111.60955000">
+<ele xmlns="http://www.topografix.com/GPX/1/1">1248.00</ele>
+</pt>
+<pt lat="46.41010000" lon="-111.61061667">
+<ele xmlns="http://www.topografix.com/GPX/1/1">1252.00</ele>
+</pt>
+<pt lat="46.40995000" lon="-111.61195000">
+<ele xmlns="http://www.topografix.com/GPX/1/1">1254.00</ele>
+</pt>
+<pt lat="46.40890000" lon="-111.61095000">
+<ele xmlns="http://www.topografix.com/GPX/1/1">1251.00</ele>
+</pt>
+<pt lat="46.40911667" lon="-111.61030000">
+<ele xmlns="http://www.topografix.com/GPX/1/1">1248.00</ele>
+</pt>
+<pt lat="46.40950000" lon="-111.60915000">
+<ele xmlns="http://www.topografix.com/GPX/1/1">1244.00</ele>
+</pt>
+<pt lat="46.40986667" lon="-111.60936667">
+<ele xmlns="http://www.topografix.com/GPX/1/1">1243.00</ele>
+</pt>
+<pt lat="46.41025000" lon="-111.60955000">
+<ele xmlns="http://www.topografix.com/GPX/1/1">1248.00</ele>
+</pt>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label>
+<label_text>Montana Fish, Wildlife, and Parks</label_text>
+</label>
+<extensions>
+</extensions>
+<points>
+<pt lat="46.42081253" lon="-111.65677654"/>
+<pt lat="46.42081518" lon="-111.65154933"/>
+<pt lat="46.41716637" lon="-111.65155045"/>
+<pt lat="46.41716797" lon="-111.64893892"/>
+<pt lat="46.42081623" lon="-111.64893800"/>
+<pt lat="46.42081518" lon="-111.65154933"/>
+<pt lat="46.42446003" lon="-111.65154818"/>
+<pt lat="46.42445807" lon="-111.65416122"/>
+<pt lat="46.42810212" lon="-111.65415970"/>
+<pt lat="46.42990874" lon="-111.65418079"/>
+<pt lat="46.42990677" lon="-111.65679175"/>
+<pt lat="46.43171451" lon="-111.65681075"/>
+<pt lat="46.43532935" lon="-111.65684901"/>
+<pt lat="46.43668611" lon="-111.65686972"/>
+<pt lat="46.43845523" lon="-111.65689748"/>
+<pt lat="46.43890488" lon="-111.65690433"/>
+<pt lat="46.43890599" lon="-111.65168508"/>
+<pt lat="46.44248351" lon="-111.65173050"/>
+<pt lat="46.44251034" lon="-111.64650502"/>
+<pt lat="46.44253720" lon="-111.64127956"/>
+<pt lat="46.43893164" lon="-111.64123737"/>
+<pt lat="46.43891885" lon="-111.64646109"/>
+<pt lat="46.43532718" lon="-111.64641715"/>
+<pt lat="46.43171848" lon="-111.64637345"/>
+<pt lat="46.42810961" lon="-111.64632924"/>
+<pt lat="46.42811429" lon="-111.64111158"/>
+<pt lat="46.42446682" lon="-111.64110903"/>
+<pt lat="46.42446355" lon="-111.64632834"/>
+<pt lat="46.42081739" lon="-111.64632784"/>
+<pt lat="46.41716924" lon="-111.64632738"/>
+<pt lat="46.41352111" lon="-111.64632641"/>
+<pt lat="46.40986719" lon="-111.64635046"/>
+<pt lat="46.40987296" lon="-111.64111468"/>
+<pt lat="46.40622141" lon="-111.64112772"/>
+<pt lat="46.40621354" lon="-111.64637439"/>
+<pt lat="46.40620531" lon="-111.65162196"/>
+<pt lat="46.40254100" lon="-111.65165708"/>
+<pt lat="46.40253033" lon="-111.65690161"/>
+<pt lat="46.39886320" lon="-111.65694238"/>
+<pt lat="46.39887677" lon="-111.65169247"/>
+<pt lat="46.39889757" lon="-111.64642345"/>
+<pt lat="46.39891841" lon="-111.64115393"/>
+<pt lat="46.39894277" lon="-111.63591383"/>
+<pt lat="46.39896727" lon="-111.63067258"/>
+<pt lat="46.39899160" lon="-111.62543210"/>
+<pt lat="46.39901579" lon="-111.62019123"/>
+<pt lat="46.39520165" lon="-111.62020465"/>
+<pt lat="46.39156291" lon="-111.62021842"/>
+<pt lat="46.39155603" lon="-111.62540928"/>
+<pt lat="46.39154901" lon="-111.63060001"/>
+<pt lat="46.39154159" lon="-111.63583758"/>
+<pt lat="46.39153393" lon="-111.64107515"/>
+<pt lat="46.38789506" lon="-111.64097001"/>
+<pt lat="46.38793155" lon="-111.64611269"/>
+<pt lat="46.38796771" lon="-111.65125524"/>
+<pt lat="46.39165852" lon="-111.65140334"/>
+<pt lat="46.39523777" lon="-111.65154677"/>
+<pt lat="46.39527915" lon="-111.65678629"/>
+<pt lat="46.39531565" lon="-111.66142892"/>
+<pt lat="46.39686739" lon="-111.66142900"/>
+<pt lat="46.39885243" lon="-111.66142894"/>
+<pt lat="46.40252094" lon="-111.66143005"/>
+<pt lat="46.40618925" lon="-111.66143128"/>
+<pt lat="46.40985775" lon="-111.66143239"/>
+<pt lat="46.41352617" lon="-111.66143350"/>
+<pt lat="46.41716821" lon="-111.66141937"/>
+<pt lat="46.42081026" lon="-111.66140523"/>
+<pt lat="46.42081253" lon="-111.65677654"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label>
+<label_text>Montana Land Reliance</label_text>
+</label>
+<extensions>
+</extensions>
+<points>
+<pt lat="46.28538965" lon="-111.16988634"/>
+<pt lat="46.28177134" lon="-111.16988427"/>
+<pt lat="46.28176334" lon="-111.17510042"/>
+<pt lat="46.28175555" lon="-111.18031659"/>
+<pt lat="46.28175577" lon="-111.18552807"/>
+<pt lat="46.28537328" lon="-111.18553090"/>
+<pt lat="46.28899069" lon="-111.18553360"/>
+<pt lat="46.28898829" lon="-111.18031603"/>
+<pt lat="46.28899803" lon="-111.17510209"/>
+<pt lat="46.28900751" lon="-111.16988814"/>
+<pt lat="46.28538965" lon="-111.16988634"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label>
+<label_text>Montana Land Reliance</label_text>
+</label>
+<extensions>
+</extensions>
+<points>
+<pt lat="46.33973991" lon="-111.52646519"/>
+<pt lat="46.33857154" lon="-111.52815121"/>
+<pt lat="46.33800147" lon="-111.52886998"/>
+<pt lat="46.33736570" lon="-111.52952193"/>
+<pt lat="46.33694925" lon="-111.53037512"/>
+<pt lat="46.33629404" lon="-111.53086551"/>
+<pt lat="46.33617580" lon="-111.53124717"/>
+<pt lat="46.33578956" lon="-111.53165103"/>
+<pt lat="46.33556245" lon="-111.53171626"/>
+<pt lat="46.33551253" lon="-111.53180803"/>
+<pt lat="46.34105045" lon="-111.53464132"/>
+<pt lat="46.34110184" lon="-111.53467003"/>
+<pt lat="46.34106282" lon="-111.53043695"/>
+<pt lat="46.34102378" lon="-111.52621402"/>
+<pt lat="46.33973991" lon="-111.52646519"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label>
+<label_text>Montana Land Reliance</label_text>
+</label>
+<extensions>
+</extensions>
+<points>
+<pt lat="46.29982410" lon="-111.22201224"/>
+<pt lat="46.29620640" lon="-111.22200788"/>
+<pt lat="46.29259177" lon="-111.22199712"/>
+<pt lat="46.28897731" lon="-111.22198729"/>
+<pt lat="46.28536240" lon="-111.22197730"/>
+<pt lat="46.28174785" lon="-111.22196733"/>
+<pt lat="46.28173896" lon="-111.22717820"/>
+<pt lat="46.28172993" lon="-111.23238867"/>
+<pt lat="46.28172102" lon="-111.23759968"/>
+<pt lat="46.28171223" lon="-111.24281018"/>
+<pt lat="46.28171229" lon="-111.24800304"/>
+<pt lat="46.28170843" lon="-111.25321864"/>
+<pt lat="46.28532395" lon="-111.25322618"/>
+<pt lat="46.28540110" lon="-111.25322633"/>
+<pt lat="46.28893955" lon="-111.25323424"/>
+<pt lat="46.28978943" lon="-111.25323610"/>
+<pt lat="46.29184184" lon="-111.25324069"/>
+<pt lat="46.29255407" lon="-111.25324213"/>
+<pt lat="46.29357816" lon="-111.25324443"/>
+<pt lat="46.29616921" lon="-111.25325057"/>
+<pt lat="46.29617242" lon="-111.24804057"/>
+<pt lat="46.29617567" lon="-111.24283045"/>
+<pt lat="46.29979179" lon="-111.24284511"/>
+<pt lat="46.30340809" lon="-111.24285926"/>
+<pt lat="46.30341688" lon="-111.23764707"/>
+<pt lat="46.30342534" lon="-111.23243487"/>
+<pt lat="46.30343359" lon="-111.22722593"/>
+<pt lat="46.30344152" lon="-111.22201698"/>
+<pt lat="46.29982410" lon="-111.22201224"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label>
+<label_text>Montana Land Reliance</label_text>
+</label>
+<extensions>
+</extensions>
+<points>
+<pt lat="46.25643151" lon="-111.22189856"/>
+<pt lat="46.25281442" lon="-111.22188488"/>
+<pt lat="46.25280848" lon="-111.22709436"/>
+<pt lat="46.25280266" lon="-111.23230425"/>
+<pt lat="46.25279679" lon="-111.23751361"/>
+<pt lat="46.25279086" lon="-111.24272311"/>
+<pt lat="46.25278912" lon="-111.24791368"/>
+<pt lat="46.25278733" lon="-111.25310412"/>
+<pt lat="46.25278566" lon="-111.25829431"/>
+<pt lat="46.25278374" lon="-111.26348489"/>
+<pt lat="46.25639587" lon="-111.26350195"/>
+<pt lat="46.26000792" lon="-111.26351862"/>
+<pt lat="46.26361997" lon="-111.26353529"/>
+<pt lat="46.26723202" lon="-111.26355197"/>
+<pt lat="46.26723849" lon="-111.25835652"/>
+<pt lat="46.26724527" lon="-111.25316109"/>
+<pt lat="46.26725208" lon="-111.24796527"/>
+<pt lat="46.26725856" lon="-111.24276984"/>
+<pt lat="46.26726453" lon="-111.23756233"/>
+<pt lat="46.26727073" lon="-111.23235392"/>
+<pt lat="46.26727676" lon="-111.22714630"/>
+<pt lat="46.26728283" lon="-111.22193829"/>
+<pt lat="46.26366572" lon="-111.22192513"/>
+<pt lat="46.26004871" lon="-111.22191185"/>
+<pt lat="46.25643151" lon="-111.22189856"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label>
+<label_text>Montana Land Reliance</label_text>
+</label>
+<extensions>
+</extensions>
+<points>
+<pt lat="46.35729866" lon="-111.30597388"/>
+<pt lat="46.35369533" lon="-111.30605619"/>
+<pt lat="46.35009665" lon="-111.30615217"/>
+<pt lat="46.34649787" lon="-111.30624840"/>
+<pt lat="46.34289901" lon="-111.30634435"/>
+<pt lat="46.33930014" lon="-111.30644054"/>
+<pt lat="46.33933284" lon="-111.31158330"/>
+<pt lat="46.33936540" lon="-111.31672529"/>
+<pt lat="46.33939817" lon="-111.32186769"/>
+<pt lat="46.33943080" lon="-111.32701009"/>
+<pt lat="46.33949330" lon="-111.33215600"/>
+<pt lat="46.33955582" lon="-111.33730270"/>
+<pt lat="46.33961839" lon="-111.34244903"/>
+<pt lat="46.33968081" lon="-111.34759538"/>
+<pt lat="46.33974229" lon="-111.35274652"/>
+<pt lat="46.33974265" lon="-111.35277409"/>
+<pt lat="46.33974437" lon="-111.35291065"/>
+<pt lat="46.33980442" lon="-111.35795335"/>
+<pt lat="46.33986605" lon="-111.36313222"/>
+<pt lat="46.33992807" lon="-111.36831153"/>
+<pt lat="46.34000913" lon="-111.37351140"/>
+<pt lat="46.34009067" lon="-111.37871222"/>
+<pt lat="46.34371448" lon="-111.37864560"/>
+<pt lat="46.34733786" lon="-111.37857804"/>
+<pt lat="46.34725725" lon="-111.37336408"/>
+<pt lat="46.34717613" lon="-111.36814973"/>
+<pt lat="46.34798262" lon="-111.36813162"/>
+<pt lat="46.35080026" lon="-111.36806889"/>
+<pt lat="46.35442447" lon="-111.36798777"/>
+<pt lat="46.35436436" lon="-111.36278362"/>
+<pt lat="46.35430427" lon="-111.35757987"/>
+<pt lat="46.35424412" lon="-111.35237614"/>
+<pt lat="46.35418392" lon="-111.34717191"/>
+<pt lat="46.35252368" lon="-111.34722029"/>
+<pt lat="46.35329391" lon="-111.34283971"/>
+<pt lat="46.35353431" lon="-111.34204377"/>
+<pt lat="46.35368276" lon="-111.34155262"/>
+<pt lat="46.35409344" lon="-111.34077091"/>
+<pt lat="46.35403837" lon="-111.33688190"/>
+<pt lat="46.35396559" lon="-111.33173725"/>
+<pt lat="46.35390360" lon="-111.32735470"/>
+<pt lat="46.35389287" lon="-111.32659210"/>
+<pt lat="46.35384350" lon="-111.32145791"/>
+<pt lat="46.35379417" lon="-111.31632373"/>
+<pt lat="46.35740234" lon="-111.31624915"/>
+<pt lat="46.36101060" lon="-111.31617456"/>
+<pt lat="46.36174085" lon="-111.31615910"/>
+<pt lat="46.36228219" lon="-111.31322641"/>
+<pt lat="46.36251109" lon="-111.31099915"/>
+<pt lat="46.36253318" lon="-111.31078297"/>
+<pt lat="46.36273925" lon="-111.30774497"/>
+<pt lat="46.36301443" lon="-111.30584279"/>
+<pt lat="46.36090218" lon="-111.30589078"/>
+<pt lat="46.35910064" lon="-111.30593234"/>
+<pt lat="46.35729866" lon="-111.30597388"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label>
+<label_text>Montana Land Reliance</label_text>
+</label>
+<extensions>
+</extensions>
+<points>
+<pt lat="46.32565436" lon="-111.37916429"/>
+<pt lat="46.32203852" lon="-111.37927128"/>
+<pt lat="46.31842258" lon="-111.37937839"/>
+<pt lat="46.31480611" lon="-111.37948533"/>
+<pt lat="46.31118964" lon="-111.37959239"/>
+<pt lat="46.31123725" lon="-111.38344400"/>
+<pt lat="46.31125371" lon="-111.38477882"/>
+<pt lat="46.31130184" lon="-111.38868035"/>
+<pt lat="46.31131764" lon="-111.38996487"/>
+<pt lat="46.31137222" lon="-111.39390601"/>
+<pt lat="46.31138951" lon="-111.39515720"/>
+<pt lat="46.31144461" lon="-111.39913138"/>
+<pt lat="46.31145997" lon="-111.40034963"/>
+<pt lat="46.31156909" lon="-111.40435573"/>
+<pt lat="46.31159902" lon="-111.40547550"/>
+<pt lat="46.31172851" lon="-111.41021568"/>
+<pt lat="46.31529452" lon="-111.41016814"/>
+<pt lat="46.31851039" lon="-111.41012502"/>
+<pt lat="46.31879875" lon="-111.40968438"/>
+<pt lat="46.31870603" lon="-111.40927827"/>
+<pt lat="46.31902912" lon="-111.40903104"/>
+<pt lat="46.31971068" lon="-111.40997560"/>
+<pt lat="46.31985550" lon="-111.40966401"/>
+<pt lat="46.32030972" lon="-111.40991027"/>
+<pt lat="46.32043699" lon="-111.40945459"/>
+<pt lat="46.32013001" lon="-111.40875334"/>
+<pt lat="46.32017327" lon="-111.40855344"/>
+<pt lat="46.32087241" lon="-111.40846276"/>
+<pt lat="46.32107737" lon="-111.40812481"/>
+<pt lat="46.32126827" lon="-111.40744108"/>
+<pt lat="46.32163210" lon="-111.40713756"/>
+<pt lat="46.32182510" lon="-111.40633900"/>
+<pt lat="46.32231764" lon="-111.40549326"/>
+<pt lat="46.32233840" lon="-111.40531374"/>
+<pt lat="46.32234366" lon="-111.40526922"/>
+<pt lat="46.32234892" lon="-111.40522392"/>
+<pt lat="46.32235187" lon="-111.40519881"/>
+<pt lat="46.32318262" lon="-111.40574990"/>
+<pt lat="46.32398124" lon="-111.40650366"/>
+<pt lat="46.32460224" lon="-111.40623592"/>
+<pt lat="46.32594830" lon="-111.40096358"/>
+<pt lat="46.32594294" lon="-111.39988467"/>
+<pt lat="46.32621596" lon="-111.39987760"/>
+<pt lat="46.32645271" lon="-111.39893219"/>
+<pt lat="46.32691128" lon="-111.39466059"/>
+<pt lat="46.32702300" lon="-111.39361903"/>
+<pt lat="46.32731992" lon="-111.39014454"/>
+<pt lat="46.32737946" lon="-111.38944855"/>
+<pt lat="46.32729929" lon="-111.38945096"/>
+<pt lat="46.32725726" lon="-111.38988619"/>
+<pt lat="46.32646579" lon="-111.38982405"/>
+<pt lat="46.32580996" lon="-111.38975454"/>
+<pt lat="46.32522790" lon="-111.38969320"/>
+<pt lat="46.32518552" lon="-111.38964299"/>
+<pt lat="46.32517774" lon="-111.38951067"/>
+<pt lat="46.32516854" lon="-111.38935531"/>
+<pt lat="46.32519544" lon="-111.38913608"/>
+<pt lat="46.32515265" lon="-111.38897578"/>
+<pt lat="46.32559499" lon="-111.38837788"/>
+<pt lat="46.32579037" lon="-111.38839443"/>
+<pt lat="46.32745732" lon="-111.38853940"/>
+<pt lat="46.32782249" lon="-111.38426714"/>
+<pt lat="46.32826543" lon="-111.37908252"/>
+<pt lat="46.32567508" lon="-111.37916370"/>
+<pt lat="46.32565436" lon="-111.37916429"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label>
+<label_text>Montana Land Reliance</label_text>
+</label>
+<extensions>
+</extensions>
+<points>
+<pt lat="46.31403217" lon="-111.51967096"/>
+<pt lat="46.31198983" lon="-111.51966836"/>
+<pt lat="46.31197710" lon="-111.51826456"/>
+<pt lat="46.31197198" lon="-111.51771109"/>
+<pt lat="46.30721024" lon="-111.51448251"/>
+<pt lat="46.30104673" lon="-111.51030443"/>
+<pt lat="46.30102449" lon="-111.51029031"/>
+<pt lat="46.30105416" lon="-111.51451875"/>
+<pt lat="46.29739237" lon="-111.51454575"/>
+<pt lat="46.29740991" lon="-111.51980680"/>
+<pt lat="46.29742734" lon="-111.52506968"/>
+<pt lat="46.29742974" lon="-111.52563887"/>
+<pt lat="46.29896361" lon="-111.52639059"/>
+<pt lat="46.30110419" lon="-111.52792384"/>
+<pt lat="46.30444265" lon="-111.53022916"/>
+<pt lat="46.30477077" lon="-111.53045905"/>
+<pt lat="46.30478303" lon="-111.53046795"/>
+<pt lat="46.30593180" lon="-111.53154850"/>
+<pt lat="46.30680677" lon="-111.53338813"/>
+<pt lat="46.30720630" lon="-111.53540735"/>
+<pt lat="46.30737462" lon="-111.53540587"/>
+<pt lat="46.30756149" lon="-111.53540378"/>
+<pt lat="46.30843621" lon="-111.53539540"/>
+<pt lat="46.30912038" lon="-111.53538832"/>
+<pt lat="46.31013937" lon="-111.53537820"/>
+<pt lat="46.30999493" lon="-111.53621397"/>
+<pt lat="46.30906480" lon="-111.53791755"/>
+<pt lat="46.30973124" lon="-111.54000578"/>
+<pt lat="46.31034569" lon="-111.54031942"/>
+<pt lat="46.31208192" lon="-111.53974241"/>
+<pt lat="46.31208239" lon="-111.53841381"/>
+<pt lat="46.31208375" lon="-111.53535628"/>
+<pt lat="46.31569493" lon="-111.53540117"/>
+<pt lat="46.31566685" lon="-111.53013441"/>
+<pt lat="46.31563882" lon="-111.52490587"/>
+<pt lat="46.31563145" lon="-111.52076550"/>
+<pt lat="46.31403217" lon="-111.51967096"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label>
+<label_text>Montana Land Reliance</label_text>
+</label>
+<extensions>
+</extensions>
+<points>
+<pt lat="46.32890048" lon="-111.35317921"/>
+<pt lat="46.32618415" lon="-111.35328059"/>
+<pt lat="46.32531261" lon="-111.35331294"/>
+<pt lat="46.32531166" lon="-111.35323376"/>
+<pt lat="46.32530580" lon="-111.35271241"/>
+<pt lat="46.32530359" lon="-111.35253402"/>
+<pt lat="46.32524914" lon="-111.34813788"/>
+<pt lat="46.32163976" lon="-111.34820012"/>
+<pt lat="46.31803039" lon="-111.34826235"/>
+<pt lat="46.31442109" lon="-111.34832535"/>
+<pt lat="46.31081172" lon="-111.34838756"/>
+<pt lat="46.31085684" lon="-111.35213713"/>
+<pt lat="46.31087428" lon="-111.35358850"/>
+<pt lat="46.31091925" lon="-111.35733716"/>
+<pt lat="46.31093688" lon="-111.35878932"/>
+<pt lat="46.31098196" lon="-111.36253645"/>
+<pt lat="46.31099926" lon="-111.36397730"/>
+<pt lat="46.31104425" lon="-111.36773652"/>
+<pt lat="46.31106160" lon="-111.36916478"/>
+<pt lat="46.31467169" lon="-111.36908331"/>
+<pt lat="46.31828205" lon="-111.36900171"/>
+<pt lat="46.32005137" lon="-111.36896195"/>
+<pt lat="46.32189186" lon="-111.36892060"/>
+<pt lat="46.32332326" lon="-111.36889843"/>
+<pt lat="46.32504845" lon="-111.36884895"/>
+<pt lat="46.32550230" lon="-111.36883911"/>
+<pt lat="46.32669781" lon="-111.36879491"/>
+<pt lat="46.32672725" lon="-111.36879553"/>
+<pt lat="46.32693744" lon="-111.36845472"/>
+<pt lat="46.32725653" lon="-111.36843283"/>
+<pt lat="46.32724900" lon="-111.36797846"/>
+<pt lat="46.32687195" lon="-111.36775961"/>
+<pt lat="46.32744735" lon="-111.36758083"/>
+<pt lat="46.32675228" lon="-111.36646272"/>
+<pt lat="46.32663952" lon="-111.36579432"/>
+<pt lat="46.32703658" lon="-111.36531943"/>
+<pt lat="46.32692584" lon="-111.36522633"/>
+<pt lat="46.32620323" lon="-111.36543777"/>
+<pt lat="46.32621762" lon="-111.36480065"/>
+<pt lat="46.32671152" lon="-111.36472665"/>
+<pt lat="46.32680317" lon="-111.36431716"/>
+<pt lat="46.32545250" lon="-111.36433040"/>
+<pt lat="46.32335739" lon="-111.36435106"/>
+<pt lat="46.32336492" lon="-111.36370881"/>
+<pt lat="46.32339740" lon="-111.36096664"/>
+<pt lat="46.32539702" lon="-111.36094425"/>
+<pt lat="46.32565357" lon="-111.36094162"/>
+<pt lat="46.32622876" lon="-111.36033751"/>
+<pt lat="46.32619076" lon="-111.36009707"/>
+<pt lat="46.32577909" lon="-111.35945874"/>
+<pt lat="46.32633814" lon="-111.35883328"/>
+<pt lat="46.32554548" lon="-111.35814785"/>
+<pt lat="46.32539882" lon="-111.35778049"/>
+<pt lat="46.32534505" lon="-111.35777579"/>
+<pt lat="46.32495115" lon="-111.35774242"/>
+<pt lat="46.32495773" lon="-111.35757253"/>
+<pt lat="46.32496717" lon="-111.35732098"/>
+<pt lat="46.32536141" lon="-111.35731707"/>
+<pt lat="46.32849715" lon="-111.35728626"/>
+<pt lat="46.32847855" lon="-111.35727302"/>
+<pt lat="46.32848085" lon="-111.35725360"/>
+<pt lat="46.32848296" lon="-111.35723470"/>
+<pt lat="46.32848526" lon="-111.35721528"/>
+<pt lat="46.32848737" lon="-111.35719625"/>
+<pt lat="46.32848967" lon="-111.35717683"/>
+<pt lat="46.32849197" lon="-111.35715781"/>
+<pt lat="46.32849436" lon="-111.35713839"/>
+<pt lat="46.32849665" lon="-111.35711937"/>
+<pt lat="46.32849894" lon="-111.35710034"/>
+<pt lat="46.32850142" lon="-111.35708093"/>
+<pt lat="46.32850381" lon="-111.35706190"/>
+<pt lat="46.32850620" lon="-111.35704249"/>
+<pt lat="46.32850867" lon="-111.35702347"/>
+<pt lat="46.32851124" lon="-111.35700406"/>
+<pt lat="46.32851362" lon="-111.35698504"/>
+<pt lat="46.32851618" lon="-111.35696615"/>
+<pt lat="46.32851866" lon="-111.35694674"/>
+<pt lat="46.32852123" lon="-111.35692772"/>
+<pt lat="46.32852388" lon="-111.35690871"/>
+<pt lat="46.32852645" lon="-111.35688930"/>
+<pt lat="46.32852901" lon="-111.35687028"/>
+<pt lat="46.32853176" lon="-111.35685127"/>
+<pt lat="46.32853441" lon="-111.35683225"/>
+<pt lat="46.32853716" lon="-111.35681285"/>
+<pt lat="46.32853990" lon="-111.35679384"/>
+<pt lat="46.32854256" lon="-111.35677483"/>
+<pt lat="46.32854530" lon="-111.35675594"/>
+<pt lat="46.32854813" lon="-111.35673694"/>
+<pt lat="46.32855079" lon="-111.35671753"/>
+<pt lat="46.32855473" lon="-111.35669128"/>
+<pt lat="46.32858096" lon="-111.35670063"/>
+<pt lat="46.32891220" lon="-111.35417181"/>
+<pt lat="46.32890048" lon="-111.35317921"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label>
+<label_text>Rocky Mountain Elk Foundation</label_text>
+</label>
+<extensions>
+</extensions>
+<points>
+<pt lat="46.41466124" lon="-111.28396574"/>
+<pt lat="46.41104605" lon="-111.28397476"/>
+<pt lat="46.41103001" lon="-111.30488056"/>
+<pt lat="46.41102459" lon="-111.31532819"/>
+<pt lat="46.41102175" lon="-111.32055182"/>
+<pt lat="46.41825596" lon="-111.32055220"/>
+<pt lat="46.41825466" lon="-111.32577736"/>
+<pt lat="46.42080391" lon="-111.32577790"/>
+<pt lat="46.42549004" lon="-111.32577926"/>
+<pt lat="46.43272427" lon="-111.32577943"/>
+<pt lat="46.43995860" lon="-111.32577920"/>
+<pt lat="46.43995135" lon="-111.31532866"/>
+<pt lat="46.43994412" lon="-111.30487789"/>
+<pt lat="46.43996670" lon="-111.28391191"/>
+<pt lat="46.43635154" lon="-111.28391860"/>
+<pt lat="46.43273657" lon="-111.28392516"/>
+<pt lat="46.42912151" lon="-111.28393184"/>
+<pt lat="46.42550654" lon="-111.28393853"/>
+<pt lat="46.42189135" lon="-111.28394755"/>
+<pt lat="46.41827625" lon="-111.28395658"/>
+<pt lat="46.41466124" lon="-111.28396574"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<desc>Trail 1</desc>
+<type>Trail</type>
+<label>
+<max_scale>50000</max_scale>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+<style>italic</style>
+<text-transform>uppercase</text-transform>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>000000</color>
+<opacity>1.00</opacity>
+<width>0.1750</width>
+<pattern>Trail</pattern>
+<dasharray>
+<dash mark="7.143" space="2.857"/>
+</dasharray>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2011-07-24T14:00:47Z</time>
+</extensions>
+<points>
+<pt lat="46.42123058" lon="-111.27982276"/>
+<pt lat="46.42111152" lon="-111.27982215"/>
+<pt lat="46.42096281" lon="-111.27977835"/>
+<pt lat="46.42084375" lon="-111.27977774"/>
+<pt lat="46.42066517" lon="-111.27977683"/>
+<pt lat="46.42048658" lon="-111.27977591"/>
+<pt lat="46.42033786" lon="-111.27973211"/>
+<pt lat="46.42012962" lon="-111.27968801"/>
+<pt lat="46.42001056" lon="-111.27968740"/>
+<pt lat="46.41989151" lon="-111.27968679"/>
+<pt lat="46.41974226" lon="-111.27985818"/>
+<pt lat="46.41962321" lon="-111.27985757"/>
+<pt lat="46.41944452" lon="-111.27989970"/>
+<pt lat="46.41938446" lon="-111.28011458"/>
+<pt lat="46.41920567" lon="-111.28019974"/>
+<pt lat="46.41908650" lon="-111.28024217"/>
+<pt lat="46.41890771" lon="-111.28032733"/>
+<pt lat="46.41881810" lon="-111.28045598"/>
+<pt lat="46.41863941" lon="-111.28049811"/>
+<pt lat="46.41855011" lon="-111.28049765"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<desc>Trail 2</desc>
+<type>Trail</type>
+<label>
+<max_scale>50000</max_scale>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+<style>italic</style>
+<text-transform>uppercase</text-transform>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>000000</color>
+<opacity>1.00</opacity>
+<width>0.1750</width>
+<pattern>Trail</pattern>
+<dasharray>
+<dash mark="7.143" space="2.857"/>
+</dasharray>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2011-07-24T14:00:59Z</time>
+</extensions>
+<points>
+<pt lat="46.41819220" lon="-111.28079708"/>
+<pt lat="46.41816191" lon="-111.28101211"/>
+<pt lat="46.41816128" lon="-111.28127033"/>
+<pt lat="46.41810122" lon="-111.28148521"/>
+<pt lat="46.41810080" lon="-111.28165736"/>
+<pt lat="46.41807050" lon="-111.28187239"/>
+<pt lat="46.41807008" lon="-111.28204454"/>
+<pt lat="46.41803968" lon="-111.28230260"/>
+<pt lat="46.41797972" lon="-111.28247444"/>
+<pt lat="46.41791977" lon="-111.28264628"/>
+<pt lat="46.41774086" lon="-111.28277447"/>
+<pt lat="46.41771057" lon="-111.28298950"/>
+<pt lat="46.41768059" lon="-111.28307542"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<desc>Two-Track 2</desc>
+<type>Road - 4WD</type>
+<label>
+<max_scale>50000</max_scale>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+<style>italic</style>
+<text-transform>uppercase</text-transform>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>cb0017</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Road - 4WD</pattern>
+<dasharray>
+<dash mark="3.571" space="1.429"/>
+</dasharray>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2011-07-24T14:00:07Z</time>
+</extensions>
+<points>
+<pt lat="46.41666781" lon="-111.27609703"/>
+<pt lat="46.41792737" lon="-111.27625954"/>
+<pt lat="46.41868132" lon="-111.27709618"/>
+<pt lat="46.41929241" lon="-111.27746364"/>
+<pt lat="46.42037324" lon="-111.27710475"/>
+<pt lat="46.42123632" lon="-111.27747350"/>
+<pt lat="46.42235138" lon="-111.27784355"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<desc>Two-Track 3</desc>
+<type>Road - 4WD</type>
+<label>
+<max_scale>50000</max_scale>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+<style>italic</style>
+<text-transform>uppercase</text-transform>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>cb0017</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Road - 4WD</pattern>
+<dasharray>
+<dash mark="3.571" space="1.429"/>
+</dasharray>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2011-07-24T14:00:17Z</time>
+</extensions>
+<points>
+<pt lat="46.40034873" lon="-111.26562922"/>
+<pt lat="46.40283104" lon="-111.26719018"/>
+<pt lat="46.40782135" lon="-111.26541764"/>
+<pt lat="46.41073983" lon="-111.26371742"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<desc>Two-Track 4</desc>
+<type>Road - 4WD</type>
+<label>
+<max_scale>50000</max_scale>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+<style>italic</style>
+<text-transform>uppercase</text-transform>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>cb0017</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Road - 4WD</pattern>
+<dasharray>
+<dash mark="3.571" space="1.429"/>
+</dasharray>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2011-07-24T14:00:30Z</time>
+</extensions>
+<points>
+<pt lat="46.40033282" lon="-111.26561920"/>
+<pt lat="46.39876778" lon="-111.26729601"/>
+<pt lat="46.39777864" lon="-111.26716406"/>
+<pt lat="46.39616894" lon="-111.26912654"/>
+<pt lat="46.39479759" lon="-111.27255193"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<label>
+<label_text>WMA</label_text>
+</label>
+<extensions>
+</extensions>
+<points>
+<pt lat="46.41728890" lon="-111.47229424"/>
+<pt lat="46.41364369" lon="-111.47233231"/>
+<pt lat="46.41368324" lon="-111.47545097"/>
+<pt lat="46.41316102" lon="-111.47522513"/>
+<pt lat="46.41219360" lon="-111.47369937"/>
+<pt lat="46.41149810" lon="-111.47280179"/>
+<pt lat="46.41120200" lon="-111.47248130"/>
+<pt lat="46.41109742" lon="-111.47240004"/>
+<pt lat="46.41070710" lon="-111.47215895"/>
+<pt lat="46.41039146" lon="-111.47191783"/>
+<pt lat="46.41018239" lon="-111.47165950"/>
+<pt lat="46.40980384" lon="-111.47114432"/>
+<pt lat="46.40966853" lon="-111.47102732"/>
+<pt lat="46.40953598" lon="-111.47096813"/>
+<pt lat="46.40790092" lon="-111.47070587"/>
+<pt lat="46.40732118" lon="-111.47060721"/>
+<pt lat="46.40626648" lon="-111.47041556"/>
+<pt lat="46.40572151" lon="-111.47035245"/>
+<pt lat="46.40518822" lon="-111.47035497"/>
+<pt lat="46.40500350" lon="-111.47034056"/>
+<pt lat="46.40475824" lon="-111.47026501"/>
+<pt lat="46.40442029" lon="-111.47007850"/>
+<pt lat="46.40407392" lon="-111.46987967"/>
+<pt lat="46.40379509" lon="-111.46973040"/>
+<pt lat="46.40300801" lon="-111.46962573"/>
+<pt lat="46.40275448" lon="-111.46950115"/>
+<pt lat="46.40244148" lon="-111.46942503"/>
+<pt lat="46.40217072" lon="-111.46937375"/>
+<pt lat="46.40184915" lon="-111.46932204"/>
+<pt lat="46.40142602" lon="-111.46925722"/>
+<pt lat="46.40122310" lon="-111.46918204"/>
+<pt lat="46.40085088" lon="-111.46909318"/>
+<pt lat="46.40043606" lon="-111.46906515"/>
+<pt lat="46.40014005" lon="-111.46897694"/>
+<pt lat="46.39976777" lon="-111.46890031"/>
+<pt lat="46.39941248" lon="-111.46881160"/>
+<pt lat="46.39902367" lon="-111.46856084"/>
+<pt lat="46.39685791" lon="-111.46617045"/>
+<pt lat="46.39156815" lon="-111.46981315"/>
+<pt lat="46.38920859" lon="-111.47124361"/>
+<pt lat="46.38926924" lon="-111.47602271"/>
+<pt lat="46.38445483" lon="-111.47774681"/>
+<pt lat="46.36987705" lon="-111.47780310"/>
+<pt lat="46.36989594" lon="-111.48304482"/>
+<pt lat="46.36991328" lon="-111.48791434"/>
+<pt lat="46.36270546" lon="-111.49247398"/>
+<pt lat="46.36270801" lon="-111.49354497"/>
+<pt lat="46.36272101" lon="-111.49907749"/>
+<pt lat="46.35811648" lon="-111.50346325"/>
+<pt lat="46.35687916" lon="-111.50421750"/>
+<pt lat="46.35557521" lon="-111.50425134"/>
+<pt lat="46.35555467" lon="-111.49881688"/>
+<pt lat="46.35553456" lon="-111.49356154"/>
+<pt lat="46.35186897" lon="-111.49355075"/>
+<pt lat="46.34820339" lon="-111.49353997"/>
+<pt lat="46.34821751" lon="-111.49881465"/>
+<pt lat="46.34454892" lon="-111.49881354"/>
+<pt lat="46.34455980" lon="-111.50409789"/>
+<pt lat="46.34088821" lon="-111.50410644"/>
+<pt lat="46.34089584" lon="-111.50940046"/>
+<pt lat="46.34090324" lon="-111.51469448"/>
+<pt lat="46.34092277" lon="-111.51731416"/>
+<pt lat="46.33609302" lon="-111.51728325"/>
+<pt lat="46.33615275" lon="-111.52513731"/>
+<pt lat="46.33735982" lon="-111.52514629"/>
+<pt lat="46.34098102" lon="-111.52517321"/>
+<pt lat="46.34101955" lon="-111.53041258"/>
+<pt lat="46.34105783" lon="-111.53565197"/>
+<pt lat="46.34280606" lon="-111.53560763"/>
+<pt lat="46.34268520" lon="-111.53652164"/>
+<pt lat="46.35196323" lon="-111.54094424"/>
+<pt lat="46.35209596" lon="-111.54100395"/>
+<pt lat="46.35222794" lon="-111.54106699"/>
+<pt lat="46.35235915" lon="-111.54113335"/>
+<pt lat="46.35248953" lon="-111.54120300"/>
+<pt lat="46.35261905" lon="-111.54127594"/>
+<pt lat="46.35274767" lon="-111.54135212"/>
+<pt lat="46.35287535" lon="-111.54143155"/>
+<pt lat="46.35300205" lon="-111.54151417"/>
+<pt lat="46.35312774" lon="-111.54159998"/>
+<pt lat="46.35325237" lon="-111.54168894"/>
+<pt lat="46.35591363" lon="-111.54363067"/>
+<pt lat="46.35805322" lon="-111.54530456"/>
+<pt lat="46.35879004" lon="-111.54590933"/>
+<pt lat="46.35923906" lon="-111.54641098"/>
+<pt lat="46.35951506" lon="-111.54687832"/>
+<pt lat="46.36250525" lon="-111.54696153"/>
+<pt lat="46.36354819" lon="-111.54875384"/>
+<pt lat="46.36440526" lon="-111.55047794"/>
+<pt lat="46.36661609" lon="-111.55255868"/>
+<pt lat="46.36747637" lon="-111.55426230"/>
+<pt lat="46.36841576" lon="-111.55545174"/>
+<pt lat="46.36942634" lon="-111.55572140"/>
+<pt lat="46.37000050" lon="-111.55649860"/>
+<pt lat="46.37001084" lon="-111.55712991"/>
+<pt lat="46.37035980" lon="-111.55741499"/>
+<pt lat="46.37059717" lon="-111.55761871"/>
+<pt lat="46.37083204" lon="-111.55782840"/>
+<pt lat="46.37481206" lon="-111.56145163"/>
+<pt lat="46.38441161" lon="-111.57019033"/>
+<pt lat="46.38449403" lon="-111.57026538"/>
+<pt lat="46.38448862" lon="-111.56779676"/>
+<pt lat="46.39190751" lon="-111.56779799"/>
+<pt lat="46.39189270" lon="-111.57303602"/>
+<pt lat="46.39925891" lon="-111.57301329"/>
+<pt lat="46.39922154" lon="-111.57822735"/>
+<pt lat="46.41404110" lon="-111.57810228"/>
+<pt lat="46.42847337" lon="-111.57811670"/>
+<pt lat="46.42853229" lon="-111.55727168"/>
+<pt lat="46.42858623" lon="-111.53617511"/>
+<pt lat="46.42857927" lon="-111.51434707"/>
+<pt lat="46.42850225" lon="-111.49333191"/>
+<pt lat="46.42843318" lon="-111.48804390"/>
+<pt lat="46.42836387" lon="-111.48275591"/>
+<pt lat="46.42829430" lon="-111.47746793"/>
+<pt lat="46.42465579" lon="-111.47749435"/>
+<pt lat="46.42457930" lon="-111.47221806"/>
+<pt lat="46.42093410" lon="-111.47225616"/>
+<pt lat="46.41728890" lon="-111.47229424"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<type>Water Line</type>
+<label>
+<label_text>WaterLine</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>0000ff</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Solid</pattern>
+<extensions>
+<cased xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/4">true</cased>
+</extensions>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:29:00Z</time>
+</extensions>
+<points>
+<pt lat="46.41279616" lon="-111.26663697"/>
+<pt lat="46.41267687" lon="-111.26673321"/>
+<pt lat="46.41251981" lon="-111.26707671"/>
+<pt lat="46.41234057" lon="-111.26735555"/>
+<pt lat="46.41216844" lon="-111.26777427"/>
+<pt lat="46.41196647" lon="-111.26822513"/>
+<pt lat="46.41178002" lon="-111.26840710"/>
+<pt lat="46.41156390" lon="-111.26854589"/>
+<pt lat="46.41138493" lon="-111.26870639"/>
+<pt lat="46.41120577" lon="-111.26895294"/>
+<pt lat="46.41102650" lon="-111.26924252"/>
+<pt lat="46.41072827" lon="-111.26948849"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<type>LeaseBorder</type>
+<label>
+<label_text>Section30Lease</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>ffad5b</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Solid</pattern>
+<extensions>
+<cased xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/4">true</cased>
+</extensions>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T00:44:26Z</time>
+</extensions>
+<points>
+<pt lat="46.42463405" lon="-111.27695955"/>
+<pt lat="46.42540808" lon="-111.27693745"/>
+<pt lat="46.42529230" lon="-111.28378253"/>
+<pt lat="46.42414887" lon="-111.28397181"/>
+<pt lat="46.42314998" lon="-111.28394060"/>
+<pt lat="46.42187198" lon="-111.28395999"/>
+<pt lat="46.42122405" lon="-111.28394361"/>
+<pt lat="46.42064639" lon="-111.28461731"/>
+<pt lat="46.42013238" lon="-111.28503107"/>
+<pt lat="46.41943431" lon="-111.28421000"/>
+<pt lat="46.41859617" lon="-111.28387795"/>
+<pt lat="46.41860517" lon="-111.28393000"/>
+<pt lat="46.41740832" lon="-111.28388475"/>
+<pt lat="46.41103620" lon="-111.28402083"/>
+<pt lat="46.41100640" lon="-111.27410615"/>
+<pt lat="46.41097504" lon="-111.26835505"/>
+<pt lat="46.41292984" lon="-111.26755791"/>
+<pt lat="46.41316416" lon="-111.26741593"/>
+<pt lat="46.41367090" lon="-111.27007282"/>
+<pt lat="46.41401952" lon="-111.27107645"/>
+<pt lat="46.41462954" lon="-111.27189924"/>
+<pt lat="46.41524074" lon="-111.27222758"/>
+<pt lat="46.41850495" lon="-111.27334992"/>
+<pt lat="46.41938464" lon="-111.27430428"/>
+<pt lat="46.42052539" lon="-111.27522094"/>
+<pt lat="46.42183745" lon="-111.27600837"/>
+<pt lat="46.42269191" lon="-111.27622090"/>
+<pt lat="46.42313219" lon="-111.27650943"/>
+<pt lat="46.42366289" lon="-111.27662924"/>
+<pt lat="46.42412114" lon="-111.27693089"/>
+<pt lat="46.42440862" lon="-111.27714057"/>
+<pt lat="46.42457958" lon="-111.27715445"/>
+<pt lat="46.42465196" lon="-111.27699865"/>
+</points>
+<points>
+<pt lat="46.41100640" lon="-111.27410615"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<type>Water Line</type>
+<label>
+<point lat="46.41347826" lon="-111.27619646"/>
+<label_text>IrrigationDitch</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>0000ff</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Solid</pattern>
+<extensions>
+<cased xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/4">true</cased>
+</extensions>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:28:12Z</time>
+</extensions>
+<points>
+<pt lat="46.40970604" lon="-111.26747332"/>
+<pt lat="46.40966900" lon="-111.26791550"/>
+<pt lat="46.40984704" lon="-111.26874907"/>
+<pt lat="46.40971909" lon="-111.26958114"/>
+<pt lat="46.40977179" lon="-111.27012786"/>
+<pt lat="46.40998538" lon="-111.27114377"/>
+<pt lat="46.41030745" lon="-111.27195205"/>
+<pt lat="46.41063032" lon="-111.27242205"/>
+<pt lat="46.41102556" lon="-111.27273629"/>
+<pt lat="46.41118619" lon="-111.27330958"/>
+<pt lat="46.41156224" lon="-111.27411816"/>
+<pt lat="46.41215403" lon="-111.27503193"/>
+<pt lat="46.41267500" lon="-111.27545092"/>
+<pt lat="46.41283649" lon="-111.27565992"/>
+<pt lat="46.41303392" lon="-111.27589512"/>
+<pt lat="46.41344721" lon="-111.27618346"/>
+<pt lat="46.41382481" lon="-111.27634151"/>
+<pt lat="46.41416667" lon="-111.27639529"/>
+<pt lat="46.41445441" lon="-111.27650084"/>
+<pt lat="46.41481389" lon="-111.27671085"/>
+<pt lat="46.41524517" lon="-111.27699930"/>
+<pt lat="46.41573102" lon="-111.27705381"/>
+<pt lat="46.41610894" lon="-111.27708175"/>
+<pt lat="46.41646849" lon="-111.27726574"/>
+<pt lat="46.41682784" lon="-111.27752781"/>
+<pt lat="46.41724074" lon="-111.27797234"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<type>LeaseBorder</type>
+<label>
+<label_text>Section31Lease</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>ffad5b</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Solid</pattern>
+<extensions>
+<cased xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/4">true</cased>
+</extensions>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:50:58Z</time>
+</extensions>
+<points>
+<pt lat="46.41103061" lon="-111.27410725"/>
+<pt lat="46.40580534" lon="-111.27449738"/>
+<pt lat="46.39931621" lon="-111.27464044"/>
+<pt lat="46.39637777" lon="-111.27465170"/>
+<pt lat="46.39368256" lon="-111.27456664"/>
+<pt lat="46.39368449" lon="-111.27376021"/>
+<pt lat="46.39316250" lon="-111.27376410"/>
+<pt lat="46.39420358" lon="-111.26929483"/>
+<pt lat="46.39694195" lon="-111.26438482"/>
+<pt lat="46.39727632" lon="-111.26378807"/>
+<pt lat="46.40108353" lon="-111.26364380"/>
+<pt lat="46.41072669" lon="-111.26365771"/>
+<pt lat="46.41096963" lon="-111.26367839"/>
+<pt lat="46.41104864" lon="-111.27409422"/>
+</points>
+</polyline>
+</extensions>
+</gpx>

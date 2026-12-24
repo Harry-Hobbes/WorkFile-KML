@@ -1,0 +1,1321 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Magellan Color GPS Device .gpx Data</name>
+	<snippet>Created 12/30/17 10:57:04</snippet>
+	<LookAt>
+		<gx:TimeSpan>
+			<begin>2015-04-03T22:45:59Z</begin>
+			<end>2017-12-30T17:44:43Z</end>
+		</gx:TimeSpan>
+		<longitude>-111.478725</longitude>
+		<latitude>46.376875</latitude>
+		<altitude>0</altitude>
+		<heading>0</heading>
+		<tilt>0</tilt>
+		<range>52729.556939</range>
+	</LookAt>
+	<StyleMap id="waypoint">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#waypoint_n</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#waypoint_h</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="multiTrack">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#multiTrack_n</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#multiTrack_h</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="waypoint_n">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pal4/icon61.png</href>
+			</Icon>
+		</IconStyle>
+	</Style>
+	<Style id="waypoint_h">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pal4/icon61.png</href>
+			</Icon>
+		</IconStyle>
+	</Style>
+	<Style id="multiTrack_h">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://earth.google.com/images/kml-icons/track-directional/track-0.png</href>
+			</Icon>
+		</IconStyle>
+		<LineStyle>
+			<color>99ffac59</color>
+			<width>8</width>
+		</LineStyle>
+	</Style>
+	<Style id="multiTrack_n">
+		<IconStyle>
+			<Icon>
+				<href>http://earth.google.com/images/kml-icons/track-directional/track-0.png</href>
+			</Icon>
+		</IconStyle>
+		<LineStyle>
+			<color>99ffac59</color>
+			<width>6</width>
+		</LineStyle>
+	</Style>
+	<Folder>
+		<name>Waypoints</name>
+		<Placemark>
+			<name>CK-AA</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.641317,46.39888299999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AB</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.62025,46.39905,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AC</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.6412,46.406133,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AD</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.64115,46.40985000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AF</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.61975,46.416967,1269</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AG</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.640583,46.416033,1378</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AH</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.641817,46.41631700000001,1387</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AI</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.649317,46.418533,1458</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AJ</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.6238,46.409767,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AK</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.628283,46.4152,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AL</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.652767,46.419933,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AM</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.621483,46.406983,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AN</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.641283,46.412517,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AO</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.613117,46.409217,1255</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AP</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.276867,46.42330000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AQ</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.6098,46.413733,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AR</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.577333,46.41383299999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AS</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.654133,46.419433,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AT</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.572617,46.424983,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AU</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.571833,46.418217,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AV</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.578217,46.428417,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AW</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.571,46.40236700000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AX</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.60715,46.422617,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AY</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.598617,46.413467,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-AZ</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.598183,46.4135,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-BB</name>
+			<description>Fence line crossing Black Canyon Creek.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.284617,46.42065,1849</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-BC</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.635833,46.41655,1346</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-BD</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.64125,46.402667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-BE</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.58445,46.39909999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-BF</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.598167,46.413667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-BG</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.590067,46.40509999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-BH</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.599783,46.399033,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-BI</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.604117,46.405833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-BJ</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.604617,46.4135,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-BK</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.6096,46.41175,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-BL</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.611867,46.42828299999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKBlS2</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.62465,46.42379999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKBlS3</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.641333,46.4568,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-BM</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.606583,46.42276699999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CK-BN</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.606467,46.40405,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKBone</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.277217,46.415683,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKDeCo</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.274767,46.395617,1725</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKFeE1</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.285017,46.42013300000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKFeE2</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.283067,46.418467,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKLanE</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.274567,46.39366700000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKMaBo</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.604667,46.411867,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKNWCo</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.279233,46.306867,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKPip1</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.615433,46.399317,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKPip5</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.629867,46.417167,1310</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKSECo</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.2741,46.299683,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKSpr1</name>
+			<description>Spring source of Black Canyon Creek.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.277817,46.4222,1910</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKSpr2</name>
+			<description>Spring West.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.279767,46.421467,1904</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKSWCo</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.278983,46.2995,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKWatB</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.266617,46.412817,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKCom1</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.6467,46.47625,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKCom2</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.537917,46.34186700000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKCom3</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.431217,46.317917,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKCom4</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.555433,46.27855,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKCom5</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.55165,46.2775,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKCom6</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.551033,46.2775,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>CKTowH</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.562717,46.28195,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-AA</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.267517,46.412967,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-AB</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.270017,46.413717,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-AC</name>
+			<description>Gate- to east half of Section 30.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.277083,46.424617,1994</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-AD</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.283767,46.42530000000001,1882</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-AE</name>
+			<description>Gate- is locked.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.283967,46.42415,1887</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-AF</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.283933,46.42188300000001,1865</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-AG</name>
+			<description>West Gate Section 30.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.283833,46.417433,1850</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-AH</name>
+			<description>Southwest corner gates Section 30.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.284,46.411067,1810</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-AI</name>
+			<description>Cattle gate between Sections 30 and 31.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.274083,46.411067,1883</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-AJ</name>
+			<description>East Gate Section 31.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.263633,46.401083,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-AK</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.264367,46.39695,1740</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-AL</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.274633,46.396383,1738</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-AM</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.263183,46.41138299999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-AN</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.274483,46.40581699999999,1824</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-AO</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.274617,46.399317,1756</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-AP</name>
+			<description>Gate- is locked.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.26365,46.410733,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-BA</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.607583,46.40359999999999,1248</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-BB</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.604633,46.4138,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-BC</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.619183,46.418467,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-BD</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.615333,46.411617,1264</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-BG</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.606733,46.4017,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-CA</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.262417,46.375717,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gate-CB</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.281417,46.425367,1921</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>GRD-1</name>
+			<description>First cattle guard from Hwy 12.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.264367,46.373867,1670</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>GRD-2</name>
+			<description>Second cattle guard from Hwy 12.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.2574,46.392317,1880</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>GRD-3</name>
+			<description>Cattle Guard between sections 30 and 31.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.263033,46.411033,1891</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>GRD-4</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.267467,46.41304999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>GRD-5</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.6207,46.418117,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>GRD-6</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.6418,46.41631700000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>INCre1</name>
+			<description>Creek crossing.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.26755,46.409433,1891</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>INCre2</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.268267,46.40375,1815</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>INCre3</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.267217,46.41075,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>INElHw</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.283933,46.423133,1872</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>INKimb</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.619183,46.418467,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>JN-AA</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.635883,46.416417,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>JN-AB</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.6942,46.4028,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>JN-AC</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.70005,46.39635,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>JN-AD</name>
+			<description>Two-track junction Section 30.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.276,46.4167,1932</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>JN-AE</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.267017,46.3973,1794</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>JNFenc1</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.269283,46.394217,1693</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PB87Bush</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.609667,46.4097,1252</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PB-Barn</name>
+			<description>Santi Ranch Barn.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.268217,46.303417,1581</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PBGrain1</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.6148,46.42085000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PBGrain2</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.639867,46.4179,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PBHillt1</name>
+			<description>Hilltop Section 31.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.267267,46.399883,1811</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PBIceHou</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.2721,46.3963,1742</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PB-Jug</name>
+			<description>Santi ranch jug.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.26465,46.303417,1611</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PBPulpi1</name>
+			<description>Prominent overlook.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.273267,46.41625,1957</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PBRayCre</name>
+			<description>Ray Creek crossing.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.26795,46.41304999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PB-Santi</name>
+			<description>Santi ranch house.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.265667,46.303633,1585</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PB-Silos</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.596683,46.417183,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PBMcNeil</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.472667,46.442317,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PT-A</name>
+			<description>Bushbuck property perimeter.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.60955,46.41025,1248</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PT-B</name>
+			<description>Bushbuck property perimeter.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.610617,46.41009999999999,1252</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PT-C</name>
+			<description>Bushbuck property perimeter.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.61195,46.40995,1254</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PT-D</name>
+			<description>Bushbuck property perimeter.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.61095,46.40890000000001,1251</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PT-E</name>
+			<description>Bushbuck property perimeter.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.6103,46.40911700000001,1248</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PT-F</name>
+			<description>Bushbuck property perimeter.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.60915,46.4095,1244</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>PT-G</name>
+			<description>Bushbuck property perimeter.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.609367,46.409867,1243</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>RP-Auto</name>
+			<description>Old rusted-out automobile chassis.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.2656,46.400367,1821</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>RPMeado1</name>
+			<description>Open Meadow Section 31.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.2654,46.40781699999999,1880</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>RPMeado2</name>
+			<description>RP Open Meadow Section 31.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.27035,46.40355,1835</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>RPShack1</name>
+			<description>Old homestead buildings Section 31.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.26715,46.402833,1821</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>RPShack2</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.272533,46.396033,1768</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>RPWateTa</name>
+			<description>Section 30 water tank.</description>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.268517,46.41156700000001,1917</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>RPWatTa2</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.636533,46.40013299999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Temp-1</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.6464,46.399033,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Temp2</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.602967,46.335933,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>WPT001</name>
+			<TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-111.2799,46.414217,1865</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder>
+		<name>Tracks</name>
+		<Placemark>
+			<styleUrl>#multiTrack</styleUrl>
+			<gx:Track>
+				<when>2015-04-03T22:45:59.069Z</when>
+				<when>2015-06-14T17:41:01.559Z</when>
+				<when>2015-06-14T17:41:10.44Z</when>
+				<when>2016-04-04T14:39:55.019Z</when>
+				<when>2016-05-03T22:19:31.608Z</when>
+				<when>2016-05-03T22:24:02.48Z</when>
+				<when>2016-05-03T22:25:36.47Z</when>
+				<when>2016-05-03T22:27:01.5Z</when>
+				<when>2016-05-03T22:33:25.5Z</when>
+				<when>2016-05-03T22:36:00.338Z</when>
+				<when>2016-05-03T22:44:25.289Z</when>
+				<when>2016-05-03T22:47:08.819Z</when>
+				<when>2016-05-03T22:48:48.819Z</when>
+				<when>2017-11-05T16:51:31.569Z</when>
+				<when>2017-12-30T17:04:22.338Z</when>
+				<gx:coord>-111.609717 46.409717 1254</gx:coord>
+				<gx:coord>-111.609417 46.409267 1284</gx:coord>
+				<gx:coord>-111.610017 46.40965 1284</gx:coord>
+				<gx:coord>-111.609767 46.409867 1245</gx:coord>
+				<gx:coord>-111.60945 46.4103 1242</gx:coord>
+				<gx:coord>-111.609833 46.4107 1240</gx:coord>
+				<gx:coord>-111.609833 46.41175 1238</gx:coord>
+				<gx:coord>-111.60915 46.411867 1234</gx:coord>
+				<gx:coord>-111.604683 46.411917 1227</gx:coord>
+				<gx:coord>-111.60585 46.411917 1225</gx:coord>
+				<gx:coord>-111.606583 46.411917 1227</gx:coord>
+				<gx:coord>-111.608667 46.411867 1239</gx:coord>
+				<gx:coord>-111.609467 46.411867 1240</gx:coord>
+				<gx:coord>-111.609567 46.40975 1240</gx:coord>
+				<gx:coord>-111.6101 46.409967 1244</gx:coord>
+			</gx:Track>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

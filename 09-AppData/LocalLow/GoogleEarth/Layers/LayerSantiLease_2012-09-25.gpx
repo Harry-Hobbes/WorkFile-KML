@@ -1,0 +1,588 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="ExpertGPS 4.57" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd http://www.topografix.com/GPX/gpx_overlay/0/3 http://www.topografix.com/GPX/gpx_overlay/0/3/gpx_overlay.xsd http://www.topografix.com/GPX/gpx_modified/0/1 http://www.topografix.com/GPX/gpx_modified/0/1/gpx_modified.xsd http://www.topografix.com/GPX/Private/TopoGrafix/0/4 http://www.topografix.com/GPX/Private/TopoGrafix/0/4/topografix.xsd">
+<metadata>
+<bounds minlat="46.39316250" minlon="-111.61195000" maxlat="46.42540808" maxlon="-111.26263231"/>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-24T16:50:31.362Z</time>
+<active_point xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/4" lat="46.41888227" lon="-111.28210510">
+</active_point>
+</extensions>
+</metadata>
+<extensions>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<desc>Two-Track 4</desc>
+<type>Road - 4WD</type>
+<label>
+<max_scale>50000</max_scale>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+<style>italic</style>
+<text-transform>uppercase</text-transform>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>cb0017</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Road - 4WD</pattern>
+<dasharray>
+<dash mark="3.571" space="1.429"/>
+</dasharray>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2011-07-24T14:00:30Z</time>
+</extensions>
+<points>
+<pt lat="46.40033282" lon="-111.26561920"/>
+<pt lat="46.39876778" lon="-111.26729601"/>
+<pt lat="46.39777864" lon="-111.26716406"/>
+<pt lat="46.39616894" lon="-111.26912654"/>
+<pt lat="46.39479759" lon="-111.27255193"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<desc>Two-Track 3</desc>
+<type>Road - 4WD</type>
+<label>
+<max_scale>50000</max_scale>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+<style>italic</style>
+<text-transform>uppercase</text-transform>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>cb0017</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Road - 4WD</pattern>
+<dasharray>
+<dash mark="3.571" space="1.429"/>
+</dasharray>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2011-07-24T14:00:17Z</time>
+</extensions>
+<points>
+<pt lat="46.40034873" lon="-111.26562922"/>
+<pt lat="46.40283104" lon="-111.26719018"/>
+<pt lat="46.40782135" lon="-111.26541764"/>
+<pt lat="46.41073983" lon="-111.26371742"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<desc>Two-Track 2</desc>
+<type>Road - 4WD</type>
+<label>
+<max_scale>50000</max_scale>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+<style>italic</style>
+<text-transform>uppercase</text-transform>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>cb0017</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Road - 4WD</pattern>
+<dasharray>
+<dash mark="3.571" space="1.429"/>
+</dasharray>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2011-07-24T14:00:07Z</time>
+</extensions>
+<points>
+<pt lat="46.41666781" lon="-111.27609703"/>
+<pt lat="46.41792737" lon="-111.27625954"/>
+<pt lat="46.41868132" lon="-111.27709618"/>
+<pt lat="46.41929241" lon="-111.27746364"/>
+<pt lat="46.42037324" lon="-111.27710475"/>
+<pt lat="46.42123632" lon="-111.27747350"/>
+<pt lat="46.42235138" lon="-111.27784355"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<desc>Trail 2</desc>
+<type>Trail</type>
+<label>
+<max_scale>50000</max_scale>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+<style>italic</style>
+<text-transform>uppercase</text-transform>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>000000</color>
+<opacity>1.00</opacity>
+<width>0.1750</width>
+<pattern>Trail</pattern>
+<dasharray>
+<dash mark="7.143" space="2.857"/>
+</dasharray>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2011-07-24T14:00:59Z</time>
+</extensions>
+<points>
+<pt lat="46.41819220" lon="-111.28079708"/>
+<pt lat="46.41816191" lon="-111.28101211"/>
+<pt lat="46.41816128" lon="-111.28127033"/>
+<pt lat="46.41810122" lon="-111.28148521"/>
+<pt lat="46.41810080" lon="-111.28165736"/>
+<pt lat="46.41807050" lon="-111.28187239"/>
+<pt lat="46.41807008" lon="-111.28204454"/>
+<pt lat="46.41803968" lon="-111.28230260"/>
+<pt lat="46.41797972" lon="-111.28247444"/>
+<pt lat="46.41791977" lon="-111.28264628"/>
+<pt lat="46.41774086" lon="-111.28277447"/>
+<pt lat="46.41771057" lon="-111.28298950"/>
+<pt lat="46.41768059" lon="-111.28307542"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<desc>Trail 1</desc>
+<type>Trail</type>
+<label>
+<max_scale>50000</max_scale>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+<style>italic</style>
+<text-transform>uppercase</text-transform>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>000000</color>
+<opacity>1.00</opacity>
+<width>0.1750</width>
+<pattern>Trail</pattern>
+<dasharray>
+<dash mark="7.143" space="2.857"/>
+</dasharray>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2011-07-24T14:00:47Z</time>
+</extensions>
+<points>
+<pt lat="46.42123058" lon="-111.27982276"/>
+<pt lat="46.42111152" lon="-111.27982215"/>
+<pt lat="46.42096281" lon="-111.27977835"/>
+<pt lat="46.42084375" lon="-111.27977774"/>
+<pt lat="46.42066517" lon="-111.27977683"/>
+<pt lat="46.42048658" lon="-111.27977591"/>
+<pt lat="46.42033786" lon="-111.27973211"/>
+<pt lat="46.42012962" lon="-111.27968801"/>
+<pt lat="46.42001056" lon="-111.27968740"/>
+<pt lat="46.41989151" lon="-111.27968679"/>
+<pt lat="46.41974226" lon="-111.27985818"/>
+<pt lat="46.41962321" lon="-111.27985757"/>
+<pt lat="46.41944452" lon="-111.27989970"/>
+<pt lat="46.41938446" lon="-111.28011458"/>
+<pt lat="46.41920567" lon="-111.28019974"/>
+<pt lat="46.41908650" lon="-111.28024217"/>
+<pt lat="46.41890771" lon="-111.28032733"/>
+<pt lat="46.41881810" lon="-111.28045598"/>
+<pt lat="46.41863941" lon="-111.28049811"/>
+<pt lat="46.41855011" lon="-111.28049765"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<desc>Trail 4 - Major elk crossing</desc>
+<type>Trail</type>
+<label>
+<max_scale>50000</max_scale>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+<style>italic</style>
+<text-transform>uppercase</text-transform>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>000000</color>
+<opacity>1.00</opacity>
+<width>0.1750</width>
+<pattern>Trail</pattern>
+<dasharray>
+<dash mark="7.143" space="2.857"/>
+</dasharray>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-02T01:17:02Z</time>
+</extensions>
+<points>
+<pt lat="46.42283986" lon="-111.28439375"/>
+<pt lat="46.42286566" lon="-111.28357736"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<desc>Two-Track 1</desc>
+<type>Road - 4WD</type>
+<label>
+<max_scale>50000</max_scale>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+<style>italic</style>
+<text-transform>uppercase</text-transform>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>cb0017</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Road - 4WD</pattern>
+<dasharray>
+<dash mark="3.571" space="1.429"/>
+</dasharray>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2011-07-24T13:59:31Z</time>
+</extensions>
+<points>
+<pt lat="46.40008137" lon="-111.26448243"/>
+<pt lat="46.40005587" lon="-111.26263231"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<type>Border</type>
+<label>
+<label_text>87 Bushbuck</label_text>
+<max_scale>1500000</max_scale>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+<text-transform>uppercase</text-transform>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>000000</color>
+<opacity>1.00</opacity>
+<width>0.4000</width>
+<pattern>Boundary - National</pattern>
+<dasharray>
+<dash mark="12.500" space="1.875"/>
+<dash mark="4.375" space="1.875"/>
+<dash mark="4.375" space="1.875"/>
+</dasharray>
+</line>
+<fill xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>c9ea9d</color>
+<opacity>0.50</opacity>
+<pattern>Solid</pattern>
+</fill>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2010-01-01T16:54:55Z</time>
+</extensions>
+<points>
+<pt lat="46.41025000" lon="-111.60955000">
+<ele xmlns="http://www.topografix.com/GPX/1/1">1248.00</ele>
+</pt>
+<pt lat="46.41010000" lon="-111.61061667">
+<ele xmlns="http://www.topografix.com/GPX/1/1">1252.00</ele>
+</pt>
+<pt lat="46.40995000" lon="-111.61195000">
+<ele xmlns="http://www.topografix.com/GPX/1/1">1254.00</ele>
+</pt>
+<pt lat="46.40890000" lon="-111.61095000">
+<ele xmlns="http://www.topografix.com/GPX/1/1">1251.00</ele>
+</pt>
+<pt lat="46.40911667" lon="-111.61030000">
+<ele xmlns="http://www.topografix.com/GPX/1/1">1248.00</ele>
+</pt>
+<pt lat="46.40950000" lon="-111.60915000">
+<ele xmlns="http://www.topografix.com/GPX/1/1">1244.00</ele>
+</pt>
+<pt lat="46.40986667" lon="-111.60936667">
+<ele xmlns="http://www.topografix.com/GPX/1/1">1243.00</ele>
+</pt>
+<pt lat="46.41025000" lon="-111.60955000">
+<ele xmlns="http://www.topografix.com/GPX/1/1">1248.00</ele>
+</pt>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<desc>Deep gorge; no fence aroung the perimeter.</desc>
+<type>Area</type>
+<label>
+<label_text>Deep Gorge</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>800080</color>
+<opacity>1.00</opacity>
+<width>1.0000</width>
+<pattern>Solid</pattern>
+<extensions>
+<cased xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/4">true</cased>
+</extensions>
+</line>
+<fill xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>ff6820</color>
+<opacity>1.00</opacity>
+<pattern>Diagonal Cross</pattern>
+</fill>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2009-08-29T03:48:51Z</time>
+</extensions>
+<points>
+<pt lat="46.42019374" lon="-111.28573471"/>
+<pt lat="46.41999815" lon="-111.28477070"/>
+<pt lat="46.41972952" lon="-111.28422275"/>
+<pt lat="46.41947850" lon="-111.28383105"/>
+<pt lat="46.41928171" lon="-111.28334854"/>
+<pt lat="46.41923832" lon="-111.28269766"/>
+<pt lat="46.41923073" lon="-111.28212504"/>
+<pt lat="46.41913260" lon="-111.28177318"/>
+<pt lat="46.41893554" lon="-111.28139478"/>
+<pt lat="46.41875641" lon="-111.28104251"/>
+<pt lat="46.41853139" lon="-111.28105437"/>
+<pt lat="46.41845898" lon="-111.28122316"/>
+<pt lat="46.41840402" lon="-111.28161327"/>
+<pt lat="46.41850151" lon="-111.28222538"/>
+<pt lat="46.41851822" lon="-111.28274599"/>
+<pt lat="46.41856222" lon="-111.28314962"/>
+<pt lat="46.41863287" lon="-111.28369653"/>
+<pt lat="46.41872989" lon="-111.28449083"/>
+<pt lat="46.41925008" lon="-111.28520925"/>
+<pt lat="46.41957241" lon="-111.28587461"/>
+<pt lat="46.41973352" lon="-111.28622681"/>
+<pt lat="46.42019374" lon="-111.28573471"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<type>Water Line</type>
+<label>
+<point lat="46.41347826" lon="-111.27619646"/>
+<label_text>IrrigationDitch</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>0000ff</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Solid</pattern>
+<extensions>
+<cased xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/4">true</cased>
+</extensions>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:28:12Z</time>
+</extensions>
+<points>
+<pt lat="46.40970604" lon="-111.26747332"/>
+<pt lat="46.40966900" lon="-111.26791550"/>
+<pt lat="46.40984704" lon="-111.26874907"/>
+<pt lat="46.40971909" lon="-111.26958114"/>
+<pt lat="46.40977179" lon="-111.27012786"/>
+<pt lat="46.40998538" lon="-111.27114377"/>
+<pt lat="46.41030745" lon="-111.27195205"/>
+<pt lat="46.41063032" lon="-111.27242205"/>
+<pt lat="46.41102556" lon="-111.27273629"/>
+<pt lat="46.41118619" lon="-111.27330958"/>
+<pt lat="46.41156224" lon="-111.27411816"/>
+<pt lat="46.41215403" lon="-111.27503193"/>
+<pt lat="46.41267500" lon="-111.27545092"/>
+<pt lat="46.41283649" lon="-111.27565992"/>
+<pt lat="46.41303392" lon="-111.27589512"/>
+<pt lat="46.41344721" lon="-111.27618346"/>
+<pt lat="46.41382481" lon="-111.27634151"/>
+<pt lat="46.41416667" lon="-111.27639529"/>
+<pt lat="46.41445441" lon="-111.27650084"/>
+<pt lat="46.41481389" lon="-111.27671085"/>
+<pt lat="46.41524517" lon="-111.27699930"/>
+<pt lat="46.41573102" lon="-111.27705381"/>
+<pt lat="46.41610894" lon="-111.27708175"/>
+<pt lat="46.41646849" lon="-111.27726574"/>
+<pt lat="46.41682784" lon="-111.27752781"/>
+<pt lat="46.41724074" lon="-111.27797234"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<type>LeaseBorder</type>
+<label>
+<label_text>Section30Lease</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>ffad5b</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Solid</pattern>
+<extensions>
+<cased xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/4">true</cased>
+</extensions>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T00:44:26Z</time>
+</extensions>
+<points>
+<pt lat="46.42463405" lon="-111.27695955"/>
+<pt lat="46.42540808" lon="-111.27693745"/>
+<pt lat="46.42529230" lon="-111.28378253"/>
+<pt lat="46.42414887" lon="-111.28397181"/>
+<pt lat="46.42314998" lon="-111.28394060"/>
+<pt lat="46.42187198" lon="-111.28395999"/>
+<pt lat="46.42122405" lon="-111.28394361"/>
+<pt lat="46.42064639" lon="-111.28461731"/>
+<pt lat="46.42013238" lon="-111.28503107"/>
+<pt lat="46.41943431" lon="-111.28421000"/>
+<pt lat="46.41859617" lon="-111.28387795"/>
+<pt lat="46.41860517" lon="-111.28393000"/>
+<pt lat="46.41740832" lon="-111.28388475"/>
+<pt lat="46.41103620" lon="-111.28402083"/>
+<pt lat="46.41100640" lon="-111.27410615"/>
+<pt lat="46.41097504" lon="-111.26835505"/>
+<pt lat="46.41292984" lon="-111.26755791"/>
+<pt lat="46.41316416" lon="-111.26741593"/>
+<pt lat="46.41367090" lon="-111.27007282"/>
+<pt lat="46.41401952" lon="-111.27107645"/>
+<pt lat="46.41462954" lon="-111.27189924"/>
+<pt lat="46.41524074" lon="-111.27222758"/>
+<pt lat="46.41850495" lon="-111.27334992"/>
+<pt lat="46.41938464" lon="-111.27430428"/>
+<pt lat="46.42052539" lon="-111.27522094"/>
+<pt lat="46.42183745" lon="-111.27600837"/>
+<pt lat="46.42269191" lon="-111.27622090"/>
+<pt lat="46.42313219" lon="-111.27650943"/>
+<pt lat="46.42366289" lon="-111.27662924"/>
+<pt lat="46.42412114" lon="-111.27693089"/>
+<pt lat="46.42440862" lon="-111.27714057"/>
+<pt lat="46.42457958" lon="-111.27715445"/>
+<pt lat="46.42465196" lon="-111.27699865"/>
+</points>
+<points>
+<pt lat="46.41100640" lon="-111.27410615"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<type>LeaseBorder</type>
+<label>
+<label_text>Section31Lease</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>ffad5b</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Solid</pattern>
+<extensions>
+<cased xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/4">true</cased>
+</extensions>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:50:58Z</time>
+</extensions>
+<points>
+<pt lat="46.41103061" lon="-111.27410725"/>
+<pt lat="46.40580534" lon="-111.27449738"/>
+<pt lat="46.39931621" lon="-111.27464044"/>
+<pt lat="46.39637777" lon="-111.27465170"/>
+<pt lat="46.39368256" lon="-111.27456664"/>
+<pt lat="46.39368449" lon="-111.27376021"/>
+<pt lat="46.39316250" lon="-111.27376410"/>
+<pt lat="46.39420358" lon="-111.26929483"/>
+<pt lat="46.39694195" lon="-111.26438482"/>
+<pt lat="46.39727632" lon="-111.26378807"/>
+<pt lat="46.40108353" lon="-111.26364380"/>
+<pt lat="46.41072669" lon="-111.26365771"/>
+<pt lat="46.41096963" lon="-111.26367839"/>
+<pt lat="46.41104864" lon="-111.27409422"/>
+</points>
+</polyline>
+<polyline xmlns="http://www.topografix.com/GPX/gpx_overlay/0/3">
+<type>Water Line</type>
+<label>
+<label_text>WaterLine</label_text>
+<text xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<font>
+<family generic="sans-serif">
+<face>Arial</face>
+</family>
+</font>
+</text>
+</label>
+<line xmlns="http://www.topografix.com/GPX/gpx_style/0/2">
+<color>0000ff</color>
+<opacity>1.00</opacity>
+<width>0.8330</width>
+<pattern>Solid</pattern>
+<extensions>
+<cased xmlns="http://www.topografix.com/GPX/Private/TopoGrafix/0/4">true</cased>
+</extensions>
+</line>
+<extensions>
+<time xmlns="http://www.topografix.com/GPX/gpx_modified/0/1">2012-09-23T01:29:00Z</time>
+</extensions>
+<points>
+<pt lat="46.41279616" lon="-111.26663697"/>
+<pt lat="46.41267687" lon="-111.26673321"/>
+<pt lat="46.41251981" lon="-111.26707671"/>
+<pt lat="46.41234057" lon="-111.26735555"/>
+<pt lat="46.41216844" lon="-111.26777427"/>
+<pt lat="46.41196647" lon="-111.26822513"/>
+<pt lat="46.41178002" lon="-111.26840710"/>
+<pt lat="46.41156390" lon="-111.26854589"/>
+<pt lat="46.41138493" lon="-111.26870639"/>
+<pt lat="46.41120577" lon="-111.26895294"/>
+<pt lat="46.41102650" lon="-111.26924252"/>
+<pt lat="46.41072827" lon="-111.26948849"/>
+</points>
+</polyline>
+</extensions>
+</gpx>

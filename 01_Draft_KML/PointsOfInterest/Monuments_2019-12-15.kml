@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Monuments_2019-12-15.kml</name>
+	<Style id="wiki1h4">
+		<IconStyle>
+			<scale>0.6</scale>
+			<Icon>
+				<href>http://kh.google.com:80/flatfile?lf-0-icons/wiki_white.png</href>
+				<gx:w>32</gx:w>
+				<gx:h>32</gx:h>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text>$[description]</text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff000000</color>
+			<width>0</width>
+			<gx:labelVisibility>1</gx:labelVisibility>
+		</LineStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+		</PolyStyle>
+	</Style>
+	<Style id="failed00">
+	</Style>
+	<Style id="failed110">
+	</Style>
+	<StyleMap id="106957715">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#wiki1n1</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#wiki1h4</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="wiki1n1">
+		<IconStyle>
+			<scale>0.4</scale>
+			<Icon>
+				<href>http://kh.google.com:80/flatfile?lf-0-icons/wiki_white.png</href>
+				<gx:w>32</gx:w>
+				<gx:h>32</gx:h>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<scale>0</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text>$[description]</text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff000000</color>
+			<width>0</width>
+			<gx:labelVisibility>1</gx:labelVisibility>
+		</LineStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+		</PolyStyle>
+	</Style>
+	<StyleMap id="failed01">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#failed110</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#failed00</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder>
+		<name>Monuments</name>
+		<visibility>0</visibility>
+		<Placemark>
+			<name>Tannenberg Memorial</name>
+			<visibility>0</visibility>
+			<description><![CDATA[<table width="600"><tr><td width="140"><a href="http://en.wikipedia.org"><img src="http://en.wikipedia.org/images/wiki-en.png" /></a></td><td width="460"><table><tr><td colspan="3"><font face="Helvetica" size="+10">Tannenberg Memorial<br /></font><hr /></td></tr><tr><td><a href="http://www.wikipedia.org/wiki/Main_Page">Main Page</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Community_Portal">Community Portal</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Featured_content">Featured content</a></td><td><a href="http://www.wikipedia.org/wiki/Portal:Current_events">Current events</a><br /><a href="http://www.wikipedia.org/wiki/Special:Recentchanges">Recent changes</a><br /><a href="http://www.wikipedia.org/wiki/Special:Random">Random article</a></td><td><a href="http://www.wikipedia.org/wiki/Help:Contents">Help</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Contact_us">Contact Wikipedia</a><br /></td></tr></table></td></tr></table><table dir="ltr"><tr><td width="300"><font face = "Verdana"><!-- StartTextHere -->The <b>Tannenberg Memorial</b> commemorated fallen <a href="http://en.wikipedia.org/wiki/Germany">German</a> soldiers of the <a href="http://en.wikipedia.org/wiki/Battle_of_Tannenberg_%281914%29">Battle of Tannenberg</a> in 1914. This battle had been named after the medieval <a href="http://en.wikipedia.org/wiki/Battle_of_Tannenberg_%281410%29">Battle of Tannenberg (1410)</a>. The victorious German commander, <a href="http://en.wikipedia.org/wiki/Paul_von_Hindenburg">Paul von Hindenburg</a>, became a national hero, and was later elected <a href="http://en.wikipedia.org/wiki/Reichspr%C3%A4sident">Reichspräsident</a>.<br/><br/>Dedicated by Hindenburg on the 10th anniversary of the battle of Tannenberg in 1924 near <a href="http://en.wikipedia.org/wiki/Hohenstein_%28Ostpreu%C3%9Fen%29">Hohenstein (Ostpreußen)</a> (now Olsztynek, Poland), the structure, which was built by architects Johannes and Walter Krüger of Berlin and<br/>financed by donations, was completed in 1927. The octagonal layout with eight towers, each 67 ft high, was reminiscent of <a href="http://en.wikipedia.org/wiki/Frederick_II%2C_Holy_Roman_Emperor">Holy Roman Emperor Frederick II</a>'s <a href="http://en.wikipedia.org/wiki/Castel_del_Monte_%28Apulia%29">Castel del Monte</a>, and of <a href="http://en.wikipedia.org/wiki/Stonehenge">Stonehenge</a>.<br/><br/>When Reichspräsident Hindenburg died in 1934, against his last will his coffin and that of his wife, who had died in 1921, were placed there. <a href="http://en.wikipedia.org/wiki/Adolf_Hitler">Adolf Hitler</a> ordered the monument to be redesigned and renamed "Reichsehrenmal Tannenberg".<!-- EndTextHere --><br/><br/><a href="http://en.wikipedia.org/wiki/Tannenberg_Memorial">Full Article</a><br/><br/><font color=#666666>All text is available under the terms of the <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation License.</a></font></font><p><br/><br/></td><td><!-- StartImageBlock --><table><tr><td><a href="http://commons.wikimedia.org/wiki/File%3ARuinsoftannenbergdenkmalsmall.jpg?uselang=en"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Ruinsoftannenbergdenkmalsmall.jpg/180px-Ruinsoftannenbergdenkmalsmall.jpg"></a><br/>1998 photo of the foundations of the <a href="http://en.wikipedia.org/wiki/Tannenberg_Memorial">Tannenberg Memorial</a>, which later served as the burial site of Paul von Hindenburg.</td></tr></table><!-- EndImageBlock --></td></tr></table><img style="display:none" width="1" height="1" src="http://www.google.com/maps/gen_204?ct=google_earth:popup&oi=wikipedia.n.20110207.en.en/Tannenberg%20Memorial&cad=lat:53.5813888889,lon:20.2608333333,lod:17">]]></description>
+			<styleUrl>#106957715</styleUrl>
+			<Point>
+				<coordinates>20.2608333,53.5813888,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="1.2.1">
+			<name>Big Ben</name>
+			<visibility>0</visibility>
+			<address>Westminster, London SW1A 0AA, UK</address>
+			<phoneNumber>+44 20 7219 4272</phoneNumber>
+			<snippet>Westminster, London SW1A 0AA, UK</snippet>
+			<description><![CDATA[<!DOCTYPE html><html><head></head><body><script type="text/javascript">window.location.href="https://www.google.com/earth/rpc/entity?lat=51.50072919999999&lng=-0.12462540000000004&fid=0x487604c38c8cd1d9:0xb78f2474b9a45aa9&hl=en&gl=us&client=earth-client&cv=7.3.2.5776&useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)";</script></body></html>]]></description>
+			<styleUrl>#listing_A</styleUrl>
+			<ExtendedData>
+				<Data name="placepageUri">
+					<value>https://www.google.com/earth/rpc/entity?lat=51.50072919999999&amp;lng=-0.12462540000000004&amp;fid=0x487604c38c8cd1d9:0xb78f2474b9a45aa9&amp;hl=en&amp;gl=us&amp;client=earth-client&amp;cv=7.3.2.5776&amp;useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)</value>
+				</Data>
+			</ExtendedData>
+			<MultiGeometry>
+				<Point>
+					<coordinates>-0.1246254,51.5007292,0</coordinates>
+				</Point>
+				<LinearRing>
+					<coordinates>
+						-0.1273490923978444,51.49868643070161,0 -0.1273490923978444,51.50277196929837,0 -0.1219017076021556,51.50277196929837,0 -0.1219017076021556,51.49868643070161,0 -0.1273490923978444,51.49868643070161,0 
+					</coordinates>
+				</LinearRing>
+			</MultiGeometry>
+		</Placemark>
+		<Placemark>
+			<name>The Motherland Calls</name>
+			<visibility>0</visibility>
+			<description>Monument to the Battle of Stalingrad
+
+https://en.wikipedia.org/wiki/The_Motherland_Calls</description>
+			<styleUrl>#failed01</styleUrl>
+			<Point>
+				<coordinates>44.53694444444444,48.74236111111111,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="1.2.1">
+			<name>Trafalgar Square</name>
+			<visibility>0</visibility>
+			<address>Trafalgar Square, Charing Cross, London WC2N 5DN, UK</address>
+			<phoneNumber>+44 20 7983 4750</phoneNumber>
+			<snippet>Trafalgar Square, Charing Cross, London WC2N 5DN, UK</snippet>
+			<description><![CDATA[<!DOCTYPE html><html><head></head><body><script type="text/javascript">window.location.href="https://www.google.com/earth/rpc/entity?lat=51.50809004999999&lng=-0.12804354999999998&fid=0x487604ce3941eb1f:0x1a5342fdf089c627&hl=en&gl=us&client=earth-client&cv=7.3.2.5776&useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)";</script></body></html>]]></description>
+			<styleUrl>#listing_A</styleUrl>
+			<ExtendedData>
+				<Data name="placepageUri">
+					<value>https://www.google.com/earth/rpc/entity?lat=51.50809004999999&amp;lng=-0.12804354999999998&amp;fid=0x487604ce3941eb1f:0x1a5342fdf089c627&amp;hl=en&amp;gl=us&amp;client=earth-client&amp;cv=7.3.2.5776&amp;useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)</value>
+				</Data>
+			</ExtendedData>
+			<MultiGeometry>
+				<Point>
+					<coordinates>-0.128069,51.508039,0</coordinates>
+				</Point>
+				<LinearRing>
+					<coordinates>
+						-0.1294306268717627,51.50701777984617,0 -0.1294306268717627,51.50906022015382,0 -0.1267073731282373,51.50906022015382,0 -0.1267073731282373,51.50701777984617,0 -0.1294306268717627,51.50701777984617,0 
+					</coordinates>
+				</LinearRing>
+			</MultiGeometry>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

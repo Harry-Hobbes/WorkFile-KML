@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Spooner Train Trip.kml</name>
+	<Style id="sh_ylw-pushpin">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<BalloonStyle>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff00ffff</color>
+		</LineStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+		</LineStyle>
+	</Style>
+	<Style id="sn_ylw-pushpin">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<BalloonStyle>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff00ffff</color>
+		</LineStyle>
+	</Style>
+	<StyleMap id="msn_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_ylw-pushpin</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_ylw-pushpin</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="m_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="s_ylw-pushpin">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+		</LineStyle>
+	</Style>
+	<Folder>
+		<name>Spooner Train Trip</name>
+		<open>1</open>
+		<Placemark>
+			<name>Spooner Train Trip - 1</name>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<coordinates>
+					12.10169361627795,49.01194181410286,0 12.0845100566581,49.01143976690278,0 12.06649648520644,49.01187161233412,0 12.05595245961929,49.01216524632711,0 12.05056134554062,49.01235847170528,0 12.04418751334546,49.01237172452192,0 12.04088349453911,49.0112661860819,0 12.03828087642313,49.00997878265908,0 12.03366502190778,49.00620261910993,0 12.03015217877951,49.00197697436378,0 12.03032317626996,48.99966884981447,0 12.0303359517361,48.99951945375744,0 12.0321340512886,48.99711475026939,0 12.03441203724317,48.99495499567897,0 12.0367952585101,48.99196639574991,0 12.03796077886623,48.98955903753875,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark>
+			<name>Spooner Train Trip - 2</name>
+			<styleUrl>#msn_ylw-pushpin</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<coordinates>
+					12.03791922799031,48.98962929394619,0 12.03711860002001,48.99217662187745,0 12.03535340112699,48.99434277988818,0 12.03314142094377,48.99645063380672,0 12.03093982190116,48.99875386848512,0 12.03046636290127,48.99974649595498,0 12.03021375637519,49.00134760471258,0 12.03070833892445,49.00298214864194,0 12.03166657160899,49.00412773195499,0 12.03400623031816,49.00643537711048,0 12.03734615654241,49.00952111359161,0 12.03911138079346,49.01054764486503,0 12.041987537071,49.01170735775339,0 12.04438430514026,49.01224614830623,0 12.04649941525195,49.01245621045243,0 12.04939440137728,49.01241974079055,0 12.05530091962462,49.01220731582764,0 12.06220540097485,49.01201213831492,0 12.08419704971557,49.01143346123534,0 12.10153884439395,49.01173714465686,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

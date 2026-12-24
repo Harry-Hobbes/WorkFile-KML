@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Canadian Places.kml</name>
+	<visibility>0</visibility>
+	<StyleMap id="m_ylw-pushpin01">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin031</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl211</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="s_ylw-pushpin00">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl211">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="msn_flag">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_flag</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_flag</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sn_flag">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin031">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="m_ylw-pushpin00">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin00</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl00</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sh_flag">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl00">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Folder>
+		<name>Canadian Places</name>
+		<visibility>0</visibility>
+		<Placemark>
+			<name>Olinda United Cemetery</name>
+			<visibility>0</visibility>
+			<description>Olinda United Cemetery, Gosfield South Township, Essex County, Ontario</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-82.67126353639647</longitude>
+				<latitude>42.08712206933056</latitude>
+				<altitude>0</altitude>
+				<heading>-0.1579704653423207</heading>
+				<tilt>0</tilt>
+				<range>327.9350068327579</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_flag</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.67052222222223,42.08688333333333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Epworth United Church</name>
+			<visibility>0</visibility>
+			<description>Epworth United Church
+56 Division St S
+Kingsville, Ontario N9Y 1P6
+Canada
+Phone: 519-733-4154
+Fax: 519-733-6808</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-82.74002948465979</longitude>
+				<latitude>42.03537970890974</latitude>
+				<altitude>0</altitude>
+				<heading>4.748045191511653e-005</heading>
+				<tilt>11.69265163247141</tilt>
+				<range>832.2669190472939</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_flag</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.74020262379129,42.03585135393184,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Home of Mr. &amp; Mrs. Ross &amp; Marion Reive</name>
+			<visibility>0</visibility>
+			<description>The actual residence may be on to the west.</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-82.73884914278412</longitude>
+				<latitude>42.04390219990855</latitude>
+				<altitude>0</altitude>
+				<heading>0.06009560965695041</heading>
+				<tilt>0</tilt>
+				<range>350.8332636491653</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin01</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.73764335465556,42.04398466733989,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Home Site of Mr. &amp; Mrs. Lawrence &amp; Ida Reive</name>
+			<visibility>0</visibility>
+			<description>From early 1900&apos;s to 1960&apos;s.
+
+Rebuilt by new property owners.</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-82.71535814953917</longitude>
+				<latitude>42.07576780857354</latitude>
+				<altitude>0</altitude>
+				<heading>0.02729902768740147</heading>
+				<tilt>0</tilt>
+				<range>282.308774052928</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin01</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.71474121417332,42.07600412470767,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Jack Miner&apos;s Bird Sanctuary</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-82.75163694344066</longitude>
+				<latitude>42.06476730883831</latitude>
+				<altitude>0</altitude>
+				<heading>0.05154238878678765</heading>
+				<tilt>0</tilt>
+				<range>677.4242126152311</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin01</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.75106282190377,42.06597893295793,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Northridge Cemetary, Essex County, Ontario, Canada</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-82.79144687541776</longitude>
+				<latitude>42.15673543552924</latitude>
+				<altitude>0</altitude>
+				<heading>-0.02376269298501551</heading>
+				<tilt>0</tilt>
+				<range>494.5478544696323</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_flag</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.79056590036508,42.15686543405651,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Original Home of Mr. &amp; Mrs. Elton &amp; Francis Newman</name>
+			<visibility>0</visibility>
+			<description>Circa 1960-70&apos;s
+
+Since rebuilt by new property owners.</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-82.73292293963272</longitude>
+				<latitude>42.14044918562723</latitude>
+				<altitude>0</altitude>
+				<heading>0.005317222311992885</heading>
+				<tilt>0</tilt>
+				<range>291.9171007707673</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin01</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.73286117759277,42.14056276595581,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Original Location of Duchanne&apos;s Store</name>
+			<visibility>0</visibility>
+			<description>Small gas station and convenience store circa 1950-60&apos;s</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-82.73645582398481</longitude>
+				<latitude>42.0757256190205</latitude>
+				<altitude>0</altitude>
+				<heading>0.06170946722863666</heading>
+				<tilt>0</tilt>
+				<range>405.9791891350505</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin01</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.73636555346857,42.07642364280049,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Reive Family Burial Plots</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-82.74470377153551</longitude>
+				<latitude>42.03531102907195</latitude>
+				<altitude>0</altitude>
+				<heading>0.007639656011937493</heading>
+				<tilt>0</tilt>
+				<range>789.1930920760275</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin01</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.74704252667924,42.03656879946426,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>The &quot;Bush&quot;</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-82.71896986040906</longitude>
+				<latitude>42.07908397672275</latitude>
+				<altitude>0</altitude>
+				<heading>1.419930191610202</heading>
+				<tilt>0</tilt>
+				<range>2970.590066204969</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin00</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.71562973289701,42.07110181355067,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

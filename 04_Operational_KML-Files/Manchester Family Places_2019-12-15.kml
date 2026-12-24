@@ -1,0 +1,1209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Manchester Family Places.kml</name>
+	<visibility>0</visibility>
+	<Style id="s_ylw-pushpin_hl21">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl200">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="sn_ylw-pushpin20">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="m_ylw-pushpin0100">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin03100</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl2110</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="msn_ylw-pushpin100">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_ylw-pushpin20</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_ylw-pushpin100</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="s_ylw-pushpin030">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="m_ylw-pushpin1000">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin50</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl200</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sh_flag1">
+		<IconStyle>
+			<color>ff0000ff</color>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sh_ylw-pushpin100">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="msn_flag01">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_flag00</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_flag00</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="m_ylw-pushpin0010">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin030</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl210</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sh_flag0">
+		<IconStyle>
+			<color>ff000755</color>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin03">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="sn_flag00">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin0310">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl21100">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="m_ylw-pushpin002">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin03</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl21</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="s_ylw-pushpin03100">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="sn_ylw-pushpin00">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="msn_flag000">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_flag01</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_flag1</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sn_flag01">
+		<IconStyle>
+			<color>ff0000ff</color>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sh_ylw-pushpin00">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl210">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="msn_flag0">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_flag0</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_flag0</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sn_flag010">
+		<IconStyle>
+			<color>ff0000ff</color>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin50">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="msn_flag00">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_flag010</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_flag10</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="msn_ylw-pushpin00">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_ylw-pushpin00</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_ylw-pushpin00</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sh_flag10">
+		<IconStyle>
+			<color>ff0000ff</color>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sn_flag0">
+		<IconStyle>
+			<color>ff000755</color>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl2110">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="m_ylw-pushpin010">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin0310</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl21100</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sh_flag00">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/flag.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Folder>
+		<name>Manchester Family Places</name>
+		<visibility>0</visibility>
+		<Placemark>
+			<name>Apartment Buildings Managed by the Ellis Family</name>
+			<visibility>0</visibility>
+			<description>? and Olive Ellis
+Children: Jon and Janet.</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.17756874315072</longitude>
+				<latitude>42.35402427028846</latitude>
+				<altitude>0</altitude>
+				<heading>-0.0009217421492640229</heading>
+				<tilt>0</tilt>
+				<range>139.3219874935538</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.17756874315072,42.35402427028846,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Burial Place of Harry William Manchester</name>
+			<visibility>0</visibility>
+			<description>Mount Olivet Cemetery</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.02180135631471</longitude>
+				<latitude>42.42377778476228</latitude>
+				<altitude>0</altitude>
+				<heading>-2.447784031161225</heading>
+				<tilt>0</tilt>
+				<range>2910.935288311713</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_flag0</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.01942614065669,42.42234564694243,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Burial Place of Lawrence Reive Family</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<longitude>-82.74873293749512</longitude>
+				<latitude>42.03573420539607</latitude>
+				<altitude>0</altitude>
+				<heading>-1.223579419279566</heading>
+				<tilt>0</tilt>
+				<range>579.8844120730726</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_flag000</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.74732430920794,42.03645375519148,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Camp Grayling - Michigan National Guard</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-84.79607792467732</longitude>
+				<latitude>44.6542315974225</latitude>
+				<altitude>0</altitude>
+				<heading>-3.64384876301486</heading>
+				<tilt>0</tilt>
+				<range>9355.358330408322</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_ylw-pushpin100</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-84.79132596031545,44.62421517572918,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Camp Perry, Port Clinton, Ohio</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<longitude>-83.01389831438294</longitude>
+				<latitude>41.5442301749059</latitude>
+				<altitude>0</altitude>
+				<heading>-0.4085761038224111</heading>
+				<tilt>0</tilt>
+				<range>3013.677417635059</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_ylw-pushpin00</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.02234788711253,41.5478434016626,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Cottam Cemetary, Cottam, Ontario</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<longitude>-82.75628083866518</longitude>
+				<latitude>42.13584429534325</latitude>
+				<altitude>0</altitude>
+				<heading>-1.228677993647144</heading>
+				<tilt>0</tilt>
+				<range>557.8240805232493</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_flag00</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.75472926642773,42.13564039316307,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Fort Custer, Battle Creek, Michigan</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<longitude>-85.37297699344596</longitude>
+				<latitude>42.33387918848059</latitude>
+				<altitude>0</altitude>
+				<heading>-1.988483884997599</heading>
+				<tilt>0</tilt>
+				<range>43064.76636552647</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_ylw-pushpin00</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-85.29192962653023,42.33150839247539,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Green Meadow Stables</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-112.0508230700798</longitude>
+				<latitude>46.6762793021429</latitude>
+				<altitude>0</altitude>
+				<heading>0.002375019481627043</heading>
+				<tilt>0</tilt>
+				<range>1143.455090228318</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-112.0551447350725,46.67576469746206,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Home of Denise Lebert</name>
+			<visibility>0</visibility>
+			<description>9041 Fremont
+Livonia, Michigan 48150
+United States of America</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.33410913943945</longitude>
+				<latitude>42.35683508838177</latitude>
+				<altitude>0</altitude>
+				<heading>-0.2116177196060045</heading>
+				<tilt>0</tilt>
+				<range>246.6644812136345</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.33398970407232,42.35714157459957,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Home of John &amp; DeAnna Hawley</name>
+			<visibility>0</visibility>
+			<description>15223 Merriman Road
+Livonia, Michigan 48154-3569
+United States of America</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.35467370250025</longitude>
+				<latitude>42.39694346770883</latitude>
+				<altitude>0</altitude>
+				<heading>-0.000189270613688964</heading>
+				<tilt>0</tilt>
+				<range>314.9059222234172</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.35436693550679,42.39678450621616,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Home of Lisa Ann Peterson</name>
+			<visibility>0</visibility>
+			<description>42546 Schoolcraft
+Plymouth, Michigan 48170
+United States of America</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.46419738829799</longitude>
+				<latitude>42.39275250072754</latitude>
+				<altitude>0</altitude>
+				<heading>-0.0002390000645766721</heading>
+				<tilt>0</tilt>
+				<range>312.2326028498279</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.46383210138077,42.39269307450522,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Home of Maureen Bates</name>
+			<visibility>0</visibility>
+			<description>2685 Lansdowne
+Drayton Plains, Mi 48329
+United States of America</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.41784409889245</longitude>
+				<latitude>42.67689585466962</latitude>
+				<altitude>0</altitude>
+				<heading>-0.0002702864061079523</heading>
+				<tilt>0</tilt>
+				<range>289.4387532985477</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.41751791997372,42.67694502338875,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Jack Miner Woods</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<longitude>-82.74808747696456</longitude>
+				<latitude>42.06439173026715</latitude>
+				<altitude>0</altitude>
+				<heading>-0.2289721203823165</heading>
+				<tilt>0</tilt>
+				<range>862.0212305784936</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_ylw-pushpin00</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.74632680055815,42.06473057151905,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Larry Manchester Belgrade Home</name>
+			<visibility>0</visibility>
+			<description>October 1995 to 2 June 2005:
+3161 East Hollyhock Drive
+Belgrade, Montana 59714
+406-388-7074</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-111.0991977823157</longitude>
+				<latitude>45.77757848498083</latitude>
+				<altitude>0</altitude>
+				<heading>0.009218808139750028</heading>
+				<tilt>0</tilt>
+				<range>191.4972484790749</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin002</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-111.0988593811824,45.77796533908505,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Larry Manchester Home</name>
+			<visibility>0</visibility>
+			<description>87 Bushbuck Road, Townsend, Montana 59644-9677
+
+January 2006 - present
+
+Elevation:
+1244 m
+4081 feet</description>
+			<LookAt>
+				<longitude>-111.6098219451188</longitude>
+				<latitude>46.40967618917784</latitude>
+				<altitude>0</altitude>
+				<heading>-0.06475064150930837</heading>
+				<tilt>0</tilt>
+				<range>181.4566166340426</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin0010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-111.6098219451188,46.40967618917785,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Larry Manchester Rental House - Green Meadow</name>
+			<visibility>0</visibility>
+			<description>Former Residence or mailing addresses:
+2 Apr 2005 to 31 March 2006: 
+7020 Green Meadow
+Helena, Montana 59602-9382
+(406) 458-6183</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-112.0539294159282</longitude>
+				<latitude>46.68373638697642</latitude>
+				<altitude>0</altitude>
+				<heading>0.0001151628853715649</heading>
+				<tilt>0</tilt>
+				<range>1136.214757883791</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-112.0539896583469,46.68595789976584,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Larry Manchester Rented Apartment</name>
+			<visibility>0</visibility>
+			<description>Village Green Apartments
+890 Village Lane
+Pontiac, Michigan
+
+February, 1985 - Spring 1986</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.35441117308196</longitude>
+				<latitude>42.6527928816496</latitude>
+				<altitude>0</altitude>
+				<heading>-5.980943833003519e-005</heading>
+				<tilt>0</tilt>
+				<range>495.4318382521387</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.35400774471998,42.65292625114562,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Larry Manchester Rented Apartment</name>
+			<visibility>0</visibility>
+			<description>10901 Meadowglen Lane
+Apt. 87
+(Meadowglen Apartments)
+Houston, Texas
+
+September 1981 - February 1985</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-95.56905580024851</longitude>
+				<latitude>29.73184809973496</latitude>
+				<altitude>0</altitude>
+				<heading>-1.232612039721131e-010</heading>
+				<tilt>0</tilt>
+				<range>1000.000021248942</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-95.56905580024852,29.73184809973497,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Larry Manchester Rented Apartment</name>
+			<visibility>0</visibility>
+			<description>18565 Innsbrook 
+Northville, Michigan 48167
+Mid 1970&apos;s - September 1981</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.4652687528402</longitude>
+				<latitude>42.42114971976279</latitude>
+				<altitude>0</altitude>
+				<heading>-0.0001814291034864148</heading>
+				<tilt>0</tilt>
+				<range>364.6287430802667</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.4652687528402,42.42114971976279,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Larry Manchester Rented Apartment - Brace Street</name>
+			<visibility>0</visibility>
+			<description>Brace street
+Detroit, Michigan
+1972; 1973</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.22454967992249</longitude>
+				<latitude>42.36758642611759</latitude>
+				<altitude>0</altitude>
+				<heading>-0.0008129118234494935</heading>
+				<tilt>0</tilt>
+				<range>305.4177842913078</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.22417756143241,42.36762056580598,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Larry Manchester Rented Apartment - Deer Creek</name>
+			<visibility>0</visibility>
+			<description>Deer Creek Apartments
+Canton, Michigan
+
+1973-5</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.43632156556312</longitude>
+				<latitude>42.3488234187781</latitude>
+				<altitude>0</altitude>
+				<heading>0.0178628445436863</heading>
+				<tilt>0</tilt>
+				<range>417.481648341564</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.43523338166949,42.34990714303569,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Larry Manchester Woodstock Home</name>
+			<visibility>0</visibility>
+			<description>4080 Woodstock Road
+Waterford, Michigan 48054
+
+1986-1995</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.36859617124489</longitude>
+				<latitude>42.64949720366506</latitude>
+				<altitude>0</altitude>
+				<heading>0.0001335223759655254</heading>
+				<tilt>0</tilt>
+				<range>222.0557432465487</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.3684375238647,42.64952872208315,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>MacFarlane Elementary School</name>
+			<visibility>0</visibility>
+			<description>Elementary school for the Manchester children.</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.17345164466693</longitude>
+				<latitude>42.35981505678643</latitude>
+				<altitude>0</altitude>
+				<heading>0.008160645309170229</heading>
+				<tilt>0</tilt>
+				<range>729.9805817268328</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.17345164466691,42.35981505678643,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Manchester Family Home</name>
+			<visibility>0</visibility>
+			<open>1</open>
+			<description>8076 Carlin, Detroit, Michigan
+1958-1965
+Location may be off a house or two to the north.</description>
+			<LookAt>
+				<longitude>-83.17838172967365</longitude>
+				<latitude>42.35240379591657</latitude>
+				<altitude>0</altitude>
+				<heading>-0.09675918093697181</heading>
+				<tilt>0</tilt>
+				<range>173.9442510047199</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin0100</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.17820026348885,42.35246378640818,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Michigan Light Guard Armory - Michigan National Guard</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.06895192804299</longitude>
+				<latitude>42.46781275571087</latitude>
+				<altitude>0</altitude>
+				<heading>-2.480056189764356</heading>
+				<tilt>0</tilt>
+				<range>6446.475065129193</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_ylw-pushpin100</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.06037959270132,42.44679543583817,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Residence of Mr. and Mrs. Richard and Catherine Anne Henze</name>
+			<visibility>0</visibility>
+			<description>Apt 202
+40 Seacliff Drive East
+Leamington, Ontario, Canada</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-82.59526039798459</longitude>
+				<latitude>42.03231960446635</latitude>
+				<altitude>0</altitude>
+				<heading>1.349433018032615e-009</heading>
+				<tilt>0</tilt>
+				<range>1000.000004568427</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin1000</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.59526039798459,42.03231960446635,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>North Ridge Cemetary, North Ridge, Ontario</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<longitude>-82.79074557687797</longitude>
+				<latitude>42.15694154827884</latitude>
+				<altitude>0</altitude>
+				<heading>-1.251805513915245</heading>
+				<tilt>0</tilt>
+				<range>556.9072508652345</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_flag000</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.79074557687797,42.15694154827884,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Oak Railroad Switch Yard</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.22650009612188</longitude>
+				<latitude>42.37938402174747</latitude>
+				<altitude>0</altitude>
+				<heading>-2.585681841263862</heading>
+				<tilt>0</tilt>
+				<range>373.0929138133955</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_flag01</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.22592090038573,42.37866978591152,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Original Location of Apartments the Manchesters Managed</name>
+			<visibility>0</visibility>
+			<description>725 Whitmore Road, Detroit, Michigan
+At Third Avenue
+1965-1971</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.11269257067406</longitude>
+				<latitude>42.42029635816583</latitude>
+				<altitude>0</altitude>
+				<heading>-0.01132759731309314</heading>
+				<tilt>0</tilt>
+				<range>462.2501170139071</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin1000</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.11406361035839,42.41943914824541,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Original Location of David MacKenzie High School</name>
+			<visibility>0</visibility>
+			<description>Jana and Larry Manchester attended 1960s.</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.15866338525093</longitude>
+				<latitude>42.36212465099985</latitude>
+				<altitude>0</altitude>
+				<heading>-2.540026704096778</heading>
+				<tilt>0</tilt>
+				<range>316.848014828875</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_ylw-pushpin100</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.15856106727495,42.36296221196685,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Original Location of Food Fair Supermarket</name>
+			<visibility>0</visibility>
+			<description>First employment of Larry Manchester (as a stock boy), 1964.</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.17917937671123</longitude>
+				<latitude>42.3512432871368</latitude>
+				<altitude>0</altitude>
+				<heading>-0.0008126562497402924</heading>
+				<tilt>0</tilt>
+				<range>505.6229415215761</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.17686008639905,42.3515839522632,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Original Location of Truman&apos;s Candies</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.17917937671123</longitude>
+				<latitude>42.3512432871368</latitude>
+				<altitude>0</altitude>
+				<heading>-0.0008126562497402924</heading>
+				<tilt>0</tilt>
+				<range>505.6229415215761</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.17853451472674,42.35143117182816,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Original Manchester Family Detroit Home</name>
+			<visibility>0</visibility>
+			<description>Field Street
+Rental apartment 1950-1958.</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.01992708422266</longitude>
+				<latitude>42.3765758954095</latitude>
+				<altitude>0</altitude>
+				<heading>-0.009088741996603228</heading>
+				<tilt>0</tilt>
+				<range>332.7408311408771</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin1000</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.01968997450832,42.37653062459045,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Port Huron Armory - Michigan National Guard</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-82.46830358515356</longitude>
+				<latitude>42.95523729364887</latitude>
+				<altitude>0</altitude>
+				<heading>-2.072931885553208</heading>
+				<tilt>0</tilt>
+				<range>4253.311822769147</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_ylw-pushpin100</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.45270287299847,42.95262552757998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Railroad Spur Where the Kids Played</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.18176606118018</longitude>
+				<latitude>42.35316840837623</latitude>
+				<altitude>0</altitude>
+				<heading>-0.002555277598634178</heading>
+				<tilt>0</tilt>
+				<range>403.3824329391513</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.18200972296621,42.35366352119183,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Residence of Mr. &amp; Mrs. John &amp; Onnellee Edwards</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-82.74688352622474</longitude>
+				<latitude>27.81877232237343</latitude>
+				<altitude>0</altitude>
+				<heading>-0.1113992284546342</heading>
+				<tilt>0</tilt>
+				<range>297.4019498944085</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.74610772796629,27.81930244953878,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Residence of Mr. &amp; Mrs. Keith &amp; Tina Williams</name>
+			<visibility>0</visibility>
+			<description>513 Mast Drive
+Bradenton, Florida 34208
+USA</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-82.50747656902099</longitude>
+				<latitude>27.50806707571619</latitude>
+				<altitude>0</altitude>
+				<heading>-0.0002855999931705513</heading>
+				<tilt>0</tilt>
+				<range>478.2369515652247</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.50685727667953,27.50816103273793,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Residence of Mr. &amp; Mrs. Richard &amp; Catherine Anne Henze (Nee Newman)</name>
+			<visibility>0</visibility>
+			<description>300 Sherk Street
+Apt. 1001
+Leamington, Ontario N8H4N7
+Canada</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-82.60527929967095</longitude>
+				<latitude>42.03703639973384</latitude>
+				<altitude>0</altitude>
+				<heading>2.203011200115705e-010</heading>
+				<tilt>0</tilt>
+				<range>1000.000024795196</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.60527929967098,42.03703639973384,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Residence of Mr. Harry Michael Manchester</name>
+			<visibility>0</visibility>
+			<description>35200 Sims St.
+Apt. 903
+Wayne, Michigan 48184
+USA</description>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.38493318887301</longitude>
+				<latitude>42.28351165627593</latitude>
+				<altitude>0</altitude>
+				<heading>-4.991325226957117e-005</heading>
+				<tilt>0</tilt>
+				<range>285.1156333589605</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin010</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.38488193750312,42.28371416784405,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Roughmere Railroad Switch Yard</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<gx:TimeStamp><when>2017-12-30T17:44:43.952Z</when>
+</gx:TimeStamp>
+				<longitude>-83.16591567525207</longitude>
+				<latitude>42.31077129840082</latitude>
+				<altitude>0</altitude>
+				<heading>-2.544899764168755</heading>
+				<tilt>0</tilt>
+				<range>8087.814844689586</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_flag01</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-83.15206851493687,42.30718817183899,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Two Brothers - Minus Seven Sisters</name>
+			<visibility>0</visibility>
+			<LookAt>
+				<longitude>-82.96005603697398</longitude>
+				<latitude>42.35766433910126</latitude>
+				<altitude>0</altitude>
+				<heading>0.04342456200056288</heading>
+				<tilt>0</tilt>
+				<range>1098.04128723202</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin0100</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-82.95964982959059,42.35952303420385,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

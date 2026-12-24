@@ -1,0 +1,725 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Placemark Integration_2020-02-08.kml</name>
+	<Style id="failed28">
+	</Style>
+	<Style id="failed5">
+	</Style>
+	<Style id="failed34">
+	</Style>
+	<Style id="sID_GE-STND-Pushpin-Yellow">
+		<IconStyle>
+			<scale>0.8</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LabelStyle>
+			<scale>0.8</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<!DOCTYPE html>
+					<html>
+						<head>
+						<style>
+							table, th {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}, 
+							td {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}
+						</style>
+						</head>
+						<body>
+							<h2>$[name]</h2>
+							<h3>Author's Description:</h3>
+							<table style="width:100%">
+								<tr><th>Author's Date:  </th><td>$[ExtendedData_Authors-Date]</td></tr>
+								<tr><th>Location:  </th><td>$[ExtendedData_Location-Name]</td></tr>
+								<tr><th>Author's Comment:  </th><td>$[ExtendedData_Authors-Info-Comment]</td></tr>
+							</table>
+						<hr />
+						<hr />
+						<h3>Editor's Narrantive or Interpretation:</h3>
+							<table style="width:100%">
+								<tr><th>Edit Date:  </th><td>$[ExtendedData_Edit-Review-Date]</td></tr>
+								<tr><th>Source of Data:  </th><td>$[ExtendedData_Source-of-Placemark-Data]</td></tr>
+								<tr><th>Location Confidence Factor:</th><td>$[ExtendedData_Confidence-Factor]</td></tr>
+							</table>
+						<h4>Discussion:</h4> 
+						<p>$[ExtendedData_Location-Discussion]</p>
+						<h4>Additional Notes:</h4>
+						<p> $[ExtendedData_Editors-Note]</p>
+						<hr />
+						<h3>Reference:</h3><p> $[ExtendedData_Research-Reference]</p>
+						<h3>Additional Information:</h3><p> $[ExtendedData_Additional-Information]</p>
+						<hr />
+						<h3>License Information</h3><p> $[ExtendedData_Data-License-Info]</p>
+						<hr />
+						<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>
+						</body>
+					</html>]]></text>
+			<textColor>ff660000</textColor>
+			<bgColor>ff7dbeaf</bgColor>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="1069577">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#wiki1n</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#wiki1h</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="wiki1h">
+		<IconStyle>
+			<scale>0.6</scale>
+			<Icon>
+				<href>http://kh.google.com:80/flatfile?lf-0-icons/wiki_white.png</href>
+				<gx:w>32</gx:w>
+				<gx:h>32</gx:h>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text>$[description]</text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff000000</color>
+			<width>0</width>
+			<gx:labelVisibility>1</gx:labelVisibility>
+		</LineStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+		</PolyStyle>
+	</Style>
+	<Style id="failed1">
+	</Style>
+	<Style id="wiki1n">
+		<IconStyle>
+			<scale>0.4</scale>
+			<Icon>
+				<href>http://kh.google.com:80/flatfile?lf-0-icons/wiki_white.png</href>
+				<gx:w>32</gx:w>
+				<gx:h>32</gx:h>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<scale>0</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text>$[description]</text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff000000</color>
+			<width>0</width>
+			<gx:labelVisibility>1</gx:labelVisibility>
+		</LineStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+		</PolyStyle>
+	</Style>
+	<Style id="failed30">
+	</Style>
+	<StyleMap id="failed14">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#failed27</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#failed13</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="failed32">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#failed12</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#failed9</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="failed29">
+	</Style>
+	<Style id="failed10">
+	</Style>
+	<StyleMap id="failed18">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#failed1</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#failed21</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="failed21">
+	</Style>
+	<Style id="failed15">
+	</Style>
+	<Style id="failed23">
+	</Style>
+	<StyleMap id="sMap_GE-STND-Pushpin-Yellow">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_GE-STND-Pushpin-Yellow</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_GE-STND-Pushpin-Yellow_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="failed12">
+	</Style>
+	<Style id="failed13">
+	</Style>
+	<StyleMap id="failed17">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#failed28</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#failed29</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="failed7">
+	</Style>
+	<StyleMap id="failed20">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#failed</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#failed30</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="failed19">
+	</Style>
+	<StyleMap id="failed3">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#failed26</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#failed10</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="failed31">
+	</Style>
+	<Style id="failed9">
+	</Style>
+	<Style id="failed25">
+	</Style>
+	<Style id="failed6">
+	</Style>
+	<Style id="failed">
+	</Style>
+	<Style id="failed8">
+	</Style>
+	<Style id="sID_GE-STND-Pushpin-Yellow_highlight">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LabelStyle>
+			<scale>1.2</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<!DOCTYPE html>
+					<html>
+						<head>
+						<style>
+							table, th {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}, 
+							td {
+							  border: 1px solid black;
+							  border-collapse: collapse;
+							  text-align: left;
+							}
+						</style>
+						</head>
+						<body>
+							<h2>$[name]</h2>
+							<h3>Author's Description:</h3>
+							<table style="width:100%">
+								<tr><th>Author's Date:  </th><td>$[ExtendedData_Authors-Date]</td></tr>
+								<tr><th>Location:  </th><td>$[ExtendedData_Location-Name]</td></tr>
+								<tr><th>Author's Comment:  </th><td>$[ExtendedData_Authors-Info-Comment]</td></tr>
+							</table>
+						<hr />
+						<hr />
+						<h3>Editor's Narrantive or Interpretation:</h3>
+							<table style="width:100%">
+								<tr><th>Edit Date:  </th><td>$[ExtendedData_Edit-Review-Date]</td></tr>
+								<tr><th>Source of Data:  </th><td>$[ExtendedData_Source-of-Placemark-Data]</td></tr>
+								<tr><th>Location Confidence Factor:</th><td>$[ExtendedData_Confidence-Factor]</td></tr>
+							</table>
+						<h4>Discussion:</h4> 
+						<p>$[ExtendedData_Location-Discussion]</p>
+						<h4>Additional Notes:</h4>
+						<p> $[ExtendedData_Editors-Note]</p>
+						<hr />
+						<h3>Reference:</h3><p> $[ExtendedData_Research-Reference]</p>
+						<h3>Additional Information:</h3><p> $[ExtendedData_Additional-Information]</p>
+						<hr />
+						<h3>License Information</h3><p> $[ExtendedData_Data-License-Info]</p>
+						<hr />
+						<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>
+						</body>
+					</html>]]></text>
+			<textColor>ff660000</textColor>
+			<bgColor>ff7dbeaf</bgColor>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="failed4">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#failed31</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#failed24</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="failed26">
+	</Style>
+	<Style id="failed27">
+	</Style>
+	<StyleMap id="failed33">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#failed6</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#failed19</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="failed16">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#failed0</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#failed15</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="failed0">
+	</Style>
+	<Style id="failed24">
+	</Style>
+	<StyleMap id="failed2">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#failed8</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#failed23</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="failed11">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#failed25</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#failed5</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="failed22">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#failed7</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#failed34</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder>
+		<name>Placemark Integration</name>
+		<open>1</open>
+		<description>The purpose of this folder is to save temporary placemarks until they may be integrated into the file proper.</description>
+		<Folder>
+			<name>Cricketers Inn, Bagshot, UK</name>
+			<Placemark>
+				<description><![CDATA[<!DOCTYPE html><html><head></head><body><script type="text/javascript">window.location.href="https://www.google.com/earth/rpc/entity?lat=51.369231199999994&lng=-0.6885667999999999&fid=0x48767f139bb5afd7:0x6a930d94771fc692&hl=en&gl=us&client=earth-client&cv=7.3.2.5776&useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)";</script></body></html>
+
+Reference photo of Harry William Manchester (Art-1246b.jpg) November 1940.]]></description>
+				<styleUrl>#sMap_GE-STND-Pushpin-Yellow</styleUrl>
+				<ExtendedData>
+					<Data name="placepageUri">
+						<value>https://www.google.com/earth/rpc/entity?lat=51.369231199999994&amp;lng=-0.6885667999999999&amp;fid=0x48767f139bb5afd7:0x6a930d94771fc692&amp;hl=en&amp;gl=us&amp;client=earth-client&amp;cv=7.3.2.5776&amp;useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)</value>
+					</Data>
+				</ExtendedData>
+				<MultiGeometry>
+					<Point>
+						<coordinates>-0.6885667999999999,51.36923119999998,0</coordinates>
+					</Point>
+					<LinearRing>
+						<coordinates>
+							-0.6912983443101554,51.36718254176738,0 -0.6912983443101554,51.37127985823261,0 -0.6858352556898445,51.37127985823261,0 -0.6858352556898445,51.36718254176738,0 -0.6912983443101554,51.36718254176738,0 
+						</coordinates>
+					</LinearRing>
+				</MultiGeometry>
+			</Placemark>
+		</Folder>
+		<Folder>
+			<name>Summerlands, heathfield, UK</name>
+			<Placemark>
+				<description><![CDATA[<!DOCTYPE html><html><head></head><body><script type="text/javascript">window.location.href="https://www.google.com/earth/rpc/entity?lat=51.10295849999999&lng=0.35488084999999997&fid=0x48758caae01d0859:0x869b2645a957dbf6&hl=en&gl=us&client=earth-client&cv=7.3.2.5776&useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)";</script></body></html>]]></description>
+				<styleUrl>#sMap_GE-STND-Pushpin-Yellow</styleUrl>
+				<ExtendedData>
+					<Data name="placepageUri">
+						<value>https://www.google.com/earth/rpc/entity?lat=51.10295849999999&amp;lng=0.35488084999999997&amp;fid=0x48758caae01d0859:0x869b2645a957dbf6&amp;hl=en&amp;gl=us&amp;client=earth-client&amp;cv=7.3.2.5776&amp;useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)</value>
+					</Data>
+				</ExtendedData>
+				<Point>
+					<coordinates>-0.09542669999999999,51.0108928,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<description><![CDATA[<!DOCTYPE html><html><head></head><body><script type="text/javascript">window.location.href="https://www.google.com/earth/rpc/entity?lat=51.10295849999999&lng=0.35488084999999997&fid=0x47ded772f58c5c99:0x890d93883b4c3997&hl=en&gl=us&client=earth-client&cv=7.3.2.5776&useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)";</script></body></html>]]></description>
+				<styleUrl>#sMap_CUST-Polygon-Area-Orange</styleUrl>
+				<ExtendedData>
+					<Data name="placepageUri">
+						<value>https://www.google.com/earth/rpc/entity?lat=51.10295849999999&amp;lng=0.35488084999999997&amp;fid=0x47ded772f58c5c99:0x890d93883b4c3997&amp;hl=en&amp;gl=us&amp;client=earth-client&amp;cv=7.3.2.5776&amp;useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)</value>
+					</Data>
+				</ExtendedData>
+				<Point>
+					<coordinates>0.8051883999999999,51.1950242,0</coordinates>
+				</Point>
+			</Placemark>
+		</Folder>
+		<Folder>
+			<name>Heathfield, UK</name>
+			<Placemark>
+				<description><![CDATA[<!DOCTYPE html><html><head></head><body><script type="text/javascript">window.location.href="https://www.google.com/earth/rpc/entity?lat=50.9670548&lng=0.24956959999999997&fid=0x47df690bb82d0f51:0xdc3e3f615edc980&hl=en&gl=us&client=earth-client&cv=7.3.2.5776&useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)";</script></body></html>]]></description>
+				<styleUrl>#sMap_CUST-Polygon-Area-Orange</styleUrl>
+				<ExtendedData>
+					<Data name="placepageUri">
+						<value>https://www.google.com/earth/rpc/entity?lat=50.9670548&amp;lng=0.24956959999999997&amp;fid=0x47df690bb82d0f51:0xdc3e3f615edc980&amp;hl=en&amp;gl=us&amp;client=earth-client&amp;cv=7.3.2.5776&amp;useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)</value>
+					</Data>
+				</ExtendedData>
+				<MultiGeometry>
+					<Point>
+						<coordinates>0.2564428,50.96674009999999,0</coordinates>
+					</Point>
+					<LinearRing>
+						<coordinates>
+							0.2343990496729974,50.95020728725474,0 0.2343990496729974,50.98327291274525,0 0.2784865503270025,50.98327291274525,0 0.2784865503270025,50.95020728725474,0 0.2343990496729974,50.95020728725474,0 
+						</coordinates>
+					</LinearRing>
+				</MultiGeometry>
+			</Placemark>
+		</Folder>
+		<Folder>
+			<name>Preston Road, Brighton, UK</name>
+			<Placemark>
+				<description><![CDATA[<!DOCTYPE html><html><head></head><body><script type="text/javascript">window.location.href="https://www.google.com/earth/rpc/entity?lat=50.838488899999994&lng=-0.1472018&fid=0x4875857b8f4b7ff3:0xeb9814322ff246ed&hl=en&gl=us&client=earth-client&cv=7.3.2.5776&useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)";</script></body></html>]]></description>
+				<styleUrl>#sMap_CUST-Polygon-Area-Orange</styleUrl>
+				<ExtendedData>
+					<Data name="placepageUri">
+						<value>https://www.google.com/earth/rpc/entity?lat=50.838488899999994&amp;lng=-0.1472018&amp;fid=0x4875857b8f4b7ff3:0xeb9814322ff246ed&amp;hl=en&amp;gl=us&amp;client=earth-client&amp;cv=7.3.2.5776&amp;useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)</value>
+					</Data>
+				</ExtendedData>
+				<MultiGeometry>
+					<Point>
+						<coordinates>-0.1472018,50.83848889999999,0</coordinates>
+					</Point>
+					<LinearRing>
+						<coordinates>
+							-0.1499648835556951,50.83641658733323,0 -0.1499648835556951,50.84056121266677,0 -0.1444387164443049,50.84056121266677,0 -0.1444387164443049,50.83641658733323,0 -0.1499648835556951,50.83641658733323,0 
+						</coordinates>
+					</LinearRing>
+				</MultiGeometry>
+			</Placemark>
+		</Folder>
+		<Folder>
+			<name>Park Street, Dumbarton, UK</name>
+			<Placemark>
+				<description><![CDATA[<!DOCTYPE html><html><head></head><body><script type="text/javascript">window.location.href="https://www.google.com/earth/rpc/entity?lat=55.943453299999994&lng=-4.556982999999999&fid=0x4888529e67312455:0x4dca7fe19deedd0f&hl=en&gl=us&client=earth-client&cv=7.3.2.5776&useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)";</script></body></html>]]></description>
+				<styleUrl>#sMap_CUST-Polygon-Area-Orange</styleUrl>
+				<ExtendedData>
+					<Data name="placepageUri">
+						<value>https://www.google.com/earth/rpc/entity?lat=55.943453299999994&amp;lng=-4.556982999999999&amp;fid=0x4888529e67312455:0x4dca7fe19deedd0f&amp;hl=en&amp;gl=us&amp;client=earth-client&amp;cv=7.3.2.5776&amp;useragent=GoogleEarth/7.3.2.5776(Windows;Microsoft Windows (6.2.9200.0);en;kml:2.2;client:Pro;type:default)</value>
+					</Data>
+				</ExtendedData>
+				<MultiGeometry>
+					<Point>
+						<coordinates>-4.556983,55.94345329999998,0</coordinates>
+					</Point>
+					<LinearRing>
+						<coordinates>
+							-4.559433257228064,55.94161560707894,0 -4.559433257228064,55.94529099292105,0 -4.554532742771936,55.94529099292105,0 -4.554532742771936,55.94161560707894,0 -4.559433257228064,55.94161560707894,0 
+						</coordinates>
+					</LinearRing>
+				</MultiGeometry>
+			</Placemark>
+		</Folder>
+		<Folder>
+			<name>German POW Camps</name>
+			<Placemark>
+				<name>Oflag IV-A</name>
+				<description><![CDATA[<a href="https://en.wikipedia.org/wiki/Oflag_IV-A">https://en.wikipedia.org/wiki/Oflag_IV-A</a>
+
+Oflag IV-A
+
+Oflag IV-A was a World War II German POW camp for officers located in the 15th-century Burg Hohnstein, in Hohnstein, Saxony.
+
+The castle was first used as a camp in 1933–34, named KZ Hohnstein.[1] As a Schutzhaftlager ("protective custody camp"),[2] it held political prisoners, mostly members of the Communist Party, who were forced to work in a nearby quarry.[1]
+
+The camp was reopened on 1 October 1939 to house Polish generals and their staffs captured during the German September 1939 offensive. On 15 May 1940 most of them were transferred to Oflag IV-B Koenigstein.
+
+By September 1940 the prisoners at the camp were mainly French, with 100 officers up the rank of colonel, and 28 generals. There were also seven Dutch and 27 Polish generals, with orderlies.[3] By the end of October 1940 all these prisoners had been transferred to other camps, and the castle was then used to accommodate evacuee children from Hamburg and Berlin.[4]
+
+German records indicate the camp was in existence until April 1945.[5]
+
+Post-war it housed refugees and displaced persons until 1948.[2]]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>14.10923,50.97966,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Königstein Fortress</name>
+				<description><![CDATA[<table width="600"><tr><td width="140"><a href="http://en.wikipedia.org"><img src="http://en.wikipedia.org/images/wiki-en.png" /></a></td><td width="460"><table><tr><td colspan="3"><font face="Helvetica" size="+10">Königstein Fortress<br /></font><hr /></td></tr><tr><td><a href="http://www.wikipedia.org/wiki/Main_Page">Main Page</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Community_Portal">Community Portal</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Featured_content">Featured content</a></td><td><a href="http://www.wikipedia.org/wiki/Portal:Current_events">Current events</a><br /><a href="http://www.wikipedia.org/wiki/Special:Recentchanges">Recent changes</a><br /><a href="http://www.wikipedia.org/wiki/Special:Random">Random article</a></td><td><a href="http://www.wikipedia.org/wiki/Help:Contents">Help</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Contact_us">Contact Wikipedia</a><br /></td></tr></table></td></tr></table><table dir="ltr"><tr><td width="300"><font face = "Verdana"><!-- StartTextHere --><b>Königstein Fortress</b> (<a href="http://en.wikipedia.org/wiki/German_language">German</a>: Festung Königstein), the "<a href="http://en.wikipedia.org/wiki/Saxony">Saxon</a> <a href="http://en.wikipedia.org/wiki/Bastille">Bastille</a>", is a famous historic mountaintop <a href="http://en.wikipedia.org/wiki/fortress">fortress</a> near <a href="http://en.wikipedia.org/wiki/Dresden">Dresden</a>, in <a href="http://en.wikipedia.org/wiki/Saxon_Switzerland">Saxon Switzerland</a>, <a href="http://en.wikipedia.org/wiki/Germany">Germany</a>, near the town of <a href="http://en.wikipedia.org/wiki/K%C3%B6nigstein%2C_Saxony">Königstein</a>. The fortress, which for centuries was used as a state <a href="http://en.wikipedia.org/wiki/prison">prison</a> and which is still intact, is one of <a href="http://en.wikipedia.org/wiki/Saxony">Saxony</a>'s foremost <a href="http://en.wikipedia.org/wiki/tourism">tourist</a> attractions, with 700,000 visitors per year.<br/><br/>The first reference to a <a href="http://en.wikipedia.org/wiki/castle">castle</a> at Königstein is from 1241. At that time the region was split between the <a href="http://en.wikipedia.org/wiki/monarchy">Kingdom</a> of <a href="http://en.wikipedia.org/wiki/Bohemia">Bohemia</a> and the <a href="http://en.wikipedia.org/wiki/Bishopric_of_Meissen">Bishopric of Meissen</a>. To delimit the boundary running between the two states, <a href="http://en.wikipedia.org/wiki/Wenceslaus_I%2C_King_of_Bohemia">King Wenceslaus I</a> established the castle which controlled the <a href="http://en.wikipedia.org/wiki/Elbe">Elbe</a> valley above <a href="http://en.wikipedia.org/wiki/Pirna">Pirna</a>.<br/><br/>A castle since the mid-13th century situated on a prominent isolated rock in the "<a href="http://en.wikipedia.org/wiki/Saxon_Switzerland">Saxon Switzerland</a>" region, it originally belonged to the Kings of <a href="http://en.wikipedia.org/wiki/Bohemia">Bohemia</a>, passing in 1408 to the Dukes of <a href="http://en.wikipedia.org/wiki/Saxony">Saxony</a>. Between 1516 and 1524, it included a <a href="http://en.wikipedia.org/wiki/monastery">monastery</a> (belonging to the <a href="http://en.wikipedia.org/wiki/Celestines">Celestines</a>), but it always remained a stronghold and a fortress with its own <a href="http://en.wikipedia.org/wiki/garrison">garrison</a>; the <a href="http://en.wikipedia.org/wiki/fortifications">fortifications</a> were always updated and enlarged to meet the latest requirements of arms technology.<br/><br/>Because Königstein Fortress was regarded as unconquerable, the Saxon monarchs retreated to it from <a href="http://en.wikipedia.org/wiki/Wittenberg">Wittenberg</a> and later <a href="http://en.wikipedia.org/wiki/Dresden">Dresden</a> during times of crisis and also deposited the state treasure and many works of art from the famous <a href="http://en.wikipedia.org/wiki/Zwinger">Zwinger</a> here; it was also used as a country retreat due to its lovely surroundings. The Königstein also became the state prison until 1922 for the most important prisoners, such as the following (dates in brackets are dates of imprisonment):<br/><br/><ul><li>the <a href="http://en.wikipedia.org/wiki/Crypto-Calvinism">Crypto-Calvinists</a>, including <a href="http://en.wikipedia.org/wiki/Caspar_Peucer">Caspar Peucer</a> (1574-86) and <a href="http://en.wikipedia.org/wiki/Nikolaus_Krell">Nikolaus Krell</a> (1591–1601), chancellor of the <a href="http://en.wikipedia.org/wiki/Electorate_of_Saxony">Electorate of Saxony</a></li><br/><li>Count <a href="http://en.wikipedia.org/wiki/Wolf_Dietrich_von_Beichlingen">Wolf Dietrich von Beichlingen</a> (1703–1709), great chancellor and senior court-marshal of the Electorate of Saxony</li><br/><li><a href="http://en.wikipedia.org/wiki/Franz_Conrad_Romanus">Franz Conrad Romanus</a> (1705–1746), <i><a href="http://en.wikipedia.org/wiki/B%C3%BCrgermeister">Bürgermeister</a></i> of <a href="http://en.wikipedia.org/wiki/Leipzig">Leipzig</a></li><br/><li><a href="http://en.wikipedia.org/wiki/Johann_Friedrich_B%C3%B6ttger">Johann Friedrich Böttger</a> (1706–1707), co-discoverer with <a href="http://en.wikipedia.org/wiki/Tschirnhaus">Tschirnhaus</a> of European porcelain</li><br/><li><a href="http://en.wikipedia.org/wiki/Johann_Reinhold_von_Patkul">Johann Reinhold von Patkul</a> (1706–1707), <a href="http://en.wikipedia.org/wiki/Livonia">Livonian</a> statesman</li><br/><li>Count <a href="http://en.wikipedia.org/wiki/Karl_Heinrich_von_Hoym">Karl Heinrich von Hoym</a> (1734–1736), cabinet minister of the Electorate of Saxony; committed suicide in his cell</li><br/><li><a href="http://en.wikipedia.org/wiki/Mikhail_Bakunin">Mikhail Bakunin</a> (1849–1850), <a href="http://en.wikipedia.org/wiki/Russia">Russian</a> <a href="http://en.wikipedia.org/wiki/anarchist">anarchist</a> and revolutionary</li><br/><li><a href="http://en.wikipedia.org/wiki/August_Bebel">August Bebel</a> (1872–1874), German politician, president of the <a href="http://en.wikipedia.org/wiki/SPD">SPD</a>, founder of German <a href="http://en.wikipedia.org/wiki/social_democracy">social democracy</a></li><br/><li><a href="http://en.wikipedia.org/wiki/Thomas_Theodor_Heine">Thomas Theodor Heine</a> (1899), caricaturist and artist</li><br/><li><!-- EndTextHere --><br/><br/><a href="http://en.wikipedia.org/wiki/K%C3%B6nigstein_Fortress">Full Article</a><br/><br/><font color=#666666>All text is available under the terms of the <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation License.</a></font></font><p><br/><br/></td><td><!-- StartImageBlock --><table><tr><td><a href="http://commons.wikimedia.org/wiki/File%3AFestung%20Koenigstein.jpg?uselang=en"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Festung_Koenigstein.jpg/250px-Festung_Koenigstein.jpg"></a><br/>View from the river Elbe to the fortress</td></tr><tr><td><a href="http://commons.wikimedia.org/wiki/File%3ASunset%20in%20Saxon%20Switzerland.jpg?uselang=en"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Sunset_in_Saxon_Switzerland.jpg/250px-Sunset_in_Saxon_Switzerland.jpg"></a><br/>View from the viewpoint on the top of the <a href="http://en.wikipedia.org/wiki/Papststein">Papststein</a>. The three large mountains are <a href="http://en.wikipedia.org/wiki/%3Aen%3AGohrisch_%28mountain%29">Gohrisch</a> (left), the Königstein Fortress (in exact centre) and the <a href="http://en.wikipedia.org/wiki/Lilienstein">Lilienstein</a> (right). The village has the name <a href="http://en.wikipedia.org/wiki/%3Aen%3AGohrisch">Kurort Gohrisch</a>.</td></tr><tr><td><a href="http://commons.wikimedia.org/wiki/File%3AS-Bahn%20Dresden%20Koenigstein.jpg?uselang=en"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/S-Bahn_Dresden_Koenigstein.jpg/180px-S-Bahn_Dresden_Koenigstein.jpg"></a><br/>View from Königstein Fortress, looking down onto the Elbe and the town of <a href="http://en.wikipedia.org/wiki/K%C3%B6nigstein%2C_Saxony">Königstein</a></td></tr></table><!-- EndImageBlock --></td></tr></table><img style="display:none" width="1" height="1" src="http://www.google.com/maps/gen_204?ct=google_earth:popup&oi=wikipedia.n.20110207.en.en/K%C3%B6nigstein%20Fortress&cad=lat:50.9188888889,lon:14.0566666667,lod:16">]]></description>
+				<styleUrl>#1069577</styleUrl>
+				<Point>
+					<coordinates>14.0566666,50.9188888,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Oflag IV-B Königstein</name>
+				<description><![CDATA[<a href="https://en.wikipedia.org/wiki/Oflag_IV-B_K%C3%B6nigstein">https://en.wikipedia.org/wiki/Oflag_IV-B_Königstein</a>
+
+Oflag IV-B Koenigstein was a Nazi POW camp for Allied officers during World War II. It was located in Festung Königstein ("Königstein Fortress") near the town of Königstein in Saxony.
+
+Camp history
+
+After the Invasion of Poland of 1939, most high-ranking Polish officers were imprisoned there. The staff officers were imprisoned in the casemates and the generals in one of the forts. The lower-ranking officers were incarcerated in the lower levels of the fortress. Despite harsh conditions in the living chambers, the officers were granted relative freedom and had a part of the fortress gardens at their disposal. Apart from Antoni Szylling and Tadeusz Piskor, who were imprisoned in Murnau, all Polish army commanders taken by the Germans in 1939 were held there. After the Fall of France in 1940, most Polish officers were transferred to either Oflag VIIA Murnau or Oflag VIII E Johannisbrunn, and French officers were imprisoned in the castle.
+
+After being freed in 1941, an orderly to a French admiral wrote that life there was boring but "not particularly onerous", with "adequate by European prison standards" sanitation, inadequate but regular rations, and cigarettes for purchase. The prisoners quickly found German bugs in their rooms, and discovered that an "English general" imprisoned with them was a German agent. The orderly estimated that 20% of the 120 French general officers favored cooperation with Germany (with many freed to join the Vichy government), 30% favored the Allies, and 50% were neutral.[1]
+
+An execution order of all French general was written by the SS general Kaltenbrunner. Only one execution was to be carried out (General Mesny, shot in the back during a walk outside the fortress).
+
+The camp was surrendered to the French General Condé on May 8, the blue, white and red flag floating for a while. A few Russians reached the fortress on May 9, 1945. The Russians stayed only long enough to remove anything of value, and loading up the German guards, they returned to their HQ leaving the French Generals alone. A short while afterwards, a French light aircraft landed and the pilot informed them that he had come to collect General Saint Ceran of the French Air Force. The remaining inmates asked that he inform the Americans of their plight which he did, and despite Koenigstein being in the Russian zone, a decision was taken to swiftly remove the French generals from the castle on May 11. They were flown back to Paris on May 12, many of them free for the first time in five years.[2]]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>14.05667,50.91889,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Oflag IV-C</name>
+				<description><![CDATA[<table width="600"><tr><td width="140"><a href="http://en.wikipedia.org"><img src="http://en.wikipedia.org/images/wiki-en.png" /></a></td><td width="460"><table><tr><td colspan="3"><font face="Helvetica" size="+10">Oflag IV-C<br /></font><hr /></td></tr><tr><td><a href="http://www.wikipedia.org/wiki/Main_Page">Main Page</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Community_Portal">Community Portal</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Featured_content">Featured content</a></td><td><a href="http://www.wikipedia.org/wiki/Portal:Current_events">Current events</a><br /><a href="http://www.wikipedia.org/wiki/Special:Recentchanges">Recent changes</a><br /><a href="http://www.wikipedia.org/wiki/Special:Random">Random article</a></td><td><a href="http://www.wikipedia.org/wiki/Help:Contents">Help</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Contact_us">Contact Wikipedia</a><br /></td></tr></table></td></tr></table><table dir="ltr"><tr><td width="300"><font face = "Verdana"><!-- StartTextHere --><b>Oflag IV-C</b>, often referred to as <b>Colditz Castle</b> because of its location, was one of the most famous <a href="http://en.wikipedia.org/wiki/German_Army">German Army</a> <a href="http://en.wikipedia.org/wiki/prisoner-of-war_camp">prisoner-of-war camps</a> for <a href="http://en.wikipedia.org/wiki/Officer_%28armed_forces%29">officer</a>s in <a href="http://en.wikipedia.org/wiki/World_War_II">World War II</a>; <i>Oflag</i> is a shortening of <i>Offizierslager</i>, meaning "officers camp". It was located in <a href="http://en.wikipedia.org/wiki/Colditz_Castle">Colditz Castle</a> situated on a cliff overlooking the town of <a href="http://en.wikipedia.org/wiki/Colditz">Colditz</a> in <a href="http://en.wikipedia.org/wiki/Saxony">Saxony</a>.<!-- EndTextHere --><br/><br/><a href="http://en.wikipedia.org/wiki/Oflag_IV-C">Full Article</a><br/><br/><font color=#666666>All text is available under the terms of the <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation License.</a></font></font><p><br/><br/></td><td><!-- StartImageBlock --><table><tr><td><a href="http://commons.wikimedia.org/wiki/File%3AColditz%20Castle1.jpg?uselang=en"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Colditz_Castle1.jpg/300px-Colditz_Castle1.jpg"></a><br/>'''Colditz Castle'''</td></tr><tr><td><a href="http://commons.wikimedia.org/wiki/File%3AFran%C3%A7ais.JPG?uselang=en"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Fran%C3%A7ais.JPG/350px-Fran%C3%A7ais.JPG"></a><br/>Some of the French officers held at Colditz</td></tr><tr><td><a href="http://commons.wikimedia.org/wiki/File%3APicOf%204C%20Prominente.jpg?uselang=en"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/PicOf_4C_Prominente.jpg/350px-PicOf_4C_Prominente.jpg"></a><br/>Members of the Prominente, under a U.S. guard, outside the <a href="http://en.wikipedia.org/wiki/Hungerberg">Hungerberg</a> Hotel on May 5, 1945, shortly after their release. L to R: <a href="http://en.wikipedia.org/wiki/John_Alexander_Elphinstone%2C_17th_Lord_Elphinstone">John Alexander Elphinstone</a>, <a href="http://en.wikipedia.org/wiki/Max_de_Hamel">Max de Hamel</a>, <a href="http://en.wikipedia.org/wiki/Michael_Alexander_%28soldier%29">Michael Alexander</a>, unknown, <a href="http://en.wikipedia.org/wiki/George_Lascelles%2C_7th_Earl_of_Harewood">George Lascelles</a>, and <a href="http://en.wikipedia.org/wiki/John_Winant_Jr.">John Winant Jr.</a>.</td></tr></table><!-- EndImageBlock --></td></tr></table><img style="display:none" width="1" height="1" src="http://www.google.com/maps/gen_204?ct=google_earth:popup&oi=wikipedia.n.20110207.en.en/Oflag%20IV-C&cad=lat:51.1307833333,lon:12.8074833333,lod:15">]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>12.8074833,51.13078329999999,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Colditz Castle</name>
+				<description><![CDATA[<table width="600"><tr><td width="140"><a href="http://en.wikipedia.org"><img src="http://en.wikipedia.org/images/wiki-en.png" /></a></td><td width="460"><table><tr><td colspan="3"><font face="Helvetica" size="+10">Colditz Castle<br /></font><hr /></td></tr><tr><td><a href="http://www.wikipedia.org/wiki/Main_Page">Main Page</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Community_Portal">Community Portal</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Featured_content">Featured content</a></td><td><a href="http://www.wikipedia.org/wiki/Portal:Current_events">Current events</a><br /><a href="http://www.wikipedia.org/wiki/Special:Recentchanges">Recent changes</a><br /><a href="http://www.wikipedia.org/wiki/Special:Random">Random article</a></td><td><a href="http://www.wikipedia.org/wiki/Help:Contents">Help</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Contact_us">Contact Wikipedia</a><br /></td></tr></table></td></tr></table><table dir="ltr"><tr><td width="300"><font face = "Verdana"><!-- StartTextHere --><b>Colditz Castle</b> is a <a href="http://en.wikipedia.org/wiki/castle">castle</a> in the town of <a href="http://en.wikipedia.org/wiki/Colditz">Colditz</a> near <a href="http://en.wikipedia.org/wiki/Leipzig">Leipzig</a>, <a href="http://en.wikipedia.org/wiki/Dresden">Dresden</a>, and <a href="http://en.wikipedia.org/wiki/Chemnitz">Chemnitz</a> in the <a href="http://en.wikipedia.org/wiki/States_of_Germany">state</a> of <a href="http://en.wikipedia.org/wiki/Free_State_of_Saxony">Saxony</a> in <a href="http://en.wikipedia.org/wiki/Germany">Germany</a>. Used as a <a href="http://en.wikipedia.org/wiki/workhouse">workhouse</a> for the indigent and a <a href="http://en.wikipedia.org/wiki/mental_institution">mental institution</a> for over 100 years, it became notorious during <a href="http://en.wikipedia.org/wiki/World_War_II">World War II</a> as <a href="http://en.wikipedia.org/wiki/Oflag_IV-C">Oflag IV-C</a>, a <a href="http://en.wikipedia.org/wiki/prisoner-of-war_camp">prisoner-of-war camp</a> for "incorrigible" <a href="http://en.wikipedia.org/wiki/Allies_of_World_War_II">Allied</a> officers who had repeatedly escaped from other camps. Oflag is a <a href="http://en.wikipedia.org/wiki/portmanteau">portmanteau</a> of the German words <i>Offizier</i> (officer) and <i>Lager</i> (camp).<!-- EndTextHere --><br/><br/><a href="http://en.wikipedia.org/wiki/Colditz_Castle">Full Article</a><br/><br/><font color=#666666>All text is available under the terms of the <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation License.</a></font></font><p><br/><br/></td><td><!-- StartImageBlock --><table><tr><td><a href="http://commons.wikimedia.org/wiki/File%3APicOf%204C%20Colditz.jpg?uselang=en"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/1/11/PicOf_4C_Colditz.jpg/340px-PicOf_4C_Colditz.jpg"></a><br/>Colditz Castle in April 1945; photo taken by a <a href="http://en.wikipedia.org/wiki/United_States_Army">U.S. Army</a> soldier</td></tr><tr><td><a href="http://commons.wikimedia.org/wiki/File%3ADetail%20of%20Colditz%20Castle.jpg?uselang=en"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Detail_of_Colditz_Castle.jpg/250px-Detail_of_Colditz_Castle.jpg"></a><br/>The Colditz coat of arms over the gate to the outer courtyard</td></tr><tr><td><a href="http://commons.wikimedia.org/wiki/File%3AEntrance%20of%20Colditz%20Castle%20chapel.jpg?uselang=en"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Entrance_of_Colditz_Castle_chapel.jpg/250px-Entrance_of_Colditz_Castle_chapel.jpg"></a><br/>The <a href="http://en.wikipedia.org/wiki/Mannerism">mannerist</a> portal (<a href="http://en.wikipedia.org/wiki/Tuff%23Rhyolite_tuffs">rhyolitic tuff</a>) of the church house carved by Andreas Walther II in 1584.</td></tr></table><!-- EndImageBlock --></td></tr></table><img style="display:none" width="1" height="1" src="http://www.google.com/maps/gen_204?ct=google_earth:popup&oi=wikipedia.n.20110207.en.en/Colditz%20Castle&cad=lat:51.1307833333,lon:12.8074833333,lod:14">]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>12.8074833,51.13078329999999,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Oflag IV-C</name>
+				<description><![CDATA[<a href="https://en.wikipedia.org/wiki/Oflag_IV-C">https://en.wikipedia.org/wiki/Oflag_IV-C</a>
+
+Oflag IV-C, often referred to by its location at Colditz Castle, overlooking Colditz, Saxony, was one of the most noted German Army prisoner-of-war camps for captured enemy officers during World War II; Oflag is a shortening of Offizierslager, meaning "officers camp".]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>12.80748,51.13078,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Oflag IV-D</name>
+				<description><![CDATA[<table width="600"><tr><td width="140"><a href="http://en.wikipedia.org"><img src="http://en.wikipedia.org/images/wiki-en.png" /></a></td><td width="460"><table><tr><td colspan="3"><font face="Helvetica" size="+10">Oflag IV-D<br /></font><hr /></td></tr><tr><td><a href="http://www.wikipedia.org/wiki/Main_Page">Main Page</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Community_Portal">Community Portal</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Featured_content">Featured content</a></td><td><a href="http://www.wikipedia.org/wiki/Portal:Current_events">Current events</a><br /><a href="http://www.wikipedia.org/wiki/Special:Recentchanges">Recent changes</a><br /><a href="http://www.wikipedia.org/wiki/Special:Random">Random article</a></td><td><a href="http://www.wikipedia.org/wiki/Help:Contents">Help</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Contact_us">Contact Wikipedia</a><br /></td></tr></table></td></tr></table><table dir="ltr"><tr><td width="450"><font face = "Verdana"><!-- StartTextHere --><b>Oflag IV-D Elsterhorst</b> was a <a href="http://en.wikipedia.org/wiki/World_War_II">World War II</a> <a href="http://en.wikipedia.org/wiki/German_Army">German Army</a> <a href="http://en.wikipedia.org/wiki/Prisoner-of-war_camp">Prisoner-of-war camp</a> for <a href="http://en.wikipedia.org/wiki/Allies_of_World_War_II">Allied</a> <a href="http://en.wikipedia.org/wiki/Officer_%28armed_forces%29">officer</a>s located near <a href="http://en.wikipedia.org/wiki/Hoyerswerda">Hoyerswerda</a> in <a href="http://en.wikipedia.org/wiki/Free_State_of_Saxony">Saxony</a>, 44 km north-east of <a href="http://en.wikipedia.org/wiki/Dresden">Dresden</a>.<!-- EndTextHere --><br/><br/><a href="http://en.wikipedia.org/wiki/Oflag_IV-D">Full Article</a><br/><br/><font color=#666666>All text is available under the terms of the <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation License.</a></font></font><p><br/><br/></td><td><!-- StartImageBlock --><table></table><!-- EndImageBlock --></td></tr></table><img style="display:none" width="1" height="1" src="http://www.google.com/maps/gen_204?ct=google_earth:popup&oi=wikipedia.n.20110207.en.en/Oflag%20IV-D&cad=lat:51.4514444444,lon:14.1944166667,lod:17">]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>14.1944166,51.45144439999999,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Oflag IV-D</name>
+				<description><![CDATA[<a href="https://en.wikipedia.org/wiki/Oflag_IV-D">https://en.wikipedia.org/wiki/Oflag_IV-D</a>
+
+Oflag IV-D Elsterhorst was a World War II German Army Prisoner-of-war camp for Allied officers located near Hoyerswerda, then part of Lower Silesia, 44 km north-east of Dresden.
+
+Timeline
+June 1940: part of Stalag IV-A was separated ou and made into an Oflag for Belgian. British, and French officers taken prisoner during the Battle of France. Also a separate part of the camp was set aside as a hospital for prisoners Reserve Lazarett 742.
+September 1943: many British Commonwealth officers from the North Africa campaign. that had been held in Italian prisoner of war camps were transferred to Oflag IV-D[1]
+May 1945 the camp was liberated by the Red Army. Before that many prisoners had been marched south-west.]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>14.1944,51.4514,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Oflag V-A</name>
+				<description><![CDATA[<a href="https://en.wikipedia.org/wiki/Oflag_V-A">https://en.wikipedia.org/wiki/Oflag_V-A</a>
+
+Weinsberg
+<a href="https://en.wikipedia.org/wiki/Weinsberg">https://en.wikipedia.org/wiki/Weinsberg</a>
+
+
+During the Second World War, Weinsberg was the site of a prison camp (Oflag Va) for Allied officers (French and British Commonwealth). On April 12, 1945, the town was destroyed by aerial bombings, gunfire and the fires which resulted from this.]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>9.285694444444445,49.15180555555557,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Oflag V-B</name>
+				<description><![CDATA[<table width="600"><tr><td width="140"><a href="http://en.wikipedia.org"><img src="http://en.wikipedia.org/images/wiki-en.png" /></a></td><td width="460"><table><tr><td colspan="3"><font face="Helvetica" size="+10">Oflag V-B<br /></font><hr /></td></tr><tr><td><a href="http://www.wikipedia.org/wiki/Main_Page">Main Page</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Community_Portal">Community Portal</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Featured_content">Featured content</a></td><td><a href="http://www.wikipedia.org/wiki/Portal:Current_events">Current events</a><br /><a href="http://www.wikipedia.org/wiki/Special:Recentchanges">Recent changes</a><br /><a href="http://www.wikipedia.org/wiki/Special:Random">Random article</a></td><td><a href="http://www.wikipedia.org/wiki/Help:Contents">Help</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Contact_us">Contact Wikipedia</a><br /></td></tr></table></td></tr></table><table dir="ltr"><tr><td width="450"><font face = "Verdana"><!-- StartTextHere --><b>Oflag V-B Biberach</b>, was a <a href="http://en.wikipedia.org/wiki/World_War_II">World War II</a> <a href="http://en.wikipedia.org/wiki/Germany">German</a> <a href="http://en.wikipedia.org/wiki/prisoner-of-war_camp">prisoner-of-war camp</a> for <a href="http://en.wikipedia.org/wiki/Officer_%28armed_forces%29">officers</a> located in <a href="http://en.wikipedia.org/wiki/Biberach_an_der_Ri%C3%9F">Biberach</a> in south-eastern <a href="http://en.wikipedia.org/wiki/Baden-W%C3%BCrttemberg">Baden-Württemberg</a> from 1940 to 1942. Most of the prisoners were <a href="http://en.wikipedia.org/wiki/United_Kingdom">British</a> officers captured in the <a href="http://en.wikipedia.org/wiki/Battle_of_France">Battle of France</a> in 1940 or in <a href="http://en.wikipedia.org/wiki/Greece">Greece</a> in June 1941. In October 1941 all the officers were transferred to <a href="http://en.wikipedia.org/wiki/Oflag_VI-B">Oflag VI-B</a> in <a href="http://en.wikipedia.org/wiki/Warburg">Warburg</a>.<br/><br/>The camp was originally built as barracks for <a href="http://en.wikipedia.org/wiki/German_Army">German Army</a> infantry early in 1939 and consisted of concrete single storey buildings on a plateau north-west of the town. It was named "<i>Lindele</i>". In good weather there was a fine view of the Alps to the south. In May 1940 the British and <a href="http://en.wikipedia.org/wiki/Commonwealth_of_Nations">Commonwealth</a> officers began arriving in June 1940. The senior British officer was Major-General V. M. Fortune. The camp was clean and living conditions were satisfactory.<br/><br/>The first officers from the <a href="http://en.wikipedia.org/wiki/Battle_of_Greece">Battle of Greece</a> arrived 16 June 1941. They were surprised at the good conditions after several weeks of travel and grim conditions in transit camps.<br/><br/>After the removal of the British, the camp was used for three months as a transit camp for <a href="http://en.wikipedia.org/wiki/Soviet">Soviet</a> prisoners. Then it was used as a temporary camp for <a href="http://en.wikipedia.org/wiki/France">French</a> and <a href="http://en.wikipedia.org/wiki/Serbia">Serbian</a> officers.<br/><br/>In September 1942 the camp was changed to an Internment Camp <a href="http://en.wikipedia.org/wiki/Ilag">Ilag</a> for civilian families from the <a href="http://en.wikipedia.org/wiki/Channel_Islands">Channel Islands</a>.<!-- EndTextHere --><br/><br/><a href="http://en.wikipedia.org/wiki/Oflag_V-B">Full Article</a><br/><br/><font color=#666666>All text is available under the terms of the <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation License.</a></font></font><p><br/><br/></td><td><!-- StartImageBlock --><table></table><!-- EndImageBlock --></td></tr></table><img style="display:none" width="1" height="1" src="http://www.google.com/maps/gen_204?ct=google_earth:popup&oi=wikipedia.n.20110207.en.en/Oflag%20V-B&cad=lat:48.1080555556,lon:9.77694444444,lod:17">]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>9.7769444,48.10805550000001,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Oflag V-B</name>
+				<description><![CDATA[<a href="https://en.wikipedia.org/wiki/Oflag_V-B">https://en.wikipedia.org/wiki/Oflag_V-B</a>
+
+Oflag V-B was a World War II German prisoner-of-war camp for officers (Offizierlager), in operation from 1940 until 1942. It was located in Biberach in south-eastern Baden-Württemberg.
+
+Camp history
+The camp was originally built as barracks for German Army infantry early in 1939 and consisted of concrete single storey buildings on a plateau north-west of the town. It was named "Lindele". In good weather there was a fine view of the Alps to the south.
+
+In May 1940 the first British and Commonwealth officers captured in the battle of France arrived. The Senior British Officer was Major-General V. M. Fortune. The camp was clean and living conditions were satisfactory. The first officers from the battle of Greece arrived on 16 June 1941. They were surprised at the good conditions after several weeks of travel and grim conditions in transit camps.
+
+In October 1941 the British officers were transferred to Oflag VI-B in Warburg. For three months after their removal the camp was used as a transit camp for Soviet prisoners. It was then used as a temporary camp for French and Serbian officers.
+
+In September 1942 the camp became Lager Lindele ("Lindele Camp"), and was used as an Ilag ("Internment Camp") adopting the code Ilag V-B for about 1,200 family civilian internees deported from the Channel Islands. The camp containing men, women and children. Around 2,000 civilian Channel Islanders were interned in different camps in Germany as a reprisal for the deportation of German nationals from the Kingdom of Iran to Camp 10 in Loveday, South Australia.[1]
+
+Escapes
+There were several escape attempts during the summer of 1941. The largest such attempt was on 13 September, when 26 prisoners got out through a tunnel. Four managed to reach Switzerland, the rest were recaptured. It is possible that the large number or escape attempts and the close proximity to the Swiss border (only 110 km (68 mi) away) prompted the authorities to move the prisoners.
+
+The successful escapes by Lt. Duncan and Cpt O'Sullivan were documented extensively at the time by British Intelligence. Lt. Duncan's report is in the file M.I.9/S/P.G.(G) 639 (subsequently released by the British National Archives under WO/208/3307/26) with a more extensive autobiographical account written up and published in the 1950s under the title of "Underground from Posen". Cpt O'Sullivan's report is in the file M.I.9/S/P.G.(G) 637 (subsequently released by the British National Archives under WO/208/3307/28).]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>9.77694,48.10805,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Oflag V-C</name>
+				<description><![CDATA[<a href="https://en.wikipedia.org/wiki/Oflag_V-C">https://en.wikipedia.org/wiki/Oflag_V-C</a>
+
+Bad Wurzach
+<a href="https://en.wikipedia.org/wiki/Bad_Wurzach">https://en.wikipedia.org/wiki/Bad_Wurzach</a>]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>9.899444444444445,47.90944444444445,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Oflag VI-A (Probable Location)</name>
+				<description><![CDATA[<a href="https://en.wikipedia.org/wiki/Oflag_VI-A">https://en.wikipedia.org/wiki/Oflag_VI-A</a>
+
+Soest, Germany
+<a href="https://en.wikipedia.org/wiki/Soest,_Germany">https://en.wikipedia.org/wiki/Soest,_Germany</a>]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>8.122569481446591,51.57368206288756,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Oflag VI-B</name>
+				<description><![CDATA[<table width="600"><tr><td width="140"><a href="http://en.wikipedia.org"><img src="http://en.wikipedia.org/images/wiki-en.png" /></a></td><td width="460"><table><tr><td colspan="3"><font face="Helvetica" size="+10">Oflag VI-B<br /></font><hr /></td></tr><tr><td><a href="http://www.wikipedia.org/wiki/Main_Page">Main Page</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Community_Portal">Community Portal</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Featured_content">Featured content</a></td><td><a href="http://www.wikipedia.org/wiki/Portal:Current_events">Current events</a><br /><a href="http://www.wikipedia.org/wiki/Special:Recentchanges">Recent changes</a><br /><a href="http://www.wikipedia.org/wiki/Special:Random">Random article</a></td><td><a href="http://www.wikipedia.org/wiki/Help:Contents">Help</a><br /><a href="http://www.wikipedia.org/wiki/Wikipedia:Contact_us">Contact Wikipedia</a><br /></td></tr></table></td></tr></table><table dir="ltr"><tr><td width="450"><font face = "Verdana"><!-- StartTextHere --><b>Oflag VI-B</b> Dössel (Doessel) was a <a href="http://en.wikipedia.org/wiki/World_War_II">World War II</a> <a href="http://en.wikipedia.org/wiki/Germany">German</a> <a href="http://en.wikipedia.org/wiki/POW_camp">POW camp</a> for <a href="http://en.wikipedia.org/wiki/Officer_%28armed_forces%29">officer</a>s located 5 km (3 miles) SW of the small town <a href="http://en.wikipedia.org/wiki/D%C3%B6ssel_%28Warburg%29">Dössel</a> (now part of <a href="http://en.wikipedia.org/wiki/Warburg">Warburg</a>) in north-western Germany.<!-- EndTextHere --><br/><br/><a href="http://en.wikipedia.org/wiki/Oflag_VI-B">Full Article</a><br/><br/><font color=#666666>All text is available under the terms of the <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation License.</a></font></font><p><br/><br/></td><td><!-- StartImageBlock --><table></table><!-- EndImageBlock --></td></tr></table><img style="display:none" width="1" height="1" src="http://www.google.com/maps/gen_204?ct=google_earth:popup&oi=wikipedia.n.20110207.en.en/Oflag%20VI-B&cad=lat:51.516898,lon:9.151289,lod:16">]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>9.151289,51.51689800000001,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Oflag VI-B</name>
+				<description><![CDATA[<a href="https://en.wikipedia.org/wiki/Oflag_VI-B">https://en.wikipedia.org/wiki/Oflag_VI-B</a>
+
+Oflag VI-B was a World War II German prisoner-of-war camp for officers (Offizerlager), 1 km (0.6 mi) southwest of the village of Dössel (now part of Warburg) in northwestern Germany.
+
+Camp history
+In 1939, before it was a POW camp, the area was originally planned to be an airfield.[1] The POW camp was opened in September 1940.[2] At first French, and then British officers were housed there.[1]
+
+The serial escaper Eric Foster in his autobiography explained that upon arrival he chatted to a guard to ask about the conditions of the camp. Foster explained the guard confided, “the camp was a very, very bad camp indeed.” Foster stressed that this guard desperately wanted the prisoners to complain about the conditions, with the guard believing that if they harassed the camp command about the conditions, the camp would be closed down. The guard, who wanted an easier posting also stated to Foster, “We are prisoners as much as you are.”[3] Foster explained the prisoners were housed in huts which held 50 to 60 men.[4] In 1941, all lighting was provided by two acetylene lamps in each barrack.[4] though later on electric lighting was provided.[4]
+
+Eric Foster who was captured in June 1940[5] and up to 1942 had served time in Dulag Luft, Spangenberg, Torun and now Warburg, made observations about camp life. He observed three types of prisoner of war inside Warburg: the Zizzer, who would be a prisoner who was happy-go-lucky;[6] the studious type, who was always concerned he was being left behind at home and who would be catered for by the Red Cross with study classes and examinations up to first year university standard;[6] and the escapist, which included people like himself and his friend the Polish officer Danny Krol who was described as generous and a great gambler.[6] Krol would later be executed at Stalag Luft III.[6] Sometimes the studious type could also be an escapist.[6] Amongst these types was also a sprinkling of the POW Warburg eccentrics. A case study being Foster's friend F/O McHardy, who was an officer known by his comrades as ‘Fou.’ Fou was an artist and lived in a room at the end of Fosters hut with two other artists.[7] They constantly challenged what was standardised.[7] They chose to sit on the floor whilst eating meals.[7] They went by a time system that was two hours ahead of the camps time.[7] This time system had an advantage, in that they would find the camp stove to themselves at eating times.[7] They also had a pet mouse called Freddie, which ate alongside them with its own bowl.[7] In a peculiarity they had a court-martial for the mouse, after the mouse got caught stealing their food.[7] Fou would go on to captivate and hoax an audience with a lecture about a non existent German professor’s Calculus.[7]
+
+The camp was the setting for two remarkable escape attempts. On 1 December 1941 Flt Lt Peter Stevens RAFVR, disguised as a German Unteroffizier, led a party of 10 POWs disguised as orderlies, and two more disguised as guards complete with dummy rifles, up to the gates of the camp. The sentry was not satisfied with their gate pass, so Stevens marched his party back into the camp. As the sentry was apparently unaware that the party was not genuine, a second attempt was made a week later. This time the sentry demanded to see their Army paybooks, so the escape party fled,[8] although two, Pete Tunstall and Dominic Bruce were eventually arrested after a camp search by Major Rademacher found a piece of cloth on them that was used to create the sentry uniforms.[9]
+
+On 30 August 1942 the camp was the scene of "Operation Olympia", also known as the "Warburg Wire Job", another mass escape attempt. After RAOC officer Major B.D. Skelton ("Skelly") Ginn fused the perimeter floodlights,[10] 41 prisoners carrying four 12-foot (3.7 m) scaling ladders made from bed slats rushed to the barbed-wire fence and clambered over.[11] One ladder collapsed, so of the 41 involved, only 28 escaped the camp, and only three of those made it home.[12]
+
+In September 1942 the British prisoners were transferred to other camps, and were replaced with Polish officers, with 1,077 brought from Romania, where they had been interned since September 1939, and another 1,500 transferred from other camps in Germany. At various points in time up to 2296 officers and 287 non-commissioned officers were housed in the camp.[1]
+
+The British had begun an escape tunnel, and the Poles continued working on it, and on 20 September 1943, 47 of them escaped. Within four days, 20 had been captured and returned to the camp. They were then transported to the Buchenwald concentration camp and executed. In the next few days 17 more were captured and taken to the Gestapo prison in Dortmund where they were killed. Only 10 managed to remain free, some returning to Poland, others finding their way to the Allied lines.
+
+British prisoners were taught by one officer, Major Alexis Casdagli, to sew with unravelled jumpers and needles and threads from Red Cross parcels, and they made bookmarks or embroidered letters home with symbols of freedom such as butterflies.[13]
+
+On the night of 27 September 1944 British aircraft attacking the nearby railroad junction in Nörde, dropped some bombs on the camp, killing 90 officers. Altogether 141 prisoners died in Oflag VI-B. They are buried in the cemetery near the centre of the village of Dossel. A memorial was erected there in 1985.[1]
+
+The camp was liberated by the U.S. Army on 3 April 1945.[1]]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>9.15169,51.51763,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Oflag VI-C (Probable Location)</name>
+				<description><![CDATA[<a href="https://en.wikipedia.org/wiki/Oflag_VI-C">https://en.wikipedia.org/wiki/Oflag_VI-C</a>
+
+Osnabrück
+<a href="https://en.wikipedia.org/wiki/Osnabr%C3%BCck">https://en.wikipedia.org/wiki/Osnabrück</a>]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>8.050000000000001,52.28333333333334,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Oflag VI-D (Vicinity Münster)</name>
+				<description><![CDATA[<a href="https://en.wikipedia.org/wiki/Oflag_VI-D">https://en.wikipedia.org/wiki/Oflag_VI-D</a>
+
+Münster
+<a href="https://en.wikipedia.org/wiki/M%C3%BCnster">https://en.wikipedia.org/wiki/Münster</a>]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>7.625555555555556,51.96250000000001,0</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>Oflag VI-E (Vicinity Dorsten)</name>
+				<description><![CDATA[<a href="https://en.wikipedia.org/wiki/Oflag_VI-E">https://en.wikipedia.org/wiki/Oflag_VI-E</a>
+
+
+<a href="https://en.wikipedia.org/wiki/Dorsten">https://en.wikipedia.org/wiki/Dorsten</a>]]></description>
+				<styleUrl>#sMap_CUST-POW-Oflag-Camp-Yellow</styleUrl>
+				<Point>
+					<coordinates>6.964166666666667,51.66,0</coordinates>
+				</Point>
+			</Placemark>
+		</Folder>
+	</Folder>
+</Document>
+</kml>

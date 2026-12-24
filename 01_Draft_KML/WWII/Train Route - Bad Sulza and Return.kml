@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Train Route - Bad Sulza and Return.kml</name>
+	<StyleMap id="sMap_CUST-Route-Line-Lime">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_CUST-Route-Line-Lime</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_CUST-Route-Line-Lime_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sn_ylw-pushpin">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<BalloonStyle>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+	</Style>
+	<Style id="sID_CUST-Route-Line-Red">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h2>$[name]</h2>
+					<h3>Description:</h3>
+					<p><b>Date:</b> $[ExtendedDataDateValue]</p>
+					<p><b>Location:</b> $[ExtendedDataLocationName]</p>
+					<p><b>Comment:</b> $[ExtendedDataEntryComment]</p>
+					<hr/>
+					<h3>Source:</h3><p> $[ExtendedDataSource]</p>
+					<h3>Location Discussion:</h3><p> $[ExtendedDataLocationDiscussion]</p>
+					<h3>Narrantive or Interpretation:</h3><p> $[ExtendedDataEntryNarrative]</p>
+					<hr/>
+					<h3>Reference:</h3><p> $[ExtendedDataEntryReference]</p>
+					<h3>Additional Information:</h3><p> $[ExtendedDataAdditionalInformation]</p>
+					<hr/>
+					<h3>License Information</h3><p> $[ExtendedDataEntryLicenseInfo]</p>
+					<hr/>
+					<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>]]></text>
+			<textColor>ff660000</textColor>
+			<bgColor>ff7dbeaf</bgColor>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+	</Style>
+	<StyleMap id="sMap_GE-STND-Paddle-Blue-Circle">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_GE-STND-Paddle-Blue-Circle</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_GE-STND-Paddle-Blue-Circle_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sID_GE-STND-Paddle-Blue-Circle">
+		<IconStyle>
+			<scale>0.8</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+			</Icon>
+			<hotSpot x="32" y="1" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LabelStyle>
+			<scale>0.8</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h2>$[name]</h2>
+					<h3>Description:</h3>
+					<p><b>Date:</b> $[ExtendedDataDateValue]</p>
+					<p><b>Location:</b> $[ExtendedDataLocationName]</p>
+					<p><b>Comment:</b> $[ExtendedDataEntryComment]</p>
+					<hr/>
+					<h3>Source:</h3><p> $[ExtendedDataSource]</p>
+					<h3>Location Discussion:</h3><p> $[ExtendedDataLocationDiscussion]</p>
+					<h3>Narrantive or Interpretation:</h3><p> $[ExtendedDataEntryNarrative]</p>
+					<hr/>
+					<h3>Reference:</h3><p> $[ExtendedDataEntryReference]</p>
+					<h3>Additional Information:</h3><p> $[ExtendedDataAdditionalInformation]</p>
+					<hr/>
+					<h3>License Information</h3><p> $[ExtendedDataEntryLicenseInfo]</p>
+					<hr/>
+					<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>]]></text>
+			<textColor>ff660000</textColor>
+			<bgColor>ff7dbeaf</bgColor>
+		</BalloonStyle>
+		<ListStyle>
+			<ItemIcon>
+				<href>http://maps.google.com/mapfiles/kml/paddle/blu-circle-lv.png</href>
+			</ItemIcon>
+		</ListStyle>
+	</Style>
+	<Style id="sh_ylw-pushpin">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<BalloonStyle>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+	</Style>
+	<Style id="sID_CUST-Route-Line-Lime">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h2>$[name]</h2>
+					<h3>Description:</h3>
+					<p><b>Date:</b> $[ExtendedDataDateValue]</p>
+					<p><b>Location:</b> $[ExtendedDataLocationName]</p>
+					<p><b>Comment:</b> $[ExtendedDataEntryComment]</p>
+					<hr/>
+					<h3>Source:</h3><p> $[ExtendedDataSource]</p>
+					<h3>Location Discussion:</h3><p> $[ExtendedDataLocationDiscussion]</p>
+					<h3>Narrantive or Interpretation:</h3><p> $[ExtendedDataEntryNarrative]</p>
+					<hr/>
+					<h3>Reference:</h3><p> $[ExtendedDataEntryReference]</p>
+					<h3>Additional Information:</h3><p> $[ExtendedDataAdditionalInformation]</p>
+					<hr/>
+					<h3>License Information</h3><p> $[ExtendedDataEntryLicenseInfo]</p>
+					<hr/>
+					<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>]]></text>
+			<textColor>ff660000</textColor>
+			<bgColor>ff7dbeaf</bgColor>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff00ff00</color>
+			<width>2</width>
+		</LineStyle>
+	</Style>
+	<StyleMap id="sMap_CUST-Route-Line-Red">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sID_CUST-Route-Line-Red</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sID_CUST-Route-Line-Red_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sID_CUST-Route-Line-Lime_highlight">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h2>$[name]</h2>
+					<h3>Description:</h3>
+					<p><b>Date:</b> $[ExtendedDataDateValue]</p>
+					<p><b>Location:</b> $[ExtendedDataLocationName]</p>
+					<p><b>Comment:</b> $[ExtendedDataEntryComment]</p>
+					<hr/>
+					<h3>Source:</h3><p> $[ExtendedDataSource]</p>
+					<h3>Location Discussion:</h3><p> $[ExtendedDataLocationDiscussion]</p>
+					<h3>Narrantive or Interpretation:</h3><p> $[ExtendedDataEntryNarrative]</p>
+					<hr/>
+					<h3>Reference:</h3><p> $[ExtendedDataEntryReference]</p>
+					<h3>Additional Information:</h3><p> $[ExtendedDataAdditionalInformation]</p>
+					<hr/>
+					<h3>License Information</h3><p> $[ExtendedDataEntryLicenseInfo]</p>
+					<hr/>
+					<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>]]></text>
+			<textColor>ff660000</textColor>
+			<bgColor>ff7dbeaf</bgColor>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff00ff00</color>
+			<width>2</width>
+		</LineStyle>
+	</Style>
+	<Style id="sID_GE-STND-Paddle-Blue-Circle_highlight">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+			</Icon>
+			<hotSpot x="32" y="1" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LabelStyle>
+			<scale>1.2</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h2>$[name]</h2>
+					<h3>Description:</h3>
+					<p><b>Date:</b> $[ExtendedDataDateValue]</p>
+					<p><b>Location:</b> $[ExtendedDataLocationName]</p>
+					<p><b>Comment:</b> $[ExtendedDataEntryComment]</p>
+					<hr/>
+					<h3>Source:</h3><p> $[ExtendedDataSource]</p>
+					<h3>Location Discussion:</h3><p> $[ExtendedDataLocationDiscussion]</p>
+					<h3>Narrantive or Interpretation:</h3><p> $[ExtendedDataEntryNarrative]</p>
+					<hr/>
+					<h3>Reference:</h3><p> $[ExtendedDataEntryReference]</p>
+					<h3>Additional Information:</h3><p> $[ExtendedDataAdditionalInformation]</p>
+					<hr/>
+					<h3>License Information</h3><p> $[ExtendedDataEntryLicenseInfo]</p>
+					<hr/>
+					<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>]]></text>
+			<textColor>ff660000</textColor>
+			<bgColor>ff7dbeaf</bgColor>
+		</BalloonStyle>
+		<ListStyle>
+			<ItemIcon>
+				<href>http://maps.google.com/mapfiles/kml/paddle/blu-circle-lv.png</href>
+			</ItemIcon>
+		</ListStyle>
+	</Style>
+	<StyleMap id="msn_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_ylw-pushpin</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_ylw-pushpin</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sID_CUST-Route-Line-Red_highlight">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h2>$[name]</h2>
+					<h3>Description:</h3>
+					<p><b>Date:</b> $[ExtendedDataDateValue]</p>
+					<p><b>Location:</b> $[ExtendedDataLocationName]</p>
+					<p><b>Comment:</b> $[ExtendedDataEntryComment]</p>
+					<hr/>
+					<h3>Source:</h3><p> $[ExtendedDataSource]</p>
+					<h3>Location Discussion:</h3><p> $[ExtendedDataLocationDiscussion]</p>
+					<h3>Narrantive or Interpretation:</h3><p> $[ExtendedDataEntryNarrative]</p>
+					<hr/>
+					<h3>Reference:</h3><p> $[ExtendedDataEntryReference]</p>
+					<h3>Additional Information:</h3><p> $[ExtendedDataAdditionalInformation]</p>
+					<hr/>
+					<h3>License Information</h3><p> $[ExtendedDataEntryLicenseInfo]</p>
+					<hr/>
+					<h3>Placemark Description Field</h3><font face="Courier">$[description]</font>]]></text>
+			<textColor>ff660000</textColor>
+			<bgColor>ff7dbeaf</bgColor>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+	</Style>
+	<Folder>
+		<name>Train Route - Bad Sulza and Return</name>
+		<open>1</open>
+		<Placemark>
+			<name>Segment-036 - Zella to Silberhausen Return to Zella</name>
+			<styleUrl>#msn_ylw-pushpin</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<coordinates>
+					10.37408430960202,51.28811065482556,0 10.37394625615147,51.28822904069747,0 10.37407138806591,51.28847091135156,0 10.37264334139586,51.2888970088996,0 10.37161832041976,51.28967424941142,0 10.3705441637584,51.28876213163472,0 10.36996994273022,51.28879584521972,0 10.36929491778298,51.28905186549112,0 10.36338402958416,51.29023300073402,0 10.36068931322764,51.29142517707668,0 10.35969859096424,51.29220803092755,0 10.35840554476866,51.29270692444024,0 10.35543604334149,51.29339980822084,0 10.35356598475608,51.2939965968629,0 10.35270466175832,51.29442226370792,0 10.3524500825333,51.29476403085079,0 10.35213407474774,51.29631476957358,0 10.35216006534689,51.29622947046724,0 10.35192283510856,51.29636527389755,0 10.35134012321518,51.29653001373917,0 10.35071697457445,51.29698529202172,0 10.35070148649445,51.29782986922363,0 10.35032189854764,51.29831412655157,0 10.35109105865876,51.29951902747709,0 10.35110487792421,51.29954983295416,0 10.35097361314075,51.29995735690511,0 10.35003572740677,51.30073203517284,0 10.34927356444089,51.30195223323124,0 10.34901504729714,51.30402729215196,0 10.34678937699069,51.30563627621479,0 10.34532750478012,51.30636972338061,0 10.34438624265266,51.30655511712357,0 10.34224889039366,51.30762395037727,0 10.34054710956894,51.30861458369138,0 10.33989405701553,51.30920228134279,0 10.33909707613855,51.30978075901309,0 10.33800155126752,51.31027093774686,0 10.3377139810696,51.31108680422766,0 10.33830018125196,51.31115198759923,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark>
+			<name>Train Route Segment 001 - Bad Sulza and Return</name>
+			<styleUrl>#sMap_CUST-Route-Line-Red</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<coordinates>
+					11.35430991029931,50.96687148508701,0 11.35154486345158,50.96980163894613,0 11.34767782874435,50.97191486070868,0 11.34525471314034,50.97376919579484,0 11.34435900709111,50.97562425872712,0 11.34351840963783,50.98870249414798,0 11.34241952803144,50.98971935906984,0 11.34013801479864,50.99066856346079,0 11.33801150251999,50.99113398224106,0 11.33480304016857,50.99093535205924,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark>
+			<name>Train Route Segment 002 - Bad Sulza and Return</name>
+			<styleUrl>#sMap_CUST-Route-Line-Lime</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<coordinates>
+					11.33477143696864,50.99091217189778,0 11.3388572882818,50.99120001361938,0 11.34076694146161,50.99157531122792,0 11.34258885064111,50.99276202166698,0 11.35078369364567,50.9997314627602,0 11.35571742139506,51.00401046209335,0 11.36055986031459,51.0059881763674,0 11.37051569490753,51.00807975803178,0 11.37839956430229,51.0089104544995,0 11.40094726397548,51.01306631219686,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark>
+			<name>Train Route Segment 003 - Bad Sulza and Return</name>
+			<styleUrl>#sMap_CUST-Route-Line-Red</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<coordinates>
+					11.40105172705061,51.01307533020092,0 11.40888719780796,51.01346315210859,0 11.41294233222226,51.01402930873138,0 11.41795110861394,51.01553840502903,0 11.42543946647574,51.01914905617245,0 11.43021132201137,51.02115924491063,0 11.44184889041004,51.02281026448818,0 11.45963628500492,51.02726180917497,0 11.46394190778864,51.02755541940703,0 11.46859175855421,51.02698750108878,0 11.47444144414459,51.02543049295504,0 11.47849342167064,51.02450208895806,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark>
+			<name>Train Route Segment 004 - Bad Sulza and Return</name>
+			<styleUrl>#sMap_CUST-Route-Line-Lime</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<coordinates>
+					11.47849987613712,51.02447841182886,0 11.48214696308958,51.02441983527695,0 11.48773785773678,51.02491309270927,0 11.49512732312741,51.02656513710254,0 11.4979082869414,51.0268383586719,0 11.50458379152461,51.02699264327336,0 11.50799187850903,51.0274149248788,0 11.51646621320782,51.02986771730738,0 11.51911684262352,51.03039246726075,0 11.52794234387757,51.03121946922701,0 11.53156562470296,51.03185926180272,0 11.53512845446447,51.03292432935346,0 11.53798123211358,51.03456568472178,0 11.54616468489404,51.04383296057603,0 11.54726039772651,51.04611107518734,0 11.54811901801596,51.04939458893863,0 11.5504320087039,51.05221965355689,0 11.55367791100044,51.05399273597641,0 11.5566815492516,51.05514960687224,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark>
+			<name>Train Route Segment 005 - Bad Sulza and Return</name>
+			<styleUrl>#sMap_CUST-Route-Line-Red</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<coordinates>
+					11.55689692534082,51.05513289096425,0 11.56895193837403,51.05879051365552,0 11.57107439645168,51.0598205246863,0 11.57887309392855,51.06414859671048,0 11.58745798550787,51.06896989076242,0 11.58968961043604,51.07082606554776,0 11.59221321768028,51.0739732057096,0 11.59483595766757,51.07617233381163,0 11.59701888648719,51.0773011254221,0 11.60067398288184,51.07840607931921,0 11.6047454230334,51.0788912029644,0 11.61011254595719,51.07914238415332,0 11.61349790086374,51.07960858584859,0 11.6175230674002,51.08081050100705,0 11.62323155389778,51.08324863613888,0 11.62656250759407,51.08548802397185,0 11.62931247179848,51.088097526322,0 11.63257039582354,51.09161245610177,0 11.63500943373851,51.09494494311118,0 11.63713406743505,51.09843417063425,0 11.63847870714245,51.09949813638231,0 11.64535181838977,51.10381453229627,0 11.64875074586007,51.10482839200865,0 11.65367411836959,51.10553940889208,0 11.65912236681576,51.10633245271215,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark>
+			<name>Waypoint-032-Bad Sulza</name>
+			<description>05/03/1945 - 07/03/1945</description>
+			<styleUrl>#sMap_GE-STND-Paddle-Blue-Circle</styleUrl>
+			<Point>
+				<coordinates>11.65912236681576,51.10633245271215,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>
