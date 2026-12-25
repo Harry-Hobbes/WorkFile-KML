@@ -76,3 +76,5 @@ $RECYCLE.BIN/
 .env.local
 *.pem
 *.key
+
+sync.ffs_db
